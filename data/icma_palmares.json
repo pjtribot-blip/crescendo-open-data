@@ -1,7 +1,7 @@
 {
   "source": "ICMA Archive, compiled by Pierre-Jean Tribot (https://icma-sigma.vercel.app), from official ICMA announcements",
   "license": "CC BY 4.0",
-  "generated": "2026-11-29T08:19:53.735Z",
+  "generated": "2026-11-29T08:40:52.443Z",
   "total": 395,
   "data": [
     {
@@ -1363,9 +1363,9 @@
       "label_reference": "AVSA9954",
       "composers": [],
       "performers": [
-        "Jordi Savall (soloist)",
-        "Hespèrion XXI (soloist)",
-        "Orpheus 21 (soloist)"
+        "Jordi Savall (conductor)",
+        "Hespèrion XXI (ensemble)",
+        "Orpheus 21 (ensemble)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": null,
@@ -1420,10 +1420,10 @@
         "Cassanéa de Mondonville"
       ],
       "performers": [
+        "Cyrille Dubois (soloist)",
         "Orfeo Orchestra (ensemble)",
         "Purcell Choir (chorus)",
-        "György Vashegyi (soloist)",
-        "Cyrile Dubois (soloist)"
+        "György Vashegyi (conductor)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": null,
@@ -1471,9 +1471,9 @@
       ],
       "performers": [
         "Chor des Bayerischen Rundfunks (chorus)",
-        "Münchner Rundfunkorchester (soloist)",
+        "Münchner Rundfunkorchester (ensemble)",
         "Anke Vondung (soloist)",
-        "Howard Arman (soloist)"
+        "Howard Arman (conductor)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": null,
@@ -1499,7 +1499,7 @@
         "Jonas Kaufmann (soloist)",
         "Sondra Radvanovsky (soloist)",
         "Michael Spyres (soloist)",
-        "Antonio Pappano (soloist)",
+        "Antonio Pappano (conductor)",
         "Coro dell’Accademia Nazionale di Santa Cecilia (chorus)"
       ],
       "ex_aequo": false,
@@ -1569,8 +1569,8 @@
       ],
       "performers": [
         "Kristian Bezuidenhout (soloist)",
-        "Freiburger Barockorchester (soloist)",
-        "Gottfried von der Goltz (soloist)"
+        "Freiburger Barockorchester (ensemble)",
+        "Gottfried von der Goltz (conductor)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": null,
@@ -1592,8 +1592,8 @@
         "Anton Bruckner"
       ],
       "performers": [
-        "Tonhalle-Orchester Zürich (soloist)",
-        "Paavo Järvi (soloist)"
+        "Tonhalle-Orchester Zürich (ensemble)",
+        "Paavo Järvi (conductor)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": "https://www.crescendo-magazine.be/paavo-jarvi-et-la-tonhalle-de-zurich-etonnants-dans-la-8eme-symphonie-de-bruckner/",
@@ -1615,7 +1615,7 @@
       "performers": [
         "Helsinki Chamber Choir (chorus)",
         "Uusinta Ensemble (ensemble)",
-        "Nils Schweckendiek (soloist)",
+        "Nils Schweckendiek (conductor)",
         "Anna Kuvaja (soloist)",
         "Timo Kurkikangas (soloist)"
       ],
@@ -1644,8 +1644,8 @@
         "Loïc Félix (soloist)",
         "Thomas Dolié (soloist)",
         "Jean Teitgen (soloist)",
-        "Les Siècles (soloist)",
-        "François-Xavier Roth (soloist)"
+        "Les Siècles (ensemble)",
+        "François-Xavier Roth (conductor)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": "https://www.crescendo-magazine.be/francois-xavier-roth-en-hispanie-lintegrale-ravel-a-lheure-de-bolero/",
@@ -1672,7 +1672,7 @@
       ],
       "performers": [
         "Géza Anda (soloist)",
-        "Herbert von Karajan (soloist)",
+        "Herbert von Karajan (conductor)",
         "Robert Casadesus (soloist)",
         "Clara Haskil (soloist)",
         "Nathan Milstein (soloist)",
@@ -1699,13 +1699,13 @@
       ],
       "performers": [
         "Chor des Bayerischen Rundfunks (chorus)",
-        "Münchner Rundfunkorchester (soloist)",
+        "Münchner Rundfunkorchester (ensemble)",
         "Amina Edris (soloist)",
         "Marianne Croux (soloist)",
         "Judith van Wanroij (soloist)",
         "Jean-François Borras (soloist)",
         "Yoann Dubruque (soloist)",
-        "Laurent Campellone (soloist)"
+        "Laurent Campellone (conductor)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": null,
@@ -1731,10 +1731,11 @@
         "Corinne Winters (soloist)",
         "Evelyn Herlitzius (soloist)",
         "David Butt Philip (soloist)",
+        "Jakub Hrůša (conductor)",
         "Benjamin Hulett (soloist)",
         "Jens Larsen (soloist)",
-        "Konzertvereinigung Wiener Staatsopernchor (soloist)",
-        "Jakub Hrusa – Barrie Kosky (soloist)"
+        "Konzertvereinigung Wiener Staatsopernchor (chorus)",
+        "Barrie Kosky (soloist)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": null,
@@ -1754,7 +1755,7 @@
       "label_reference": "ACC20417",
       "composers": [],
       "performers": [
-        "Documentary by Paul Smaczny (soloist)"
+        "Paul Smaczny (soloist)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": null,
@@ -2294,12 +2295,12 @@
         "Hans Abrahamsen"
       ],
       "performers": [
+        "Orchester der Bayerischen Staatsoper (ensemble)",
         "Barbara Hannigan (soloist)",
         "Rachael Wilson (soloist)",
         "Katarina Dalayman (soloist)",
         "Peter Rose (soloist)",
-        "Cornelius Meister (conductor)",
-        "Orchestra of the Bayerische Staatsoper (ensemble)"
+        "Cornelius Meister (conductor)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": null,
@@ -3207,7 +3208,7 @@
         "Edgaras Montvidas (soloist)",
         "Yu Shao (soloist)",
         "Tassis Christoyannis (soloist)",
-        "Accentus (chamber choir) (chorus)"
+        "Accentus (chorus)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": null,
@@ -5127,7 +5128,7 @@
       "label_reference": "88985388869",
       "composers": [],
       "performers": [
-        "Markus Poschner (soloist)",
+        "Markus Poschner (conductor)",
         "Orchestra della Svizzera italiana (ensemble)"
       ],
       "ex_aequo": false,
@@ -7370,7 +7371,7 @@
       "label_reference": "10112",
       "composers": [],
       "performers": [
-        "Amarcord Ensemble (ensemble)"
+        "Amarcord (ensemble)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": null,
@@ -7412,8 +7413,8 @@
       "label_reference": "92.652",
       "composers": [],
       "performers": [
-        "Les Cornets Noirs (soloist)",
-        "Johannes Strobl (soloist)",
+        "Les Cornets Noirs (ensemble)",
+        "Johannes Strobl (conductor)",
         "Cappella Murensis Siri Karoline Thornhill (ensemble)",
         "Stephanie Petitlaurent (soloist)",
         "Rolf Ehlers (soloist)",
@@ -7467,8 +7468,8 @@
       "label_reference": "83020",
       "composers": [],
       "performers": [
-        "Kammerchor Stuttgart (ensemble)",
-        "Frieder Bernius (soloist)"
+        "Kammerchor Stuttgart (chorus)",
+        "Frieder Bernius (conductor)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": null,
@@ -7592,7 +7593,7 @@
         "Albert Roussel"
       ],
       "performers": [
-        "Stéphane Denève (soloist)",
+        "Stéphane Denève (conductor)",
         "Royal Scottish National Orchestra (ensemble)"
       ],
       "ex_aequo": false,
@@ -7618,7 +7619,7 @@
         "Truls Mørk (soloist)",
         "Colin Currie (soloist)",
         "Helsinki Philharmonic Orchestra (ensemble)",
-        "John Storgårds (soloist)"
+        "John Storgårds (conductor)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": null,
@@ -7640,8 +7641,8 @@
         "Anton Bruckner"
       ],
       "performers": [
-        "Herbert Blomstedt (soloist)",
-        "Gewandhausorchester Leipzig (soloist)"
+        "Herbert Blomstedt (conductor)",
+        "Gewandhausorchester Leipzig (ensemble)"
       ],
       "ex_aequo": false,
       "crescendo_review_url": null,
@@ -7661,10 +7662,10 @@
       "label_reference": "1001990",
       "composers": [],
       "performers": [
-        "Dmitrij Kitajenko (soloist)",
+        "Dmitrij Kitajenko (conductor)",
         "Moscow Philharmonic (ensemble)",
-        "Pierre Boulez (soloist)",
-        "Vladimir Fedoseyev (soloist)",
+        "Pierre Boulez (conductor)",
+        "Vladimir Fedoseyev (conductor)",
         "Moscow State Conservatory Symphony Orchestra (ensemble)",
         "Radio and Television Symphony Orchestra (ensemble)"
       ],
