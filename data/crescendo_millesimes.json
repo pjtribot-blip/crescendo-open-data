@@ -1,0 +1,1040 @@
+{
+  "source": "Crescendo Magazine — Phono.Crescendo (https://phono.crescendo-magazine.be)",
+  "license": "CC BY-NC-SA 4.0",
+  "generated": "2026-11-29T08:19:54.485Z",
+  "total": 68,
+  "data": [
+    {
+      "id": "elsa-barraine-symphonies-wdr-schwarz-cpo",
+      "titre": "Elsa Barraine : Symphonies n°1 & 2 — WDR Sinfonieorchester, Elena Schwarz",
+      "titre_critique": null,
+      "compositeurs": [
+        "Elsa Barraine"
+      ],
+      "label": "CPO",
+      "date_critique": "2025-12-01",
+      "critique_url": "https://www.crescendo-magazine.be/elena-schwarz-cheffe-dorchestre/",
+      "millesime_annee": 2025,
+      "millesime_categorie": "prix_special",
+      "millesime_libelle": "Prix Bernadette Beyne & Michelle Debra 2025",
+      "joker": false
+    },
+    {
+      "id": "berio-et-zuraj-par-sir-simon-rattle",
+      "titre": "Berio et Žuraj par Sir Simon Rattle",
+      "titre_critique": "Berio et Žuraj par Sir Simon Rattle ",
+      "compositeurs": [
+        "Luciano Berio"
+      ],
+      "label": "BR Klassik",
+      "date_critique": "2025-10-22",
+      "critique_url": "https://www.crescendo-magazine.be/berio-et-zuraj-par-sir-simon-rattle/",
+      "millesime_annee": 2025,
+      "millesime_categorie": "enregistrement_annee",
+      "millesime_libelle": "Enregistrement de l'année 2025",
+      "joker": true
+    },
+    {
+      "id": "arnold-schonberg-demystifie-avec-kirill-petrenko",
+      "titre": "Arnold Schönberg, démystifié avec Kirill Petrenko",
+      "titre_critique": "Arnold Schönberg, démystifié avec Kirill Petrenko ",
+      "compositeurs": [
+        "Arnold Schönberg"
+      ],
+      "label": "BPHR",
+      "date_critique": "2025-09-30",
+      "critique_url": "https://www.crescendo-magazine.be/arnold-schonberg-demystifie-avec-kirill-petrenko/",
+      "millesime_annee": 2025,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2025",
+      "joker": true
+    },
+    {
+      "id": "weiss-a-lapogee-du-luth-evangelina-mascardi-signe-un-rare-et-transcendant-parcours",
+      "titre": "Weiss à l’apogée du luth : Evangelina Mascardi signe un rare et transcendant parcours",
+      "titre_critique": "Weiss à l’apogée du luth : Evangelina Mascardi signe un rare et transcendant parcours",
+      "compositeurs": [
+        "Silvius Leopold Weiss"
+      ],
+      "label": "Arcana",
+      "date_critique": "2025-09-29",
+      "critique_url": "https://www.crescendo-magazine.be/weiss-a-lapogee-du-luth-evangelina-mascardi-signe-un-rare-et-transcendant-parcours/",
+      "millesime_annee": 2025,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2025",
+      "joker": true
+    },
+    {
+      "id": "leonardo-garcia-alarcon-magnifie-handel-mais-encore-plus-giovanni-paolo-colonna",
+      "titre": "Leonardo García Alarcón magnifie Handel, mais encore plus Giovanni Paolo Colonna",
+      "titre_critique": "Leonardo García Alarcón magnifie Handel, mais encore plus Giovanni Paolo Colonna",
+      "compositeurs": [
+        "Georg Friedrich Händel",
+        "Giovanni Paolo Colonna"
+      ],
+      "label": "Ricercar",
+      "date_critique": "2025-07-11",
+      "critique_url": "https://www.crescendo-magazine.be/leonardo-garcia-alarcon-magnifie-handel-mais-encore-plus-giovanni-paolo-colonna/",
+      "millesime_annee": 2025,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2025",
+      "joker": true
+    },
+    {
+      "id": "miklos-rozsa-loeuvre-pour-piano-par-krisztina-fejes",
+      "titre": "Miklós Rózsa, l’oeuvre pour piano par Krisztina Fejes",
+      "titre_critique": "Miklós Rózsa, l’oeuvre pour piano par Krisztina Fejes",
+      "compositeurs": [
+        "Miklós Rózsa"
+      ],
+      "label": "Hungaroton",
+      "date_critique": "2025-06-24",
+      "critique_url": "https://www.crescendo-magazine.be/miklos-rozsa-loeuvre-pour-piano-par-krisztina-fejes/",
+      "millesime_annee": 2025,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2025",
+      "joker": true
+    },
+    {
+      "id": "lensemble-hexameron-ressuscite-les-salons-musicaux-sous-le-premier-empire",
+      "titre": "L’ensemble Hexaméron ressuscite les salons musicaux sous le Premier Empire",
+      "titre_critique": "L’ensemble Hexaméron ressuscite les salons musicaux sous le Premier Empire",
+      "compositeurs": [
+        "Wolfgang Amadeus Mozart",
+        "Ludwig Wenzel Lachnith",
+        "Domenico Cimarosa",
+        "François Devienne",
+        "Jean-Louis Duport",
+        "Giovanni Paisiello",
+        "Felice Blangini",
+        "Ferdinand Hérold",
+        "Pierre Garat"
+      ],
+      "label": "EnPhases",
+      "date_critique": "2025-05-25",
+      "critique_url": "https://www.crescendo-magazine.be/lensemble-hexameron-ressuscite-les-salons-musicaux-sous-le-premier-empire/",
+      "millesime_annee": 2025,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2025",
+      "joker": true
+    },
+    {
+      "id": "amy-beach-lintensite-dramatique-au-service-de-linspiration",
+      "titre": "Amy Beach : l’intensité dramatique au service de l’inspiration",
+      "titre_critique": "Amy Beach : l’intensité dramatique au service de l’inspiration ",
+      "compositeurs": [
+        "Amy Beach"
+      ],
+      "label": "Solo Musica",
+      "date_critique": "2025-05-20",
+      "critique_url": "https://www.crescendo-magazine.be/amy-beach-lintensite-dramatique-au-service-de-linspiration/",
+      "millesime_annee": 2025,
+      "millesime_categorie": "matrimoine",
+      "millesime_libelle": "Millésime Matrimoine musical 2025",
+      "joker": true
+    },
+    {
+      "id": "en-mode-jubilatoire-beatrice-rana-et-lamsterdam-sinfonietta-illuminent-bach",
+      "titre": "En mode jubilatoire, Beatrice Rana et l’Amsterdam Sinfonietta illuminent  Bach",
+      "titre_critique": "En mode jubilatoire, Beatrice Rana et l’Amsterdam Sinfonietta illuminent  Bach ",
+      "compositeurs": [
+        "Johann Sebastian Bach"
+      ],
+      "label": null,
+      "date_critique": "2025-04-12",
+      "critique_url": "https://www.crescendo-magazine.be/en-mode-jubilatoire-beatrice-rana-et-lamsterdam-sinfonietta-illuminent-bach/",
+      "millesime_annee": 2025,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2025",
+      "joker": false
+    },
+    {
+      "id": "melodies-de-donizetti-volume-iii-michael-spyres-cisele-le-raffinement-francais",
+      "titre": "Mélodies de Donizetti, volume III :  Michael Spyres cisèle le raffinement français",
+      "titre_critique": "Mélodies de Donizetti, volume III :  Michael Spyres cisèle le raffinement français",
+      "compositeurs": [
+        "Gaetano Donizetti"
+      ],
+      "label": null,
+      "date_critique": "2025-03-18",
+      "critique_url": "https://www.crescendo-magazine.be/melodies-de-donizetti-volume-iii-michael-spyres-cisele-le-raffinement-francais/",
+      "millesime_annee": 2025,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2025",
+      "joker": true
+    },
+    {
+      "id": "debussy-chez-lui-par-francois-dumont",
+      "titre": "Debussy à domicile avec François Dumont",
+      "titre_critique": "Debussy à domicile avec François Dumont ",
+      "compositeurs": [
+        "Claude Debussy"
+      ],
+      "label": null,
+      "date_critique": "2025-02-17",
+      "critique_url": "https://www.crescendo-magazine.be/debussy-chez-lui-par-francois-dumont/",
+      "millesime_annee": 2025,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2025",
+      "joker": true
+    },
+    {
+      "id": "rafael-payare-et-lorchestre-symphonique-de-montreal-une-collaboration-fructueuse-au-service-de-la-musique-germanique-post-romantique",
+      "titre": "Rafael Payare et l’Orchestre Symphonique de Montréal : Une collaboration fructueuse au service de la musique germanique post-romantique",
+      "titre_critique": "Rafael Payare et l’Orchestre Symphonique de Montréal : Une collaboration fructueuse au service de la musique germanique post-romantique",
+      "compositeurs": [
+        "Arnold Schönberg"
+      ],
+      "label": "Pentatone",
+      "date_critique": "2025-02-01",
+      "critique_url": "https://www.crescendo-magazine.be/rafael-payare-et-lorchestre-symphonique-de-montreal-une-collaboration-fructueuse-au-service-de-la-musique-germanique-post-romantique/",
+      "millesime_annee": 2025,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2025",
+      "joker": true
+    },
+    {
+      "id": "florilege-eblouissant-de-pages-orchestrales-deugene-ysaye",
+      "titre": "Florilège éblouissant de pages orchestrales d’Eugène Ysaÿe",
+      "titre_critique": "Florilège éblouissant de pages orchestrales d’Eugène Ysaÿe",
+      "compositeurs": [],
+      "label": "Musique en Wallonie",
+      "date_critique": "2025-01-21",
+      "critique_url": "https://www.crescendo-magazine.be/florilege-eblouissant-de-pages-orchestrales-deugene-ysaye/",
+      "millesime_annee": 2025,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2025",
+      "joker": true
+    },
+    {
+      "id": "brahms-et-schubert-par-alexandre-kantorow-limpidite-et-profondeur",
+      "titre": "Brahms et Schubert par Alexandre Kantorow : limpidité et profondeur",
+      "titre_critique": "Brahms et Schubert par Alexandre Kantorow : limpidité et profondeur ",
+      "compositeurs": [
+        "Johannes Brahms",
+        "Franz Schubert",
+        "Franz Liszt"
+      ],
+      "label": null,
+      "date_critique": "2025-01-02",
+      "critique_url": "https://www.crescendo-magazine.be/brahms-et-schubert-par-alexandre-kantorow-limpidite-et-profondeur/",
+      "millesime_annee": 2025,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2025",
+      "joker": true
+    },
+    {
+      "id": "musique-de-chambre-de-johanna-senfter-la-meilleure-eleve-de-max-reger",
+      "titre": "Musique de chambre de Johanna Senfter, « la meilleure élève » de Max Reger",
+      "titre_critique": "Musique de chambre de Johanna Senfter, « la meilleure élève » de Max Reger ",
+      "compositeurs": [
+        "Johanna Senfter"
+      ],
+      "label": "CPO",
+      "date_critique": "2024-10-06",
+      "critique_url": "https://www.crescendo-magazine.be/musique-de-chambre-de-johanna-senfter-la-meilleure-eleve-de-max-reger/",
+      "millesime_annee": 2024,
+      "millesime_categorie": "matrimoine",
+      "millesime_libelle": "Millésime Matrimoine musical 2024",
+      "joker": false
+    },
+    {
+      "id": "hommage-a-catherine-collard-chez-erato",
+      "titre": "Hommage à Catherine Collard chez Erato",
+      "titre_critique": "Hommage à Catherine Collard chez Erato",
+      "compositeurs": [],
+      "label": "Erato",
+      "date_critique": "2024-10-01",
+      "critique_url": "https://www.crescendo-magazine.be/hommage-a-catherine-collard-chez-erato/",
+      "millesime_annee": 2024,
+      "millesime_categorie": "enregistrement_annee",
+      "millesime_libelle": "Enregistrement de l'année 2024",
+      "joker": true
+    },
+    {
+      "id": "aline-piboule-celebre-gabriel-faure-sur-un-piano-gaveau-de-1929",
+      "titre": "Aline Piboule célèbre Gabriel Fauré sur un piano Gaveau de 1929",
+      "titre_critique": "Aline Piboule célèbre Gabriel Fauré sur un piano Gaveau de 1929",
+      "compositeurs": [
+        "Gabriel Fauré"
+      ],
+      "label": "Harmonia Mundi",
+      "date_critique": "2024-09-29",
+      "critique_url": "https://www.crescendo-magazine.be/aline-piboule-celebre-gabriel-faure-sur-un-piano-gaveau-de-1929/",
+      "millesime_annee": 2024,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2024",
+      "joker": true
+    },
+    {
+      "id": "les-mondes-symphoniques-enchantees-de-margaret-brouwer",
+      "titre": "Les mondes symphoniques enchantées de Margaret Brouwer",
+      "titre_critique": "Les mondes symphoniques enchantées de Margaret Brouwer ",
+      "compositeurs": [],
+      "label": "Naxos",
+      "date_critique": "2024-08-20",
+      "critique_url": "https://www.crescendo-magazine.be/les-mondes-symphoniques-enchantees-de-margaret-brouwer/",
+      "millesime_annee": 2024,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2024",
+      "joker": true
+    },
+    {
+      "id": "john-adams-a-la-conquete-de-louest",
+      "titre": "John Adams à la conquête de l’Ouest",
+      "titre_critique": "John Adams à la conquête de l’Ouest ",
+      "compositeurs": [],
+      "label": "Nonesuch",
+      "date_critique": "2024-07-25",
+      "critique_url": "https://www.crescendo-magazine.be/john-adams-a-la-conquete-de-louest/",
+      "millesime_annee": 2024,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2024",
+      "joker": true
+    },
+    {
+      "id": "entre-italianisme-et-danse-francaise-premier-et-complet-enregistrement-des-sonates-de-pohle",
+      "titre": "Entre italianisme et danse française : premier et complet enregistrement des sonates de Pohle",
+      "titre_critique": "Entre italianisme et danse française : premier et complet enregistrement des sonates de Pohle",
+      "compositeurs": [
+        "David Pohle"
+      ],
+      "label": "Ricercar",
+      "date_critique": "2024-06-30",
+      "critique_url": "https://www.crescendo-magazine.be/entre-italianisme-et-danse-francaise-premier-et-complet-enregistrement-des-sonates-de-pohle/",
+      "millesime_annee": 2024,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2024",
+      "joker": true
+    },
+    {
+      "id": "schumann-et-ses-masques-retanne-au-clavier-de-sergey-tanin",
+      "titre": "Schumann et ses masques, retanné au clavier de Sergey Tanin",
+      "titre_critique": "Schumann et ses masques, retanné au clavier de Sergey Tanin ",
+      "compositeurs": [
+        "Robert Schumann"
+      ],
+      "label": "Prospero",
+      "date_critique": "2024-05-05",
+      "critique_url": "https://www.crescendo-magazine.be/schumann-et-ses-masques-retanne-au-clavier-de-sergey-tanin/",
+      "millesime_annee": 2024,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2024",
+      "joker": true
+    },
+    {
+      "id": "une-purcell-connection-defile-sur-le-clavecin-de-jean-luc-ho",
+      "titre": "Une Purcell connection défile sur le clavecin de Jean-Luc Ho",
+      "titre_critique": "Une Purcell connection défile sur le clavecin de Jean-Luc Ho",
+      "compositeurs": [],
+      "label": "Musica Ficta",
+      "date_critique": "2024-04-24",
+      "critique_url": "https://www.crescendo-magazine.be/une-purcell-connection-defile-sur-le-clavecin-de-jean-luc-ho/",
+      "millesime_annee": 2024,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2024",
+      "joker": true
+    },
+    {
+      "id": "happy-birthday-mr-smetana-semyon-bychkov-sublime-ma-vlast",
+      "titre": "Happy Birthday Mr Smetana ! Semyon Bychkov sublime Má Vlast",
+      "titre_critique": "Happy Birthday Mr Smetana ! Semyon Bychkov sublime Má Vlast",
+      "compositeurs": [
+        "Bedřich Smetana"
+      ],
+      "label": "Pentatone",
+      "date_critique": "2024-03-30",
+      "critique_url": "https://www.crescendo-magazine.be/happy-birthday-mr-smetana-semyon-bychkov-sublime-ma-vlast/",
+      "millesime_annee": 2024,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2024",
+      "joker": true
+    },
+    {
+      "id": "une-nouvelle-distribution-vocale-pour-une-irresistible-platee-de-rameau-au-palais-garnier",
+      "titre": "Une nouvelle distribution vocale pour une irrésistible Platée de Rameau au Palais Garnier",
+      "titre_critique": "Une nouvelle distribution vocale pour une irrésistible Platée de Rameau au Palais Garnier",
+      "compositeurs": [
+        "Jean-Philippe Rameau"
+      ],
+      "label": null,
+      "date_critique": "2024-03-21",
+      "critique_url": "https://www.crescendo-magazine.be/une-nouvelle-distribution-vocale-pour-une-irresistible-platee-de-rameau-au-palais-garnier/",
+      "millesime_annee": 2024,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2024",
+      "joker": true
+    },
+    {
+      "id": "bach-et-creation-contemporaine-une-fresque-cosmogonique-a-lorgelpark",
+      "titre": "Bach et création contemporaine : une fresque cosmogonique à l’Orgelpark",
+      "titre_critique": "Bach et création contemporaine : une fresque cosmogonique à l’Orgelpark",
+      "compositeurs": [
+        "Johann Sebastian Bach"
+      ],
+      "label": "Cobra Records",
+      "date_critique": "2024-03-14",
+      "critique_url": "https://www.crescendo-magazine.be/bach-et-creation-contemporaine-une-fresque-cosmogonique-a-lorgelpark/",
+      "millesime_annee": 2024,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2024",
+      "joker": true
+    },
+    {
+      "id": "messiaen-et-murail-reunis-autour-du-quatuor-pour-la-fin-du-temps",
+      "titre": "Messiaen et Murail, réunis autour du Quatuor pour la fin du Temps",
+      "titre_critique": "Messiaen et Murail, réunis autour du Quatuor pour la fin du Temps",
+      "compositeurs": [
+        "Olivier Messiaen",
+        "Tristan Murail"
+      ],
+      "label": "Alpha Classics",
+      "date_critique": "2024-02-29",
+      "critique_url": "https://www.crescendo-magazine.be/messiaen-et-murail-reunis-autour-du-quatuor-pour-la-fin-du-temps/",
+      "millesime_annee": 2024,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2024",
+      "joker": false
+    },
+    {
+      "id": "daphnis-et-alcimadure-lopera-baroque-occitan-de-cassanea-de-mondonville",
+      "titre": "Daphnis et Alcimadure, l’opéra baroque occitan de Cassanéa de Mondonville",
+      "titre_critique": "Daphnis et Alcimadure, l’opéra baroque occitan de Cassanéa de Mondonville",
+      "compositeurs": [
+        "de Mondonville"
+      ],
+      "label": "Glossa",
+      "date_critique": "2024-01-05",
+      "critique_url": "https://www.crescendo-magazine.be/daphnis-et-alcimadure-lopera-baroque-occitan-de-cassanea-de-mondonville/",
+      "millesime_annee": 2024,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2024",
+      "joker": true
+    },
+    {
+      "id": "la-princesse-de-trebizonde-de-jacques-offenbach",
+      "titre": "La princesse de Trébizonde de Jacques Offenbach",
+      "titre_critique": "La princesse de Trébizonde de Jacques Offenbach",
+      "compositeurs": [
+        "Jacques Offenbach"
+      ],
+      "label": null,
+      "date_critique": "2023-11-02",
+      "critique_url": "https://www.crescendo-magazine.be/la-princesse-de-trebizonde-de-jacques-offenbach/",
+      "millesime_annee": 2023,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2023",
+      "joker": true
+    },
+    {
+      "id": "nicholas-angelich-le-plus-beau-des-hommages",
+      "titre": "Nicholas Angelich, le plus beau des hommages",
+      "titre_critique": "Nicholas Angelich, le plus beau des hommages",
+      "compositeurs": [
+        "Modeste Moussorgski"
+      ],
+      "label": "Warner Classics",
+      "date_critique": "2023-10-02",
+      "critique_url": "https://www.crescendo-magazine.be/nicholas-angelich-le-plus-beau-des-hommages/",
+      "millesime_annee": 2023,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2023",
+      "joker": true
+    },
+    {
+      "id": "vibrant-hommage-au-mythe-dorphee-dans-le-paysage-sonore-de-la-reforme-carolingienne",
+      "titre": "Vibrant hommage au mythe d’Orphée, dans le paysage sonore de la réforme carolingienne",
+      "titre_critique": "Vibrant hommage au mythe d’Orphée, dans le paysage sonore de la réforme carolingienne",
+      "compositeurs": [
+        "Petrus Abalaerdus",
+        "Kloster Einsiedeln"
+      ],
+      "label": "Christophorus",
+      "date_critique": "2023-09-19",
+      "critique_url": "https://www.crescendo-magazine.be/vibrant-hommage-au-mythe-dorphee-dans-le-paysage-sonore-de-la-reforme-carolingienne/",
+      "millesime_annee": 2023,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2023",
+      "joker": true
+    },
+    {
+      "id": "franz-liszt-et-francesco-piemontesi-des-affinites-qui-coulent-de-source",
+      "titre": "Franz Liszt et Francesco Piemontesi : des affinités qui coulent de source",
+      "titre_critique": "Franz Liszt et Francesco Piemontesi : des affinités qui coulent de source ",
+      "compositeurs": [
+        "Franz Liszt"
+      ],
+      "label": "Pentatone",
+      "date_critique": "2023-09-17",
+      "critique_url": "https://www.crescendo-magazine.be/franz-liszt-et-francesco-piemontesi-des-affinites-qui-coulent-de-source/",
+      "millesime_annee": 2023,
+      "millesime_categorie": "enregistrement_annee",
+      "millesime_libelle": "Enregistrement de l'année 2023",
+      "joker": true
+    },
+    {
+      "id": "musique-chorale-de-kaija-saariaho-un-hommage-imprevisible-a-la-disparue",
+      "titre": "Musique chorale de Kaija Saariaho : un hommage imprévisible à la disparue",
+      "titre_critique": "Musique chorale de Kaija Saariaho : un hommage imprévisible à la disparue",
+      "compositeurs": [
+        "Kaija Saariaho"
+      ],
+      "label": "BIS Records",
+      "date_critique": "2023-08-11",
+      "critique_url": "https://www.crescendo-magazine.be/musique-chorale-de-kaija-saariaho-un-hommage-imprevisible-a-la-disparue/",
+      "millesime_annee": 2023,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2023",
+      "joker": true
+    },
+    {
+      "id": "claude-debussy-par-jean-paul-gasparian",
+      "titre": "Claude Debussy par Jean-Paul Gasparian",
+      "titre_critique": "Claude Debussy par Jean-Paul Gasparian",
+      "compositeurs": [
+        "Claude Debussy"
+      ],
+      "label": "Naïve",
+      "date_critique": "2023-07-17",
+      "critique_url": "https://www.crescendo-magazine.be/claude-debussy-par-jean-paul-gasparian/",
+      "millesime_annee": 2023,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2023",
+      "joker": true
+    },
+    {
+      "id": "magistral-programme-lisztien-sur-le-colosse-de-la-hofkirche-de-lucerne",
+      "titre": "Magistral programme lisztien sur le colosse de la Hofkirche de Lucerne",
+      "titre_critique": "Magistral programme lisztien sur le colosse de la Hofkirche de Lucerne",
+      "compositeurs": [
+        "Franz Liszt"
+      ],
+      "label": "Audite",
+      "date_critique": "2023-07-10",
+      "critique_url": "https://www.crescendo-magazine.be/magistral-programme-lisztien-sur-le-colosse-de-la-hofkirche-de-lucerne/",
+      "millesime_annee": 2023,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2023",
+      "joker": true
+    },
+    {
+      "id": "la-terrifiante-tosca-de-barrie-kosky-a-amsterdam",
+      "titre": "La terrifiante Tosca de Barrie Kosky à Amsterdam",
+      "titre_critique": "La terrifiante Tosca de Barrie Kosky à Amsterdam",
+      "compositeurs": [
+        "Giacomo Puccini"
+      ],
+      "label": "Naxos",
+      "date_critique": "2023-05-26",
+      "critique_url": "https://www.crescendo-magazine.be/la-terrifiante-tosca-de-barrie-kosky-a-amsterdam/",
+      "millesime_annee": 2023,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2023",
+      "joker": false
+    },
+    {
+      "id": "les-mondes-poetiques-dadrien-tsilogiannis",
+      "titre": "Les mondes poétiques d’Adrien Tsilogiannis",
+      "titre_critique": "Les mondes poétiques d’Adrien Tsilogiannis",
+      "compositeurs": [],
+      "label": "Cyprès",
+      "date_critique": "2023-04-08",
+      "critique_url": "https://www.crescendo-magazine.be/les-mondes-poetiques-dadrien-tsilogiannis/",
+      "millesime_annee": 2023,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2023",
+      "joker": true
+    },
+    {
+      "id": "les-multiples-splendeurs-de-franz-schreker",
+      "titre": "Les multiples  splendeurs de Franz Schreker",
+      "titre_critique": "Les multiples  splendeurs de Franz Schreker ",
+      "compositeurs": [
+        "Franz Schreker"
+      ],
+      "label": null,
+      "date_critique": "2023-03-21",
+      "critique_url": "https://www.crescendo-magazine.be/les-multiples-splendeurs-de-franz-schreker/",
+      "millesime_annee": 2023,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2023",
+      "joker": true
+    },
+    {
+      "id": "les-cuivres-et-les-rites-de-passage-dans-le-repertoire-baroque-austro-allemand",
+      "titre": "Les cuivres et les rites de passage dans le répertoire baroque austro-allemand",
+      "titre_critique": "Les cuivres et les rites de passage dans le répertoire baroque austro-allemand",
+      "compositeurs": [
+        "Ludwig van Beethoven",
+        "Heinrich Schütz"
+      ],
+      "label": "Channel Classics",
+      "date_critique": "2023-02-04",
+      "critique_url": "https://www.crescendo-magazine.be/les-cuivres-et-les-rites-de-passage-dans-le-repertoire-baroque-austro-allemand/",
+      "millesime_annee": 2023,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2023",
+      "joker": true
+    },
+    {
+      "id": "influence-croisee-entre-venise-et-la-cour-de-dresde-zefiro-tire-un-feu-dartifice",
+      "titre": "Influence croisée entre Venise et la Cour de Dresde : Zefiro tire un feu d’artifice !",
+      "titre_critique": "Influence croisée entre Venise et la Cour de Dresde : Zefiro tire un feu d’artifice !",
+      "compositeurs": [
+        "Francesco Maria Veracini",
+        "Georg Pisendel",
+        "Antonio Lotti",
+        "Johann David Heinichen",
+        "Jan Dismas Zelenka",
+        "Antonio Vivaldi"
+      ],
+      "label": "Arcana",
+      "date_critique": "2022-12-17",
+      "critique_url": "https://www.crescendo-magazine.be/influence-croisee-entre-venise-et-la-cour-de-dresde-zefiro-tire-un-feu-dartifice/",
+      "millesime_annee": 2023,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2023",
+      "joker": true
+    },
+    {
+      "id": "le-coq-dor-de-rimsky-korsakov-mis-en-scene-par-barrie-kosky-une-vision-cauchemardesque",
+      "titre": "Le Coq d’or de Rimsky-Korsakov mis en scène par Barrie Kosky :   une vision cauchemardesque",
+      "titre_critique": "Le Coq d’or de Rimsky-Korsakov mis en scène par Barrie Kosky :   une vision cauchemardesque",
+      "compositeurs": [
+        "Nikolaï Rimski-Korsakov"
+      ],
+      "label": "Naxos",
+      "date_critique": "2022-10-25",
+      "critique_url": "https://www.crescendo-magazine.be/le-coq-dor-de-rimsky-korsakov-mis-en-scene-par-barrie-kosky-une-vision-cauchemardesque/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2022",
+      "joker": true
+    },
+    {
+      "id": "ingrid-haebler-en-toute-objectivite",
+      "titre": "Ingrid Haebler, en toute objectivité",
+      "titre_critique": "Ingrid Haebler, en toute objectivité ",
+      "compositeurs": [],
+      "label": "Decca",
+      "date_critique": "2022-09-27",
+      "critique_url": "https://www.crescendo-magazine.be/ingrid-haebler-en-toute-objectivite/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2022",
+      "joker": true
+    },
+    {
+      "id": "louis-vierne-par-laurent-wagschal",
+      "titre": "Louis Vierne par Laurent Wagschal",
+      "titre_critique": "Louis Vierne par Laurent Wagschal ",
+      "compositeurs": [
+        "Louis Vierne"
+      ],
+      "label": "Indesens",
+      "date_critique": "2022-09-12",
+      "critique_url": "https://www.crescendo-magazine.be/louis-vierne-par-laurent-wagschal/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2022",
+      "joker": true
+    },
+    {
+      "id": "lextase-de-la-vitesse-la-fulgurante-integrale-danoise-des-symphonies-de-brahms-par-adam-fischer",
+      "titre": "L’extase de la vitesse : la fulgurante intégrale danoise des Symphonies de Brahms par Ádám Fischer",
+      "titre_critique": "L’extase de la vitesse : la fulgurante intégrale danoise des Symphonies de Brahms par Ádám Fischer ",
+      "compositeurs": [
+        "Johannes Brahms"
+      ],
+      "label": "Naxos",
+      "date_critique": "2022-08-28",
+      "critique_url": "https://www.crescendo-magazine.be/lextase-de-la-vitesse-la-fulgurante-integrale-danoise-des-symphonies-de-brahms-par-adam-fischer/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2022",
+      "joker": true
+    },
+    {
+      "id": "messiaen-exceptionnels-canyons-aux-etoiles",
+      "titre": "Messiaen : exceptionnels Canyons aux étoiles",
+      "titre_critique": "Messiaen : exceptionnels Canyons aux étoiles",
+      "compositeurs": [
+        "Olivier Messiaen"
+      ],
+      "label": "Mirare",
+      "date_critique": "2022-08-23",
+      "critique_url": "https://www.crescendo-magazine.be/messiaen-exceptionnels-canyons-aux-etoiles/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2022",
+      "joker": true
+    },
+    {
+      "id": "blue-opera-des-temps-contemporains",
+      "titre": "Blue, opéra des temps contemporains",
+      "titre_critique": "Blue, opéra des temps contemporains ",
+      "compositeurs": [],
+      "label": "Pentatone",
+      "date_critique": "2022-08-11",
+      "critique_url": "https://www.crescendo-magazine.be/blue-opera-des-temps-contemporains/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2022",
+      "joker": true
+    },
+    {
+      "id": "les-classiques-revisites-par-hakan-hardenberger-et-fabien-gabel",
+      "titre": "Les classiques revisités par Håkan Hardenberger et Fabien Gabel",
+      "titre_critique": "Les classiques revisités par Håkan Hardenberger et Fabien Gabel ",
+      "compositeurs": [
+        "Henri Tomasi",
+        "Betsy Jolas",
+        "André Jolivet",
+        "Florent Schmitt"
+      ],
+      "label": "BIS Records",
+      "date_critique": "2022-07-18",
+      "critique_url": "https://www.crescendo-magazine.be/les-classiques-revisites-par-hakan-hardenberger-et-fabien-gabel/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "enregistrement_annee",
+      "millesime_libelle": "Enregistrement de l'année 2022",
+      "joker": true
+    },
+    {
+      "id": "hommage-a-evgeny-svetlanov",
+      "titre": "Hommage à Evgeny Svetlanov",
+      "titre_critique": "Hommage à Evgeny Svetlanov",
+      "compositeurs": [
+        "Igor Stravinski",
+        "Evgeny Svetlanov"
+      ],
+      "label": "Warner Classics",
+      "date_critique": "2022-06-01",
+      "critique_url": "https://www.crescendo-magazine.be/hommage-a-evgeny-svetlanov/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2022",
+      "joker": true
+    },
+    {
+      "id": "bertrand-chamayou-et-les-vingt-regards-sur-lenfant-jesus",
+      "titre": "Bertrand Chamayou et les Vingt regards sur l’Enfant-Jésus",
+      "titre_critique": "Bertrand Chamayou et les Vingt regards sur l’Enfant-Jésus ",
+      "compositeurs": [
+        "Toru Takemitsu",
+        "Olivier Messiaen",
+        "Jonathan Harvey"
+      ],
+      "label": "Erato",
+      "date_critique": "2022-06-01",
+      "critique_url": "https://www.crescendo-magazine.be/bertrand-chamayou-et-les-vingt-regards-sur-lenfant-jesus/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2022",
+      "joker": true
+    },
+    {
+      "id": "julien-libeer-ose-le-dialogue-entre-le-clavier-bien-tempere-de-bach-et-la-posterite",
+      "titre": "Julien Libeer ose le dialogue entre le Clavier bien tempéré de Bach et la postérité",
+      "titre_critique": "Julien Libeer ose le dialogue entre le Clavier bien tempéré de Bach et la postérité ",
+      "compositeurs": [],
+      "label": "Harmonia Mundi",
+      "date_critique": "2022-05-02",
+      "critique_url": "https://www.crescendo-magazine.be/julien-libeer-ose-le-dialogue-entre-le-clavier-bien-tempere-de-bach-et-la-posterite/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2022",
+      "joker": true
+    },
+    {
+      "id": "flamboyante-interpretation-de-loratorio-de-la-resurrection-de-cpe-bac",
+      "titre": "Flamboyante interprétation de l’oratorio de la Résurrection de CPE Bach",
+      "titre_critique": "Flamboyante interprétation de l’oratorio de la Résurrection de CPE Bach",
+      "compositeurs": [
+        "Carl Philipp Emanuel Bach"
+      ],
+      "label": "Passacaille",
+      "date_critique": "2022-04-17",
+      "critique_url": "https://www.crescendo-magazine.be/flamboyante-interpretation-de-loratorio-de-la-resurrection-de-cpe-bac/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2022",
+      "joker": true
+    },
+    {
+      "id": "delicieux-recital-de-raretes-galantes-sur-quatre-claviers-en-solo-et-duo",
+      "titre": "Délicieux récital de raretés galantes sur quatre claviers en solo et duo",
+      "titre_critique": "Délicieux récital de raretés galantes sur quatre claviers en solo et duo",
+      "compositeurs": [
+        "Wolfgang Amadeus Mozart",
+        "Thomas Arne",
+        "Siegfried Schmiedt",
+        "Johann Wilhelm Hässler",
+        "Georg Simon Löhlein",
+        "Johann Christoph Kellner",
+        "George Berg",
+        "Johann Friedrich Reichardt",
+        "Georg Christoph Wagenseil",
+        "Johann Ludwig Stanzen"
+      ],
+      "label": null,
+      "date_critique": "2022-03-26",
+      "critique_url": "https://www.crescendo-magazine.be/delicieux-recital-de-raretes-galantes-sur-quatre-claviers-en-solo-et-duo/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2022",
+      "joker": true
+    },
+    {
+      "id": "alarcon-livre-une-version-superlative-de-semele-un-chef-doeuvre-de-handel",
+      "titre": "Alarcón livre une version superlative de Sémélé, un chef-d’œuvre de Handel",
+      "titre_critique": "Alarcón livre une version superlative de Sémélé, un chef-d’œuvre de Handel ",
+      "compositeurs": [
+        "Georg Friedrich Händel"
+      ],
+      "label": "Ricercar",
+      "date_critique": "2022-02-23",
+      "critique_url": "https://www.crescendo-magazine.be/alarcon-livre-une-version-superlative-de-semele-un-chef-doeuvre-de-handel/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2022",
+      "joker": true
+    },
+    {
+      "id": "la-pleiade-brille-dans-le-ciel-strasbourgeois",
+      "titre": "La Pléiade brille dans le ciel strasbourgeois",
+      "titre_critique": "La Pléiade brille dans le ciel strasbourgeois",
+      "compositeurs": [
+        "Iannis Xenakis"
+      ],
+      "label": null,
+      "date_critique": "2022-02-16",
+      "critique_url": "https://www.crescendo-magazine.be/la-pleiade-brille-dans-le-ciel-strasbourgeois/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2022",
+      "joker": true
+    },
+    {
+      "id": "flutes-a-bec-en-duo-du-moyen-age-a-nos-jours-un-must",
+      "titre": "1987) : Cantigas I. Munich, Bayerische Staatsbibliothek, Mus. Ms. 260 (c1540) : Agnus Dei (Pierre de la Rue, Antoine Brumel, Matheus Gascogne, anonyme). Glen Shannon (",
+      "titre_critique": "Flûtes à bec en duo, du Moyen-Âge à nos jours : un must",
+      "compositeurs": [
+        "Georg Philipp Telemann",
+        "Johann Sebastian Bach",
+        "Ralph Vaughan Williams",
+        "de Montserrat",
+        "Giuseppe Sammartini",
+        "Stefan Franz"
+      ],
+      "label": "Aeolus",
+      "date_critique": "2021-10-20",
+      "critique_url": "https://www.crescendo-magazine.be/flutes-a-bec-en-duo-du-moyen-age-a-nos-jours-un-must/",
+      "millesime_annee": 2022,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2022",
+      "joker": true
+    },
+    {
+      "id": "cesar-franck-choral-de-lautel-au-salon",
+      "titre": "César Franck choral : de l’autel au salon",
+      "titre_critique": "César Franck choral : de l’autel au salon ",
+      "compositeurs": [
+        "César Franck"
+      ],
+      "label": "Musique en Wallonie",
+      "date_critique": "2021-11-05",
+      "critique_url": "https://www.crescendo-magazine.be/cesar-franck-choral-de-lautel-au-salon/",
+      "millesime_annee": 2021,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2021",
+      "joker": true
+    },
+    {
+      "id": "la-fascination-de-satyagraha-opera-philosophico-politique-de-philip-glass-au-metropolitan",
+      "titre": "La fascination de Satyagraha, opéra philosophico-politique de Philip Glass, au Metropolitan",
+      "titre_critique": "La fascination de Satyagraha, opéra philosophico-politique de Philip Glass, au Metropolitan ",
+      "compositeurs": [
+        "Philip Glass"
+      ],
+      "label": null,
+      "date_critique": "2021-10-06",
+      "critique_url": "https://www.crescendo-magazine.be/la-fascination-de-satyagraha-opera-philosophico-politique-de-philip-glass-au-metropolitan/",
+      "millesime_annee": 2021,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2021",
+      "joker": true
+    },
+    {
+      "id": "furtwangler-en-integrale",
+      "titre": "Furtwängler en intégrale",
+      "titre_critique": "Furtwängler en intégrale ",
+      "compositeurs": [],
+      "label": "Warner Classics",
+      "date_critique": "2021-09-22",
+      "critique_url": "https://www.crescendo-magazine.be/furtwangler-en-integrale/",
+      "millesime_annee": 2021,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2021",
+      "joker": true
+    },
+    {
+      "id": "die-tote-stadt-a-munich",
+      "titre": "Die Tote Stadt à Munich",
+      "titre_critique": "Die Tote Stadt à Munich ",
+      "compositeurs": [
+        "Erich Wolfgang Korngold"
+      ],
+      "label": "Bayerische Staatsoper Recordings",
+      "date_critique": "2021-08-14",
+      "critique_url": "https://www.crescendo-magazine.be/die-tote-stadt-a-munich/",
+      "millesime_annee": 2021,
+      "millesime_categorie": "enregistrement_annee",
+      "millesime_libelle": "Enregistrement de l'année 2021",
+      "joker": true
+    },
+    {
+      "id": "christophe-bertrand-vertiges-du-temps",
+      "titre": "Christophe Bertrand, vertiges du temps",
+      "titre_critique": "Christophe Bertrand, vertiges du temps ",
+      "compositeurs": [
+        "Christophe Bertrand"
+      ],
+      "label": "Bastille Musique",
+      "date_critique": "2021-07-24",
+      "critique_url": "https://www.crescendo-magazine.be/christophe-bertrand-vertiges-du-temps/",
+      "millesime_annee": 2021,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2021",
+      "joker": true
+    },
+    {
+      "id": "sigismondo-dindia-les-fremissements-de-toutes-les-emotions-humaines",
+      "titre": "Sigismondo d’India : les frémissements de toutes les émotions humaines",
+      "titre_critique": "Sigismondo d’India : les frémissements de toutes les émotions humaines",
+      "compositeurs": [],
+      "label": "Ricercar",
+      "date_critique": "2021-06-18",
+      "critique_url": "https://www.crescendo-magazine.be/sigismondo-dindia-les-fremissements-de-toutes-les-emotions-humaines/",
+      "millesime_annee": 2021,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2021",
+      "joker": true
+    },
+    {
+      "id": "musique-francaise-avec-vents-solistes-orchestre-de-paris-indesens",
+      "titre": "Musique française avec vents par les solistes de l'Orchestre de Paris",
+      "titre_critique": null,
+      "compositeurs": [
+        "musique française"
+      ],
+      "label": "Indesens",
+      "date_critique": "2021-06-01",
+      "critique_url": "https://www.crescendo-magazine.be/musique-francaise-avec-vents-par-les-solistes-de-lorchestre-de-paris/",
+      "millesime_annee": 2021,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2021",
+      "joker": false
+    },
+    {
+      "id": "boismortier-par-le-neumeyer-consort-le-tresor-de-lapparence",
+      "titre": "Boismortier par le Neumeyer Consort : le trésor de l’apparence",
+      "titre_critique": "Boismortier par le Neumeyer Consort : le trésor de l’apparence",
+      "compositeurs": [
+        "Joseph Bodin de Boismortier"
+      ],
+      "label": "Christophorus",
+      "date_critique": "2021-05-20",
+      "critique_url": "https://www.crescendo-magazine.be/boismortier-par-le-neumeyer-consort-le-tresor-de-lapparence/",
+      "millesime_annee": 2021,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2021",
+      "joker": true
+    },
+    {
+      "id": "berio-et-la-quintessence-de-la-voix-avec-lucile-richardot-et-les-cris-de-paris",
+      "titre": "Berio et la quintessence de la voix, avec Lucile Richardot et les Cris de Paris",
+      "titre_critique": "Berio et la quintessence de la voix, avec Lucile Richardot et les Cris de Paris ",
+      "compositeurs": [],
+      "label": "Harmonia Mundi",
+      "date_critique": "2021-05-05",
+      "critique_url": "https://www.crescendo-magazine.be/berio-et-la-quintessence-de-la-voix-avec-lucile-richardot-et-les-cris-de-paris/",
+      "millesime_annee": 2021,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2021",
+      "joker": true
+    },
+    {
+      "id": "philippe-pierlot-et-le-collegium-vocale-de-gand-deux-cantates-de-bach-tressees-en-rais-de-coeur",
+      "titre": "Philippe Pierlot et le Collegium Vocale de Gand : deux cantates de Bach tressées en rais-de-cœur",
+      "titre_critique": "Philippe Pierlot et le Collegium Vocale de Gand : deux cantates de Bach tressées en rais-de-cœur ",
+      "compositeurs": [
+        "Johann Sebastian Bach"
+      ],
+      "label": "Mirare",
+      "date_critique": "2021-03-30",
+      "critique_url": "https://www.crescendo-magazine.be/philippe-pierlot-et-le-collegium-vocale-de-gand-deux-cantates-de-bach-tressees-en-rais-de-coeur/",
+      "millesime_annee": 2021,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2021",
+      "joker": true
+    },
+    {
+      "id": "aline-piboule-le-voyage-pianistique-inattendu",
+      "titre": "Aline Piboule, le voyage pianistique inattendu",
+      "titre_critique": "Aline Piboule, le voyage pianistique inattendu ",
+      "compositeurs": [
+        "Gustave Samazeuilh",
+        "Abel Decaux",
+        "Octave Ferroud",
+        "Louis Aubert"
+      ],
+      "label": "Arts de Monte-Carlo",
+      "date_critique": "2021-03-24",
+      "critique_url": "https://www.crescendo-magazine.be/aline-piboule-le-voyage-pianistique-inattendu/",
+      "millesime_annee": 2021,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2021",
+      "joker": true
+    },
+    {
+      "id": "lonpl-tabea-zimmermann-et-renaud-capucon-limpides-dans-des-oeuvres-troublantes-de-michael-jarrell",
+      "titre": "L’ONPL, Tabea Zimmermann et Renaud Capuçon limpides dans des œuvres troublantes de Michael Jarrell",
+      "titre_critique": "L’ONPL, Tabea Zimmermann et Renaud Capuçon limpides dans des œuvres troublantes de Michael Jarrell",
+      "compositeurs": [],
+      "label": "BIS Records",
+      "date_critique": "2021-03-16",
+      "critique_url": "https://www.crescendo-magazine.be/lonpl-tabea-zimmermann-et-renaud-capucon-limpides-dans-des-oeuvres-troublantes-de-michael-jarrell/",
+      "millesime_annee": 2021,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2021",
+      "joker": true
+    },
+    {
+      "id": "the-only-one-par-louis-andriessen",
+      "titre": "The Only One par Louis Andriessen",
+      "titre_critique": "The Only One par Louis Andriessen ",
+      "compositeurs": [],
+      "label": "Nonesuch",
+      "date_critique": "2021-03-10",
+      "critique_url": "https://www.crescendo-magazine.be/the-only-one-par-louis-andriessen/",
+      "millesime_annee": 2021,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2021",
+      "joker": true
+    },
+    {
+      "id": "rock-et-heroic-fantasy-a-lorgue-etonnant-spectaculaire-et-contagieux",
+      "titre": "Rock et Heroic Fantasy… à l’orgue. Étonnant, spectaculaire et contagieux.",
+      "titre_critique": "Rock et Heroic Fantasy… à l’orgue. Étonnant, spectaculaire et contagieux.",
+      "compositeurs": [],
+      "label": "Toccata Classics",
+      "date_critique": "2020-12-22",
+      "critique_url": "https://www.crescendo-magazine.be/rock-et-heroic-fantasy-a-lorgue-etonnant-spectaculaire-et-contagieux/",
+      "millesime_annee": 2021,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2021",
+      "joker": true
+    }
+  ]
+}
