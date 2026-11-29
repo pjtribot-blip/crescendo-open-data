@@ -1,0 +1,40 @@
+# Crescendo Open Data
+
+Données ouvertes de **Crescendo Magazine** (Bruxelles, magazine indépendant de musique classique fondé en 1993) et de l'**ICMA Archive** (palmarès des International Classical Music Awards depuis 2011). Mises à jour automatiquement chaque lundi.
+
+*Open data from Crescendo Magazine (Brussels, independent classical music magazine, since 1993) and the ICMA Archive (International Classical Music Awards winners since 2011). Updated automatically every Monday.*
+
+## Fichiers / Files
+
+| Fichier | Contenu | Licence |
+|---|---|---|
+| [`data/icma_palmares.csv`](data/icma_palmares.csv) · [`.json`](data/icma_palmares.json) | Tous les prix ICMA depuis 2011 : année, catégorie, lauréat, album, label, référence, compositeurs, interprètes (avec rôle), ex aequo, texte du jury, et lien vers la critique Crescendo quand le disque a été chroniqué | CC BY 4.0 |
+| [`data/crescendo_millesimes.csv`](data/crescendo_millesimes.csv) · [`.json`](data/crescendo_millesimes.json) | Les Millésimes Crescendo : la sélection annuelle des meilleurs enregistrements de l'année selon la rédaction, avec lien vers la critique | CC BY-NC-SA 4.0 |
+| [`data/crescendo_jokers.csv`](data/crescendo_jokers.csv) · [`.json`](data/crescendo_jokers.json) | Les Jokers Crescendo : les coups de cœur de la rédaction, avec lien vers la critique | CC BY-NC-SA 4.0 |
+
+Accès direct (raw) :
+
+```
+https://raw.githubusercontent.com/pjtribot-blip/crescendo-open-data/main/data/icma_palmares.csv
+https://raw.githubusercontent.com/pjtribot-blip/crescendo-open-data/main/data/crescendo_millesimes.csv
+https://raw.githubusercontent.com/pjtribot-blip/crescendo-open-data/main/data/crescendo_jokers.csv
+```
+
+Dans les CSV, les listes (compositeurs, interprètes) sont séparées par `; `.
+
+## Citer / Cite
+
+- ICMA : « Source : ICMA Archive, compilé par Pierre-Jean Tribot » — palmarès officiel : https://www.icma-info.com
+- Millésimes et Jokers : « Source : Crescendo Magazine », avec le lien vers la critique (colonne `critique_url`).
+
+## Autres accès / Other access
+
+- Phono.Crescendo, base de 5 000+ critiques : https://phono.crescendo-magazine.be
+- Serveur MCP pour assistants IA (lecture seule, sans clé) : `https://phono.crescendo-magazine.be/mcp` — inscrit au registre officiel MCP sous `be.crescendo-magazine.phono/phono-crescendo`
+- Résumé pour les IA : https://phono.crescendo-magazine.be/llms.txt
+
+## Mise à jour
+
+`node scripts/build.mjs` régénère `data/` (sans dépendance). Le workflow GitHub Actions le lance chaque lundi et publie les changements.
+
+Contact : Pierre-Jean Tribot, rédacteur en chef de Crescendo Magazine — https://www.crescendo-magazine.be
