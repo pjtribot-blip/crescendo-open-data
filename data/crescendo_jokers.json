@@ -1,7 +1,7 @@
 {
   "source": "Crescendo Magazine — Phono.Crescendo (https://phono.crescendo-magazine.be)",
   "license": "CC BY-NC-SA 4.0",
-  "generated": "2026-11-29T08:40:53.282Z",
+  "generated": "2026-11-30T15:11:18.651Z",
   "total": 1077,
   "data": [
     {
@@ -26,7 +26,7 @@
       "titre": "Vox Luminis sert dans la transparence la gravité habitée des deux Requiem de Lassus",
       "titre_critique": "Vox Luminis sert dans la transparence la gravité habitée des deux Requiem de Lassus",
       "compositeurs": [
-        "Roland de Lassus"
+        "Orlando di Lasso"
       ],
       "label": "Ricercar",
       "date_critique": "2026-11-19",
@@ -108,9 +108,9 @@
       "label": null,
       "date_critique": "2026-10-29",
       "critique_url": "https://www.crescendo-magazine.be/le-sacre-et-daphnis-par-rafael-payare-un-millesime-majeur/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
       "joker": true
     },
     {
@@ -138,9 +138,9 @@
       "label": null,
       "date_critique": "2026-10-28",
       "critique_url": "https://www.crescendo-magazine.be/les-modernites-de-william-grant-still/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "enregistrement_annee",
+      "millesime_libelle": "Enregistrement de l'année 2026",
       "joker": true
     },
     {
@@ -153,9 +153,9 @@
       "label": null,
       "date_critique": "2026-10-25",
       "critique_url": "https://www.crescendo-magazine.be/fort-de-ses-ensembles-maison-ricercar-publie-la-premiere-integrale-des-oeuvres-disponibles-des-ancetres-de-bach/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
       "joker": true
     },
     {
@@ -183,9 +183,9 @@
       "label": "Harmonia Mundi",
       "date_critique": "2026-10-21",
       "critique_url": "https://www.crescendo-magazine.be/emilie-mayer-un-maillon-essentiel-de-la-musique-romantique-allemande/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
       "joker": true
     },
     {
@@ -223,14 +223,14 @@
       "titre": "Tālivaldis Ķeniņš, l'exil et la fugue",
       "titre_critique": "Tālivaldis Ķeniņš, l'exil et la fugue",
       "compositeurs": [
-        "ālivaldis Ķeniņš"
+        "Tālivaldis Ķeniņš"
       ],
       "label": null,
       "date_critique": "2026-10-13",
       "critique_url": "https://www.crescendo-magazine.be/talivaldis-kenins-lexil-et-la-fugue/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
       "joker": true
     },
     {
@@ -262,14 +262,14 @@
         "Robert Schumann",
         "Modeste Moussorgski",
         "Gabriel Fauré",
-        "Claude Debussy ("
+        "Claude Debussy"
       ],
       "label": null,
       "date_critique": "2026-09-22",
       "critique_url": "https://www.crescendo-magazine.be/alice-ader-un-juste-hommage-discographique/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
       "joker": true
     },
     {
@@ -301,9 +301,9 @@
       "label": null,
       "date_critique": "2026-09-14",
       "critique_url": "https://www.crescendo-magazine.be/apres-ses-rayonnants-concertos-de-mozart-la-flute-danna-besson-recidive-avec-les-quatuors/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
       "joker": true
     },
     {
@@ -451,9 +451,9 @@
       "label": null,
       "date_critique": "2026-07-02",
       "critique_url": "https://www.crescendo-magazine.be/mel-bonis-la-consecration-orchestrale/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
       "joker": true
     },
     {
@@ -527,9 +527,9 @@
       "label": null,
       "date_critique": "2026-06-17",
       "critique_url": "https://www.crescendo-magazine.be/ferveur-italienne/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
       "joker": true
     },
     {
@@ -557,9 +557,9 @@
       "label": "Linn",
       "date_critique": "2026-06-13",
       "critique_url": "https://www.crescendo-magazine.be/a-dublin-ville-de-sa-creation-le-messie-repeint-al-fresco-par-peter-whelan/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
       "joker": true
     },
     {
@@ -572,9 +572,9 @@
       "label": null,
       "date_critique": "2026-06-04",
       "critique_url": "https://www.crescendo-magazine.be/avec-ludovic-morlot-a-barcelone-une-plongee-dans-la-fascination-symphonique-de-raquel-garcia-tomas/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "prix_special",
+      "millesime_libelle": "Prix Bernadette Beyne & Michelle Debra 2026",
       "joker": true
     },
     {
@@ -653,9 +653,9 @@
       "label": null,
       "date_critique": "2026-05-21",
       "critique_url": "https://www.crescendo-magazine.be/benoit-mernier-le-tranquille-chemin-de-lidentite/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
       "joker": true
     },
     {
@@ -663,7 +663,8 @@
       "titre": "Bomba Flamenca : Simon-Pierre Bestion embrase les funérailles imaginaires de Charles Quint",
       "titre_critique": "Bomba Flamenca : Simon-Pierre Bestion embrase les funérailles imaginaires de Charles Quint",
       "compositeurs": [
-        "Clément Janequin (c"
+        "Clément Janequin",
+        "Mateo Flecha"
       ],
       "label": null,
       "date_critique": "2026-05-17",
@@ -684,7 +685,7 @@
         "Firmin Caron",
         "Barbingant",
         "Robert Morton",
-        "Walter Frye etc & anonymes"
+        "Walter Frye"
       ],
       "label": null,
       "date_critique": "2026-05-07",
@@ -704,9 +705,9 @@
       "label": null,
       "date_critique": "2026-05-01",
       "critique_url": "https://www.crescendo-magazine.be/lorgue-delsa-barraine-entre-contemplation-et-flamboyance/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
       "joker": true
     },
     {
@@ -822,9 +823,9 @@
       "label": "Palazzetto Bru Zane",
       "date_critique": "2026-03-30",
       "critique_url": "https://www.crescendo-magazine.be/premiere-gravure-mondiale-pour-mazeppa-lopera-testamentaire-de-clemence-de-grandval/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
       "joker": true
     },
     {
@@ -861,7 +862,7 @@
       "titre_critique": "Sparks from Ashes : l’Europe centrale au cœur",
       "compositeurs": [
         "Antonín Dvořák",
-        "ězslava Kaprálová",
+        "Vítězslava Kaprálová",
         "Béla Bartók",
         "Jaroslav Křička"
       ],
@@ -898,7 +899,7 @@
         "Guillaume Dufay",
         "Firmin Caron",
         "Barbingant",
-        "Walter Frye etc & anonymes"
+        "Walter Frye"
       ],
       "label": null,
       "date_critique": "2026-03-15",
@@ -933,9 +934,9 @@
       "label": "Hortus",
       "date_critique": "2026-02-23",
       "critique_url": "https://www.crescendo-magazine.be/a-bolbec-william-whitehead-revele-loeuvre-dorgue-de-john-lugge/",
-      "millesime_annee": null,
-      "millesime_categorie": null,
-      "millesime_libelle": null,
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
       "joker": true
     },
     {
@@ -990,7 +991,8 @@
       "titre": "Une nouvelle orchestration pour La ville morte de Nadia Boulanger et Raoul Pugno",
       "titre_critique": "Une nouvelle orchestration pour La ville morte de Nadia Boulanger et Raoul Pugno ",
       "compositeurs": [
-        "et Raoul Pugno"
+        "Nadia Boulanger",
+        "Raoul Pugno"
       ],
       "label": "Pentatone",
       "date_critique": "2026-02-11",
@@ -1166,11 +1168,10 @@
       "titre_critique": "Gwendoline Blondeel nous révèle les multiples formes de l’amour à la Renaissance",
       "compositeurs": [
         "Marc-Antoine Charpentier",
-        "Vincenzo Calestani (1589",
-        "après 1617)",
+        "Vincenzo Calestani",
         "Claudio Monteverdi",
         "Alessandro Piccinini",
-        "Del Biado (d"
+        "Del Biado"
       ],
       "label": "Harmonia Mundi",
       "date_critique": "2025-11-26",
@@ -1381,7 +1382,7 @@
       "titre": "Entre Rome et Flandres : captivante réhabilitation de l’art vocal de Johannes Pullois",
       "titre_critique": "Entre Rome et Flandres : captivante réhabilitation de l’art vocal de Johannes Pullois",
       "compositeurs": [
-        "of Johannes Pullois"
+        "Johannes Pullois"
       ],
       "label": "Passacaille",
       "date_critique": "2025-10-22",
@@ -1860,7 +1861,8 @@
       "titre": "Un panorama pianistique élargi de la musique de Jean-Sébastien Bach révélée par Alexandre Tharaud",
       "titre_critique": "Un panorama pianistique élargi de la musique de Jean-Sébastien Bach révélée par Alexandre Tharaud",
       "compositeurs": [
-        "et Charles Gounod"
+        "Johann Sebastian Bach",
+        "Charles Gounod"
       ],
       "label": "Erato",
       "date_critique": "2025-05-11",
@@ -1917,9 +1919,7 @@
       "id": "karajan-en-concert-a-berlin",
       "titre": "Karajan en concert à Berlin",
       "titre_critique": "Karajan en concert à Berlin ",
-      "compositeurs": [
-        "von Karajan"
-      ],
+      "compositeurs": [],
       "label": "BPHR",
       "date_critique": "2025-03-30",
       "critique_url": "https://www.crescendo-magazine.be/karajan-en-concert-a-berlin/",
@@ -2429,7 +2429,7 @@
       "titre_critique": "Origins par Jean-Paul Gasparian : La musique arménienne sublimée.",
       "compositeurs": [
         "Arno Babadjanian",
-        "Aram Khachaturian"
+        "Aram Khatchatourian"
       ],
       "label": "Naïve",
       "date_critique": "2024-11-10",
@@ -2444,7 +2444,7 @@
       "titre": "La poignante luxuriance des concertos de Thomas de Hartmann",
       "titre_critique": "La poignante luxuriance des concertos de Thomas de Hartmann",
       "compositeurs": [
-        "de Hartmann"
+        "Thomas de Hartmann"
       ],
       "label": "Pentatone",
       "date_critique": "2024-11-08",
@@ -3303,7 +3303,7 @@
       "titre": "Daphnis et Alcimadure, l’opéra baroque occitan de Cassanéa de Mondonville",
       "titre_critique": "Daphnis et Alcimadure, l’opéra baroque occitan de Cassanéa de Mondonville",
       "compositeurs": [
-        "de Mondonville"
+        "Jean-Joseph Cassanéa de Mondonville"
       ],
       "label": "Glossa",
       "date_critique": "2024-01-05",
@@ -3936,7 +3936,7 @@
         "Alexandre Tansman",
         "Grażyna Bacewicz",
         "Henryk Hubertus Jabłoński",
-        "łosz Magin"
+        "Miłosz Magin"
       ],
       "label": null,
       "date_critique": "2023-07-11",
@@ -4152,8 +4152,7 @@
       "titre": "Peter Donohoe complète brillamment son intégrale  des chansons sans paroles de Mendelssohn",
       "titre_critique": "Peter Donohoe complète brillamment son intégrale  des chansons sans paroles de Mendelssohn",
       "compositeurs": [
-        "Felix Mendelssohn",
-        "ohne Worte"
+        "Felix Mendelssohn"
       ],
       "label": "Chandos",
       "date_critique": "2023-05-23",
@@ -4230,8 +4229,7 @@
       "titre": "Vittorio Forte sert avec éloquence la muse de Nikolaï Medtner",
       "titre_critique": "Vittorio Forte sert avec éloquence la muse de Nikolaï Medtner",
       "compositeurs": [
-        "Nikolaï Medtner",
-        "après Pouchkine"
+        "Nikolaï Medtner"
       ],
       "label": "Odradek",
       "date_critique": "2023-05-12",
@@ -4513,7 +4511,7 @@
       "titre": "Musique funèbre dans la cité Anversoise à l’heure de la Contre-Réforme",
       "titre_critique": "Musique funèbre dans la cité Anversoise à l’heure de la Contre-Réforme",
       "compositeurs": [
-        "van Steelant"
+        "Philippus van Steelant"
       ],
       "label": "Pentatone",
       "date_critique": "2023-03-16",
@@ -4591,7 +4589,7 @@
       "titre": "Madrigaux tardifs de Giaches de Wert, somptueusement sculptés par Voces Suaves",
       "titre_critique": "Madrigaux tardifs de Giaches de Wert, somptueusement sculptés par Voces Suaves",
       "compositeurs": [
-        "de Wert"
+        "Giaches de Wert"
       ],
       "label": "Arcana",
       "date_critique": "2023-02-27",
@@ -4836,7 +4834,7 @@
       "titre_critique": "Un récital d’airs français de Rossini et Donizetti  par Lisette Oropesa : un régal !",
       "compositeurs": [
         "Gioachino Rossini",
-        "de Corinthe"
+        "Gaetano Donizetti"
       ],
       "label": null,
       "date_critique": "2022-12-23",
@@ -5049,7 +5047,6 @@
       "compositeurs": [
         "Victor Massé",
         "Giacomo Meyerbeer",
-        "de Ploërmel",
         "Ambroise Thomas"
       ],
       "label": "Alpha",
@@ -5110,7 +5107,7 @@
       "titre": "Aram Khachaturian : piano concertant avec Iyad Sughayer",
       "titre_critique": "Aram Khachaturian : piano concertant avec Iyad Sughayer",
       "compositeurs": [
-        "Aram Khachaturian"
+        "Aram Khatchatourian"
       ],
       "label": null,
       "date_critique": "2022-10-15",
@@ -5613,7 +5610,7 @@
       "titre_critique": "Musique pour la fête du Rosaire dans l’Italie baroque",
       "compositeurs": [
         "Girolamo Frescobaldi",
-        "Tarquinio Merula (v"
+        "Tarquinio Merula"
       ],
       "label": null,
       "date_critique": "2022-07-17",
@@ -6106,7 +6103,7 @@
         "Henry Purcell",
         "Johann Kuhnau",
         "Claudio Monteverdi",
-        "de Mondonville",
+        "Jean-Joseph Cassanéa de Mondonville",
         "Jean-Philippe Rameau",
         "Georg Friedrich Händel",
         "Carl Philipp Emanuel Bach"
@@ -6355,8 +6352,7 @@
       "titre": "Peter Donohoe entame une intégrale   des Chansons sans paroles de Mendelssohn",
       "titre_critique": "Peter Donohoe entame une intégrale   des Chansons sans paroles de Mendelssohn",
       "compositeurs": [
-        "Felix Mendelssohn",
-        "ohne Worte"
+        "Felix Mendelssohn"
       ],
       "label": "Chandos",
       "date_critique": "2022-01-22",
@@ -6434,8 +6430,7 @@
       "titre": "Michael Gielen et la modernité",
       "titre_critique": "Michael Gielen et la modernité ",
       "compositeurs": [
-        "de Bernd Alois Zimmermann",
-        "einen Jungen Dichter",
+        "Bernd Alois Zimmermann",
         "György Ligeti",
         "Luigi Nono",
         "Morton Feldman",
@@ -6742,11 +6737,10 @@
         "Francesco Provenzale",
         "Francesco Cavalli",
         "Giovanni Buonaventura Viviani",
-        "de Bottis",
+        "Giuseppe de Bottis",
         "Georg Caspar Schürmann",
         "Nicolaus Adam Strungk",
         "Danican Philidor",
-        "Les Amazones",
         "Louis Couperin",
         "André Cardinal Destouches"
       ],
@@ -6809,7 +6803,6 @@
         "Georg Philipp Telemann",
         "Johann Sebastian Bach",
         "Ralph Vaughan Williams",
-        "de Montserrat",
         "Giuseppe Sammartini",
         "Stefan Franz"
       ],
@@ -7437,7 +7430,7 @@
       "titre_critique": "Kaori Uemura, en solo : leçon d’âme pour la viole, leçon de viole pour les âmes",
       "compositeurs": [
         "Tobias Hume",
-        "de Sainte-Colombe",
+        "Monsieur de Sainte-Colombe",
         "Colombe Le Fils",
         "Antoine Forqueray",
         "Marin Marais",
@@ -8407,15 +8400,15 @@
       "titre": "Portrait-souvenir de la mezzo-soprano belge Livine Mertens",
       "titre_critique": "Portrait-souvenir de la mezzo-soprano belge Livine Mertens",
       "compositeurs": [
-        "Boieldieu",
-        "Thomas",
+        "François-Adrien Boieldieu",
+        "Ambroise Thomas",
         "Jules Massenet",
         "Georges Bizet",
         "Charles Gounod",
         "Jacques Offenbach",
-        "von Suppé",
+        "Franz von Suppé",
         "Richard Strauss",
-        "Humperdinck",
+        "Engelbert Humperdinck",
         "Maurice Ravel"
       ],
       "label": "Musique en Wallonie",
@@ -8461,9 +8454,7 @@
       "titre": "Les chanteurs du Bolchoï pour une intégrale historique   des opéras de Rimski Korsakov",
       "titre_critique": "Les chanteurs du Bolchoï pour une intégrale historique   des opéras de Rimski Korsakov ",
       "compositeurs": [
-        "Nikolaï Rimski-Korsakov",
-        "et Fragments",
-        "du Théâtre Bolchoï"
+        "Nikolaï Rimski-Korsakov"
       ],
       "label": "Hänssler",
       "date_critique": "2020-11-03",
@@ -8688,7 +8679,7 @@
         "Guy LAFARGE",
         "Nikolaï Rimski-Korsakov",
         "Franz Schubert",
-        "Eric COATES",
+        "Eric Coates",
         "Robert PLANQUETTE",
         "Frédéric Chopin",
         "Jacques Offenbach",
@@ -8966,7 +8957,7 @@
       "titre": "Giuseppe Sammartini : résurrection des sonates pour flûtes à bec, sous de suprêmes auspices",
       "titre_critique": "Giuseppe Sammartini : résurrection des sonates pour flûtes à bec, sous de suprêmes auspices",
       "compositeurs": [
-        "Giuseppe SAMMARTINI"
+        "Giuseppe Sammartini"
       ],
       "label": "Aeolus",
       "date_critique": "2020-08-29",
@@ -9011,7 +9002,7 @@
       "titre": "Sortilèges de la flûte et du basson chez François Devienne",
       "titre_critique": "Sortilèges de la flûte et du basson chez François Devienne",
       "compositeurs": [
-        "François DEVIENNE"
+        "François Devienne"
       ],
       "label": "Ricercar",
       "date_critique": "2020-08-20",
@@ -9249,7 +9240,7 @@
       "titre": "Pour le premier album des Kapsber’girls : des villanelles de… Kapsberger",
       "titre_critique": "Pour le premier album des Kapsber’girls : des villanelles de… Kapsberger ",
       "compositeurs": [
-        "Giovanni Girolamo KAPSBERGER"
+        "Giovanni Girolamo Kapsberger"
       ],
       "label": "Muso",
       "date_critique": "2020-07-14",
@@ -9414,9 +9405,7 @@
       "id": "hommage-a-rudolf-schock",
       "titre": "Hommage à Rudolf Schock",
       "titre_critique": "Hommage à Rudolf Schock",
-      "compositeurs": [
-        "de Carla Martinis"
-      ],
+      "compositeurs": [],
       "label": "Hänssler",
       "date_critique": "2020-06-08",
       "critique_url": "https://www.crescendo-magazine.be/hommage-a-rudolf-schock/",
@@ -9606,7 +9595,7 @@
       "titre": "Pignolet de Montéclair et son opéra Jephté, un passionnant inédit",
       "titre_critique": "Pignolet de Montéclair et son opéra Jephté, un passionnant inédit  ",
       "compositeurs": [
-        "de MONTECLAIR"
+        "Michel Pignolet de Montéclair"
       ],
       "label": "Glossa",
       "date_critique": "2020-05-04",
@@ -9656,7 +9645,7 @@
       "compositeurs": [
         "Anton Webern",
         "Arnold Schönberg",
-        "von Zemlinsky"
+        "Alexander von Zemlinsky"
       ],
       "label": "Erato",
       "date_critique": "2020-04-28",
@@ -9716,7 +9705,7 @@
       "titre": "« Au milieu de la vie, nous sommes dans la mort »",
       "titre_critique": "« Au milieu de la vie, nous sommes dans la mort »",
       "compositeurs": [
-        "de Bonefont"
+        "Simone de Bonefont"
       ],
       "label": "Cyprès",
       "date_critique": "2020-04-21",
@@ -10298,7 +10287,7 @@
       "titre": "Bach dans sa généalogie avec Vox Luminis et Lionel Meunier",
       "titre_critique": "Bach dans sa généalogie avec Vox Luminis et Lionel Meunier",
       "compositeurs": [
-        "de Heinrich Bach",
+        "Heinrich Bach",
         "Johann Christoph Bach",
         "Johann Michael Bach",
         "Johann Sebastian Bach"
@@ -10491,7 +10480,7 @@
       "titre": "BarrocoTout enchante dans Croes",
       "titre_critique": "BarrocoTout enchante dans Croes",
       "compositeurs": [
-        "de Croes"
+        "Henri-Jacques de Croes"
       ],
       "label": null,
       "date_critique": "2019-10-30",
@@ -11146,7 +11135,7 @@
         "Arnold Schönberg",
         "Anton Webern",
         "Alban Berg",
-        "Alexander Von ZEMLINSKY",
+        "Alexander von Zemlinsky",
         "Alma Mahler",
         "Hugo Wolf"
       ],
@@ -11836,10 +11825,7 @@
       "id": "le-boston-symphony-orchestra-et-deutsche-grammophon-la-belle-aventure",
       "titre": "Le Boston Symphony Orchestra et Deutsche Grammophon : la belle aventure",
       "titre_critique": "Le Boston Symphony Orchestra et Deutsche Grammophon : la belle aventure",
-      "compositeurs": [
-        "du Cleveland",
-        "le Boston"
-      ],
+      "compositeurs": [],
       "label": "Deutsche Grammophon",
       "date_critique": "2018-01-05",
       "critique_url": "https://www.crescendo-magazine.be/le-boston-symphony-orchestra-et-deutsche-grammophon-la-belle-aventure/",
@@ -11943,9 +11929,7 @@
       "id": "marie-nicole-lemieux-seduit-encore-et-toujours",
       "titre": "Marie-Nicole Lemieux séduit encore et toujours",
       "titre_critique": "Marie-Nicole Lemieux séduit encore et toujours",
-      "compositeurs": [
-        "souligne Marie-Nicole Lemieux"
-      ],
+      "compositeurs": [],
       "label": "Erato",
       "date_critique": "2017-11-16",
       "critique_url": "https://www.crescendo-magazine.be/marie-nicole-lemieux-seduit-encore-et-toujours/",
@@ -12616,12 +12600,8 @@
         "Hector Berlioz",
         "Georges Bizet",
         "Richard Strauss",
-        "Wagner et Prokofiev\n\nLeningrad Philharmonic Orchestra",
-        "Yevgeny Mravinsky",
-        "direction – Boris Trizno",
-        "flûte",
-        "Elena Sinitzyna",
-        "harpe\n\n2016 (1940-1962"
+        "Richard Wagner",
+        "Sergueï Prokofiev"
       ],
       "label": "Hänssler",
       "date_critique": "2017-03-09",
@@ -13147,7 +13127,7 @@
         "Robert Schumann",
         "Franz Liszt",
         "Richard Wagner",
-        "Richard STRAUSS et Giuseppe SINOPOLI (1946-2001)\n\nKai VOGLER (violon)"
+        "Richard Strauss"
       ],
       "label": "Hänssler",
       "date_critique": "2016-09-18",
@@ -15040,7 +15020,7 @@
       "titre": "Kavakos,Wang et Brahms : une compréhension sans faille !",
       "titre_critique": "Kavakos,Wang et Brahms : une compréhension sans faille !",
       "compositeurs": [
-        "Brahms s’apparentent à d’autres : La Sonate n°1 avec la Symphonie n°2"
+        "Johannes Brahms"
       ],
       "label": "Decca",
       "date_critique": "2014-06-23",
@@ -15204,8 +15184,7 @@
       "titre": "Tedi Papavrami: Apologie de la Solitude",
       "titre_critique": "Tedi Papavrami: Apologie de la Solitude",
       "compositeurs": [
-        "Johann Sebastian Bach",
-        "l’aisance avec laquelle il s’acquitte des nombreux défis qui les jalonnent"
+        "Johann Sebastian Bach"
       ],
       "label": null,
       "date_critique": "2014-03-25",

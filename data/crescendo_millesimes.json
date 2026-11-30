@@ -1,9 +1,261 @@
 {
   "source": "Crescendo Magazine — Phono.Crescendo (https://phono.crescendo-magazine.be)",
   "license": "CC BY-NC-SA 4.0",
-  "generated": "2026-11-29T08:40:53.282Z",
-  "total": 68,
+  "generated": "2026-11-30T15:11:18.651Z",
+  "total": 84,
   "data": [
+    {
+      "id": "le-sacre-et-daphnis-par-rafael-payare-un-millesime-majeur",
+      "titre": "Le Sacre et Daphnis par Rafael Payare : un millésime majeur",
+      "titre_critique": "Le Sacre et Daphnis par Rafael Payare : un millésime majeur",
+      "compositeurs": [
+        "Maurice Ravel",
+        "Igor Stravinsky"
+      ],
+      "label": null,
+      "date_critique": "2026-10-29",
+      "critique_url": "https://www.crescendo-magazine.be/le-sacre-et-daphnis-par-rafael-payare-un-millesime-majeur/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
+      "joker": true
+    },
+    {
+      "id": "les-modernites-de-william-grant-still",
+      "titre": "Les modernités de William Grant Still",
+      "titre_critique": "Les modernités de William Grant Still",
+      "compositeurs": [
+        "William Grant Still"
+      ],
+      "label": null,
+      "date_critique": "2026-10-28",
+      "critique_url": "https://www.crescendo-magazine.be/les-modernites-de-william-grant-still/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "enregistrement_annee",
+      "millesime_libelle": "Enregistrement de l'année 2026",
+      "joker": true
+    },
+    {
+      "id": "fort-de-ses-ensembles-maison-ricercar-publie-la-premiere-integrale-des-oeuvres-disponibles-des-ancetres-de-bach",
+      "titre": "Fort de ses ensembles maison, Ricercar publie la première intégrale des œuvres disponibles des ancêtres de Bach",
+      "titre_critique": "Fort de ses ensembles maison, Ricercar publie la première intégrale des œuvres disponibles des ancêtres de Bach",
+      "compositeurs": [
+        "Johann Sebastian Bach"
+      ],
+      "label": null,
+      "date_critique": "2026-10-25",
+      "critique_url": "https://www.crescendo-magazine.be/fort-de-ses-ensembles-maison-ricercar-publie-la-premiere-integrale-des-oeuvres-disponibles-des-ancetres-de-bach/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
+      "joker": true
+    },
+    {
+      "id": "emilie-mayer-un-maillon-essentiel-de-la-musique-romantique-allemande",
+      "titre": "Emilie Mayer, un maillon essentiel de la musique romantique allemande",
+      "titre_critique": "Emilie Mayer, un maillon essentiel de la musique romantique allemande",
+      "compositeurs": [
+        "Emilie Mayer"
+      ],
+      "label": "Harmonia Mundi",
+      "date_critique": "2026-10-21",
+      "critique_url": "https://www.crescendo-magazine.be/emilie-mayer-un-maillon-essentiel-de-la-musique-romantique-allemande/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
+      "joker": true
+    },
+    {
+      "id": "talivaldis-kenins-lexil-et-la-fugue",
+      "titre": "Tālivaldis Ķeniņš, l'exil et la fugue",
+      "titre_critique": "Tālivaldis Ķeniņš, l'exil et la fugue",
+      "compositeurs": [
+        "Tālivaldis Ķeniņš"
+      ],
+      "label": null,
+      "date_critique": "2026-10-13",
+      "critique_url": "https://www.crescendo-magazine.be/talivaldis-kenins-lexil-et-la-fugue/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
+      "joker": true
+    },
+    {
+      "id": "elinor-frey-apporte-aux-concertos-pour-violoncelle-de-c-p-e-bach-dynamisme-et-subtile-densite",
+      "titre": "Elinor Frey apporte aux concertos pour violoncelle de C.P.E. Bach dynamisme et subtile densité",
+      "titre_critique": "Elinor Frey apporte aux concertos pour violoncelle de C.P.E. Bach dynamisme et subtile densité",
+      "compositeurs": [
+        "Carl Philipp Emanuel Bach"
+      ],
+      "label": null,
+      "date_critique": "2026-10-03",
+      "critique_url": "https://www.crescendo-magazine.be/elinor-frey-apporte-aux-concertos-pour-violoncelle-de-c-p-e-bach-dynamisme-et-subtile-densite/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
+      "joker": false
+    },
+    {
+      "id": "alice-ader-un-juste-hommage-discographique",
+      "titre": "Alice Ader, un juste hommage discographique",
+      "titre_critique": "Alice Ader, un juste hommage discographique",
+      "compositeurs": [
+        "Domenico Scarlatti",
+        "Johann Sebastian Bach",
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "Franz Schubert",
+        "Frédéric Chopin",
+        "Robert Schumann",
+        "Modeste Moussorgski",
+        "Gabriel Fauré",
+        "Claude Debussy"
+      ],
+      "label": null,
+      "date_critique": "2026-09-22",
+      "critique_url": "https://www.crescendo-magazine.be/alice-ader-un-juste-hommage-discographique/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
+      "joker": true
+    },
+    {
+      "id": "apres-ses-rayonnants-concertos-de-mozart-la-flute-danna-besson-recidive-avec-les-quatuors",
+      "titre": "Après ses rayonnants concertos de Mozart, la flûte d’Anna Besson récidive avec les quatuors",
+      "titre_critique": "Après ses rayonnants concertos de Mozart, la flûte d’Anna Besson récidive avec les quatuors",
+      "compositeurs": [
+        "Wolfgang Amadeus Mozart"
+      ],
+      "label": null,
+      "date_critique": "2026-09-14",
+      "critique_url": "https://www.crescendo-magazine.be/apres-ses-rayonnants-concertos-de-mozart-la-flute-danna-besson-recidive-avec-les-quatuors/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
+      "joker": true
+    },
+    {
+      "id": "mel-bonis-la-consecration-orchestrale",
+      "titre": "Mel Bonis, la consécration orchestrale",
+      "titre_critique": "Mel Bonis, la consécration orchestrale",
+      "compositeurs": [
+        "Mel Bonis"
+      ],
+      "label": null,
+      "date_critique": "2026-07-02",
+      "critique_url": "https://www.crescendo-magazine.be/mel-bonis-la-consecration-orchestrale/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
+      "joker": true
+    },
+    {
+      "id": "ferveur-italienne",
+      "titre": "Ferveur italienne",
+      "titre_critique": "Ferveur italienne",
+      "compositeurs": [
+        "Ottorino Respighi",
+        "Francesco Paolo Frontini",
+        "Giacomo Puccini"
+      ],
+      "label": null,
+      "date_critique": "2026-06-17",
+      "critique_url": "https://www.crescendo-magazine.be/ferveur-italienne/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
+      "joker": true
+    },
+    {
+      "id": "a-dublin-ville-de-sa-creation-le-messie-repeint-al-fresco-par-peter-whelan",
+      "titre": "À Dublin, ville de sa création : le Messie repeint al fresco par Peter Whelan",
+      "titre_critique": "À Dublin, ville de sa création : le Messie repeint al fresco par Peter Whelan",
+      "compositeurs": [
+        "Georg Friedrich Händel"
+      ],
+      "label": "Linn",
+      "date_critique": "2026-06-13",
+      "critique_url": "https://www.crescendo-magazine.be/a-dublin-ville-de-sa-creation-le-messie-repeint-al-fresco-par-peter-whelan/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
+      "joker": true
+    },
+    {
+      "id": "avec-ludovic-morlot-a-barcelone-une-plongee-dans-la-fascination-symphonique-de-raquel-garcia-tomas",
+      "titre": "Avec Ludovic Morlot à Barcelone, une plongée dans la fascination symphonique de Raquel García Tomás",
+      "titre_critique": "Avec Ludovic Morlot à Barcelone, une plongée dans la fascination symphonique de Raquel García Tomás",
+      "compositeurs": [
+        "Raquel García-Tomás"
+      ],
+      "label": null,
+      "date_critique": "2026-06-04",
+      "critique_url": "https://www.crescendo-magazine.be/avec-ludovic-morlot-a-barcelone-une-plongee-dans-la-fascination-symphonique-de-raquel-garcia-tomas/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "prix_special",
+      "millesime_libelle": "Prix Bernadette Beyne & Michelle Debra 2026",
+      "joker": true
+    },
+    {
+      "id": "benoit-mernier-le-tranquille-chemin-de-lidentite",
+      "titre": "Benoît Mernier, le tranquille chemin de l’identité",
+      "titre_critique": "Benoît Mernier, le tranquille chemin de l’identité",
+      "compositeurs": [
+        "Benoît Mernier"
+      ],
+      "label": null,
+      "date_critique": "2026-05-21",
+      "critique_url": "https://www.crescendo-magazine.be/benoit-mernier-le-tranquille-chemin-de-lidentite/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
+      "joker": true
+    },
+    {
+      "id": "lorgue-delsa-barraine-entre-contemplation-et-flamboyance",
+      "titre": "L’orgue d’Elsa Barraine, entre contemplation et flamboyance",
+      "titre_critique": "L’orgue d’Elsa Barraine, entre contemplation et flamboyance",
+      "compositeurs": [
+        "Elsa Barraine"
+      ],
+      "label": null,
+      "date_critique": "2026-05-01",
+      "critique_url": "https://www.crescendo-magazine.be/lorgue-delsa-barraine-entre-contemplation-et-flamboyance/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
+      "joker": true
+    },
+    {
+      "id": "premiere-gravure-mondiale-pour-mazeppa-lopera-testamentaire-de-clemence-de-grandval",
+      "titre": "Première gravure mondiale pour Mazeppa, l’opéra testamentaire de Clémence de Grandval",
+      "titre_critique": "Première gravure mondiale pour Mazeppa, l’opéra testamentaire de Clémence de Grandval",
+      "compositeurs": [
+        "Clémence de Grandval"
+      ],
+      "label": "Palazzetto Bru Zane",
+      "date_critique": "2026-03-30",
+      "critique_url": "https://www.crescendo-magazine.be/premiere-gravure-mondiale-pour-mazeppa-lopera-testamentaire-de-clemence-de-grandval/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
+      "joker": true
+    },
+    {
+      "id": "a-bolbec-william-whitehead-revele-loeuvre-dorgue-de-john-lugge",
+      "titre": "À Bolbec, William Whitehead révèle l’œuvre d’orgue de John Lugge",
+      "titre_critique": "À Bolbec, William Whitehead révèle l’œuvre d’orgue de John Lugge",
+      "compositeurs": [
+        "John Lugge"
+      ],
+      "label": "Hortus",
+      "date_critique": "2026-02-23",
+      "critique_url": "https://www.crescendo-magazine.be/a-bolbec-william-whitehead-revele-loeuvre-dorgue-de-john-lugge/",
+      "millesime_annee": 2026,
+      "millesime_categorie": "autre",
+      "millesime_libelle": "Millésime 2026",
+      "joker": true
+    },
     {
       "id": "elsa-barraine-symphonies-wdr-schwarz-cpo",
       "titre": "Elsa Barraine : Symphonies n°1 & 2 — WDR Sinfonieorchester, Elena Schwarz",
@@ -401,7 +653,7 @@
       "titre": "Daphnis et Alcimadure, l’opéra baroque occitan de Cassanéa de Mondonville",
       "titre_critique": "Daphnis et Alcimadure, l’opéra baroque occitan de Cassanéa de Mondonville",
       "compositeurs": [
-        "de Mondonville"
+        "Jean-Joseph Cassanéa de Mondonville"
       ],
       "label": "Glossa",
       "date_critique": "2024-01-05",
@@ -823,7 +1075,6 @@
         "Georg Philipp Telemann",
         "Johann Sebastian Bach",
         "Ralph Vaughan Williams",
-        "de Montserrat",
         "Giuseppe Sammartini",
         "Stefan Franz"
       ],
@@ -925,9 +1176,7 @@
       "id": "musique-francaise-avec-vents-solistes-orchestre-de-paris-indesens",
       "titre": "Musique française avec vents par les solistes de l'Orchestre de Paris",
       "titre_critique": null,
-      "compositeurs": [
-        "musique française"
-      ],
+      "compositeurs": [],
       "label": "Indesens",
       "date_critique": "2021-06-01",
       "critique_url": "https://www.crescendo-magazine.be/musique-francaise-avec-vents-par-les-solistes-de-lorchestre-de-paris/",
