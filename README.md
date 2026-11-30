@@ -1,5 +1,7 @@
 # Crescendo Open Data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24688693.svg)](https://doi.org/10.5281/zenodo.24688693)
+
 Données ouvertes de **Crescendo Magazine** (Bruxelles, magazine indépendant de musique classique fondé en 1993) et de l'**ICMA Archive** (palmarès des International Classical Music Awards depuis 2011). Mises à jour automatiquement chaque lundi.
 
 *Open data from Crescendo Magazine (Brussels, independent classical music magazine, since 1993) and the ICMA Archive (International Classical Music Awards winners since 2011). Updated automatically every Monday.*
@@ -30,6 +32,8 @@ Dans les CSV, les listes (compositeurs, interprètes) sont séparées par `; `.
 ## Archive Zenodo / Zenodo archive
 
 Chaque version publiée sur GitHub est archivée automatiquement sur [Zenodo](https://zenodo.org) (CERN), avec un DOI permanent qui permet de citer un état daté des données. *Each GitHub release is automatically archived on Zenodo with a permanent DOI.*
+
+DOI de l'ensemble des versions (renvoie toujours à la plus récente) : [10.5281/zenodo.24688693](https://doi.org/10.5281/zenodo.24688693).
 
 ## Autres accès / Other access
 
