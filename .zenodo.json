@@ -1,0 +1,48 @@
+{
+  "upload_type": "dataset",
+  "title": "Crescendo Open Data: Crescendo Magazine distinctions (Millésimes, Jokers) and ICMA winners since 2011",
+  "description": "<p>Open data from <strong>Crescendo Magazine</strong> (Brussels, independent French-language classical music magazine founded in 1993) and the <strong>ICMA Archive</strong> (winners of the International Classical Music Awards since 2011).</p><ul><li><code>icma_palmares</code>: every ICMA award since 2011 (year, category, winner, album, label, catalogue number, composers, performers with roles, jury text, link to the Crescendo review when available). Licence CC BY 4.0.</li><li><code>crescendo_millesimes</code>: the Millésimes, the editors' annual selection of the best recordings, with links to the reviews. Licence CC BY-NC-SA 4.0.</li><li><code>crescendo_jokers</code>: the Jokers, the editors' favourite recordings, with links to the reviews. Licence CC BY-NC-SA 4.0.</li></ul><p>Each file is provided as CSV and JSON. The full text of the reviews is not included; it can be read on crescendo-magazine.be. The data are updated every Monday on GitHub; each Zenodo version is a dated snapshot.</p><p>Données ouvertes de Crescendo Magazine (Millésimes, Jokers) et palmarès des ICMA depuis 2011. Interrogation en ligne : https://phono.crescendo-magazine.be</p>",
+  "creators": [
+    {
+      "name": "Crescendo Magazine"
+    },
+    {
+      "name": "Tribot, Pierre-Jean",
+      "affiliation": "Crescendo Magazine",
+      "orcid": "0009-0002-0112-4155"
+    }
+  ],
+  "license": "cc-by-nc-sa-4.0",
+  "access_right": "open",
+  "language": "fra",
+  "keywords": [
+    "classical music",
+    "musique classique",
+    "record reviews",
+    "critique discographique",
+    "music awards",
+    "ICMA",
+    "International Classical Music Awards",
+    "Crescendo Magazine",
+    "discography",
+    "Belgium",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://phono.crescendo-magazine.be",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/pjtribot-blip/crescendo-open-data",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.crescendo-magazine.be",
+      "relation": "isDerivedFrom"
+    }
+  ],
+  "notes": "Licences: ICMA data CC BY 4.0 (cite: ICMA Archive, compiled by Pierre-Jean Tribot; official site https://www.icma-info.com; the jury texts remain the property of the ICMA and their authors). Crescendo Millésimes and Jokers CC BY-NC-SA 4.0 (cite: Crescendo Magazine, with the link to the review). Code (scripts/, .github/): MIT."
+}
