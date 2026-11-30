@@ -27,6 +27,10 @@ Dans les CSV, les listes (compositeurs, interprètes) sont séparées par `; `.
 - ICMA : « Source : ICMA Archive, compilé par Pierre-Jean Tribot » — palmarès officiel : https://www.icma-info.com
 - Millésimes et Jokers : « Source : Crescendo Magazine », avec le lien vers la critique (colonne `critique_url`).
 
+## Archive Zenodo / Zenodo archive
+
+Chaque version publiée sur GitHub est archivée automatiquement sur [Zenodo](https://zenodo.org) (CERN), avec un DOI permanent qui permet de citer un état daté des données. *Each GitHub release is automatically archived on Zenodo with a permanent DOI.*
+
 ## Autres accès / Other access
 
 - Phono.Crescendo, base de 5 000+ critiques : https://phono.crescendo-magazine.be

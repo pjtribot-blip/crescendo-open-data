@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ces données, merci de les citer ainsi. / If you use these data, please cite them as below."
+type: dataset
+title: "Crescendo Open Data: Crescendo Magazine distinctions (Millésimes, Jokers) and ICMA winners since 2011"
+authors:
+  - name: "Crescendo Magazine"
+  - family-names: Tribot
+    given-names: Pierre-Jean
+    affiliation: Crescendo Magazine
+    orcid: "https://orcid.org/0009-0002-0112-4155"
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/pjtribot-blip/crescendo-open-data"
+url: "https://phono.crescendo-magazine.be/agents"
+keywords:
+  - classical music
+  - record reviews
+  - music awards
+  - ICMA
+  - Crescendo Magazine
