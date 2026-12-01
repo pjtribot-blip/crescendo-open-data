@@ -11,8 +11,8 @@ Données ouvertes de **Crescendo Magazine** (Bruxelles, magazine indépendant de
 | Fichier | Contenu | Licence |
 |---|---|---|
 | [`data/icma_palmares.csv`](data/icma_palmares.csv) · [`.json`](data/icma_palmares.json) | Tous les prix ICMA depuis 2011 : année, catégorie, lauréat, album, label, référence, compositeurs, interprètes (avec rôle), ex aequo, texte du jury, et lien vers la critique Crescendo quand le disque a été chroniqué | CC BY 4.0 |
-| [`data/crescendo_millesimes.csv`](data/crescendo_millesimes.csv) · [`.json`](data/crescendo_millesimes.json) | Les Millésimes Crescendo : la sélection annuelle des meilleurs enregistrements de l'année selon la rédaction, avec lien vers la critique | CC BY-NC-SA 4.0 |
-| [`data/crescendo_jokers.csv`](data/crescendo_jokers.csv) · [`.json`](data/crescendo_jokers.json) | Les Jokers Crescendo : les coups de cœur de la rédaction, avec lien vers la critique | CC BY-NC-SA 4.0 |
+| [`data/crescendo_millesimes.csv`](data/crescendo_millesimes.csv) · [`.json`](data/crescendo_millesimes.json) | Les Millésimes Crescendo : la sélection annuelle des meilleurs enregistrements de l'année selon la rédaction, avec interprètes, les quatre notes de la critique et lien vers la critique | CC BY-NC-SA 4.0 |
+| [`data/crescendo_jokers.csv`](data/crescendo_jokers.csv) · [`.json`](data/crescendo_jokers.json) | Les Jokers Crescendo : les coups de cœur de la rédaction, avec interprètes, les quatre notes de la critique et lien vers la critique | CC BY-NC-SA 4.0 |
 
 Accès direct (raw) :
 
@@ -23,6 +23,8 @@ https://raw.githubusercontent.com/pjtribot-blip/crescendo-open-data/main/data/cr
 ```
 
 Dans les CSV, les listes (compositeurs, interprètes) sont séparées par `; `.
+
+Les colonnes `note_son`, `note_livret`, `note_repertoire` et `note_interpretation` reprennent la notation sur 10 publiée en fin de critique ; elles sont vides quand la critique n'en porte pas. *The four `note_*` columns carry the marks out of 10 printed at the end of each review (sound, booklet, repertoire, performance); empty when the review has none.*
 
 ## Citer / Cite
 

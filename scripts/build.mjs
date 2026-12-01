@@ -61,7 +61,7 @@ async function crescendo() {
   const r = await fetch(PHONO)
   if (!r.ok) { console.log('Export Phono indisponible (' + r.status + ') : fichiers Crescendo conservés'); return }
   const { albums } = await r.json()
-  const cols = ['id', 'titre', 'compositeurs', 'label', 'date_critique', 'critique_url', 'millesime_annee', 'millesime_categorie', 'millesime_libelle', 'joker']
+  const cols = ['id', 'titre', 'compositeurs', 'interpretes', 'label', 'date_critique', 'critique_url', 'millesime_annee', 'millesime_categorie', 'millesime_libelle', 'joker', 'note_son', 'note_livret', 'note_repertoire', 'note_interpretation']
   const meta = { source: 'Crescendo Magazine — Phono.Crescendo (https://phono.crescendo-magazine.be)', license: 'CC BY-NC-SA 4.0', generated: new Date().toISOString() }
   await save('crescendo_millesimes', albums.filter(a => a.millesime_annee).sort((a, b) => b.millesime_annee - a.millesime_annee || a.id - b.id), cols, meta)
   await save('crescendo_jokers', albums.filter(a => a.joker), cols, meta)
