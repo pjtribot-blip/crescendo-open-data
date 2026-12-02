@@ -1,7 +1,7 @@
 {
   "source": "Crescendo Magazine — Phono.Crescendo (https://phono.crescendo-magazine.be)",
   "license": "CC BY-NC-SA 4.0",
-  "generated": "2026-11-30T16:38:56.929Z",
+  "generated": "2026-12-02T06:22:10.948Z",
   "total": 84,
   "data": [
     {
@@ -12,13 +12,22 @@
         "Maurice Ravel",
         "Igor Stravinsky"
       ],
+      "interpretes": [
+        "Chœur de l'Orchestre symphonique de Montréal",
+        "Orchestre symphonique de Montréal",
+        "Rafael Payare"
+      ],
       "label": null,
       "date_critique": "2026-10-29",
       "critique_url": "https://www.crescendo-magazine.be/le-sacre-et-daphnis-par-rafael-payare-un-millesime-majeur/",
       "millesime_annee": 2026,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "les-modernites-de-william-grant-still",
@@ -27,13 +36,24 @@
       "compositeurs": [
         "William Grant Still"
       ],
+      "interpretes": [
+        "National Symphony Orchestra",
+        "Gianandrea Noseda",
+        "Enregistrement live",
+        "Kennedy Center Concert Hall",
+        "Washington D.C."
+      ],
       "label": null,
       "date_critique": "2026-10-28",
       "critique_url": "https://www.crescendo-magazine.be/les-modernites-de-william-grant-still/",
       "millesime_annee": 2026,
       "millesime_categorie": "enregistrement_annee",
       "millesime_libelle": "Enregistrement de l'année 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 9,
+      "note_repertoire": 10,
+      "note_interpretation": 9
     },
     {
       "id": "fort-de-ses-ensembles-maison-ricercar-publie-la-premiere-integrale-des-oeuvres-disponibles-des-ancetres-de-bach",
@@ -42,13 +62,27 @@
       "compositeurs": [
         "Johann Sebastian Bach"
       ],
+      "interpretes": [
+        "Vox Luminis",
+        "Lionel Meunier",
+        "Ensemble Clematis",
+        "Leonardo García Alarcón",
+        "Ricercar Consort",
+        "Brice Sailly",
+        "Lucie Chabard",
+        "Cindy Castillo"
+      ],
       "label": null,
       "date_critique": "2026-10-25",
       "critique_url": "https://www.crescendo-magazine.be/fort-de-ses-ensembles-maison-ricercar-publie-la-premiere-integrale-des-oeuvres-disponibles-des-ancetres-de-bach/",
       "millesime_annee": 2026,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 9
     },
     {
       "id": "emilie-mayer-un-maillon-essentiel-de-la-musique-romantique-allemande",
@@ -57,13 +91,22 @@
       "compositeurs": [
         "Emilie Mayer"
       ],
+      "interpretes": [
+        "Alexander Melnikov",
+        "Akademie für Alte Musik Berlin",
+        "Bernhard Forck"
+      ],
       "label": "Harmonia Mundi",
       "date_critique": "2026-10-21",
       "critique_url": "https://www.crescendo-magazine.be/emilie-mayer-un-maillon-essentiel-de-la-musique-romantique-allemande/",
       "millesime_annee": 2026,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 9
     },
     {
       "id": "talivaldis-kenins-lexil-et-la-fugue",
@@ -72,13 +115,32 @@
       "compositeurs": [
         "Tālivaldis Ķeniņš"
       ],
+      "interpretes": [
+        "Gidon Kremer",
+        "Madara Pētersone",
+        "Zane Kalniņa",
+        "Katrīna Anna Pelnēna",
+        "Jevgēnija Frolova",
+        "Luka Coetzee",
+        "Magdalena Ceple",
+        "Pēteris Čirkšis",
+        "Iurii Gavryliuk",
+        "Andrius Žlabys",
+        "Andrejs Osokins",
+        "Rihards Plešanovs",
+        "Kremerata Baltica Nonet"
+      ],
       "label": null,
       "date_critique": "2026-10-13",
       "critique_url": "https://www.crescendo-magazine.be/talivaldis-kenins-lexil-et-la-fugue/",
       "millesime_annee": 2026,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 8,
+      "note_livret": 9,
+      "note_repertoire": 9,
+      "note_interpretation": 9
     },
     {
       "id": "elinor-frey-apporte-aux-concertos-pour-violoncelle-de-c-p-e-bach-dynamisme-et-subtile-densite",
@@ -87,13 +149,21 @@
       "compositeurs": [
         "Carl Philipp Emanuel Bach"
       ],
+      "interpretes": [
+        "Elinor Frey",
+        "Accademia de’ Dissonanti"
+      ],
       "label": null,
       "date_critique": "2026-10-03",
       "critique_url": "https://www.crescendo-magazine.be/elinor-frey-apporte-aux-concertos-pour-violoncelle-de-c-p-e-bach-dynamisme-et-subtile-densite/",
       "millesime_annee": 2026,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2026",
-      "joker": false
+      "joker": false,
+      "note_son": 9,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "alice-ader-un-juste-hommage-discographique",
@@ -111,13 +181,35 @@
         "Gabriel Fauré",
         "Claude Debussy"
       ],
+      "interpretes": [
+        "Alice Ader",
+        "Ensemble Ader",
+        "Rachel Yakar",
+        "Bernarda Fink",
+        "James Oxley",
+        "Suzanne Bernhard",
+        "Matthieu Lécroart",
+        "Stephen Salters",
+        "Jérôme Comte",
+        "Quatuor Renoir",
+        "Ensemble Musique Oblique",
+        "Simon Lebens",
+        "Danish National Symphony Orchestra",
+        "Thomas Dausgaard",
+        "Orchester der Akademie für darstellende Kunst",
+        "Aleksandr Dmitriyev"
+      ],
       "label": null,
       "date_critique": "2026-09-22",
       "critique_url": "https://www.crescendo-magazine.be/alice-ader-un-juste-hommage-discographique/",
       "millesime_annee": 2026,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 9,
+      "note_repertoire": 10,
+      "note_interpretation": null
     },
     {
       "id": "apres-ses-rayonnants-concertos-de-mozart-la-flute-danna-besson-recidive-avec-les-quatuors",
@@ -126,13 +218,21 @@
       "compositeurs": [
         "Wolfgang Amadeus Mozart"
       ],
+      "interpretes": [
+        "Anna Besson",
+        "A Nocte Temporis"
+      ],
       "label": null,
       "date_critique": "2026-09-14",
       "critique_url": "https://www.crescendo-magazine.be/apres-ses-rayonnants-concertos-de-mozart-la-flute-danna-besson-recidive-avec-les-quatuors/",
       "millesime_annee": 2026,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": null
     },
     {
       "id": "mel-bonis-la-consecration-orchestrale",
@@ -141,13 +241,22 @@
       "compositeurs": [
         "Mel Bonis"
       ],
+      "interpretes": [
+        "Elizabeth Watts",
+        "BBC Scottish Symphony Orchestra",
+        "Rumon Gamba"
+      ],
       "label": null,
       "date_critique": "2026-07-02",
       "critique_url": "https://www.crescendo-magazine.be/mel-bonis-la-consecration-orchestrale/",
       "millesime_annee": 2026,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 9,
+      "note_interpretation": 10
     },
     {
       "id": "ferveur-italienne",
@@ -158,13 +267,25 @@
         "Francesco Paolo Frontini",
         "Giacomo Puccini"
       ],
+      "interpretes": [
+        "Eunkyung Shin",
+        "Ruth Volpert",
+        "Andrew Lepri Meyer",
+        "Chor des Bayerischen Rundfunks",
+        "Münchner Rundfunkorchester",
+        "Howard Arman"
+      ],
       "label": null,
       "date_critique": "2026-06-17",
       "critique_url": "https://www.crescendo-magazine.be/ferveur-italienne/",
       "millesime_annee": 2026,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 9,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "a-dublin-ville-de-sa-creation-le-messie-repeint-al-fresco-par-peter-whelan",
@@ -173,13 +294,28 @@
       "compositeurs": [
         "Georg Friedrich Händel"
       ],
+      "interpretes": [
+        "Hilary Cronin",
+        "Helen Charlston",
+        "Alexander Chance",
+        "Nathan Mercieca",
+        "Guy Cutting",
+        "Frederick Long",
+        "Edward Grint",
+        "Peter Whelan",
+        "Irish Baroque Choir & Orchestra"
+      ],
       "label": "Linn",
       "date_critique": "2026-06-13",
       "critique_url": "https://www.crescendo-magazine.be/a-dublin-ville-de-sa-creation-le-messie-repeint-al-fresco-par-peter-whelan/",
       "millesime_annee": 2026,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 9.5,
+      "note_livret": 8.5,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "avec-ludovic-morlot-a-barcelone-une-plongee-dans-la-fascination-symphonique-de-raquel-garcia-tomas",
@@ -188,13 +324,22 @@
       "compositeurs": [
         "Raquel García-Tomás"
       ],
+      "interpretes": [
+        "Josep-Ramon Olivé",
+        "Orchestre Symphonique de Barcelone",
+        "Ludovic Morlot"
+      ],
       "label": null,
       "date_critique": "2026-06-04",
       "critique_url": "https://www.crescendo-magazine.be/avec-ludovic-morlot-a-barcelone-une-plongee-dans-la-fascination-symphonique-de-raquel-garcia-tomas/",
       "millesime_annee": 2026,
       "millesime_categorie": "prix_special",
       "millesime_libelle": "Prix Bernadette Beyne & Michelle Debra 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 9,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "benoit-mernier-le-tranquille-chemin-de-lidentite",
@@ -203,13 +348,28 @@
       "compositeurs": [
         "Benoît Mernier"
       ],
+      "interpretes": [
+        "Orchestre Philharmonique Royal de Liège",
+        "Gergely Madaras",
+        "Sarah Laulan",
+        "Ensemble Sturm und Klang",
+        "Thomas Van Haeperen",
+        "Tatiana Samouil",
+        "David Lively",
+        "Ensemble Musiques Nouvelles",
+        "Jean-Paul Dessy"
+      ],
       "label": null,
       "date_critique": "2026-05-21",
       "critique_url": "https://www.crescendo-magazine.be/benoit-mernier-le-tranquille-chemin-de-lidentite/",
       "millesime_annee": 2026,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "lorgue-delsa-barraine-entre-contemplation-et-flamboyance",
@@ -218,13 +378,22 @@
       "compositeurs": [
         "Elsa Barraine"
       ],
+      "interpretes": [
+        "Lucile Dollat",
+        "Florent Jodelet",
+        "François Vallet"
+      ],
       "label": null,
       "date_critique": "2026-05-01",
       "critique_url": "https://www.crescendo-magazine.be/lorgue-delsa-barraine-entre-contemplation-et-flamboyance/",
       "millesime_annee": 2026,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "premiere-gravure-mondiale-pour-mazeppa-lopera-testamentaire-de-clemence-de-grandval",
@@ -233,13 +402,27 @@
       "compositeurs": [
         "Clémence de Grandval"
       ],
+      "interpretes": [
+        "Tassis Christoyannis",
+        "Nicole Car",
+        "Julien Dran",
+        "Ante Jerkunica",
+        "Pawel Trojak",
+        "Chœur des Bayerischen Rundfunks",
+        "Münchner Rundfunkorchester",
+        "Mihhail Gerts"
+      ],
       "label": "Palazzetto Bru Zane",
       "date_critique": "2026-03-30",
       "critique_url": "https://www.crescendo-magazine.be/premiere-gravure-mondiale-pour-mazeppa-lopera-testamentaire-de-clemence-de-grandval/",
       "millesime_annee": 2026,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 8.5,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "a-bolbec-william-whitehead-revele-loeuvre-dorgue-de-john-lugge",
@@ -248,13 +431,20 @@
       "compositeurs": [
         "John Lugge"
       ],
+      "interpretes": [
+        "William Whitehead"
+      ],
       "label": "Hortus",
       "date_critique": "2026-02-23",
       "critique_url": "https://www.crescendo-magazine.be/a-bolbec-william-whitehead-revele-loeuvre-dorgue-de-john-lugge/",
       "millesime_annee": 2026,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2026",
-      "joker": true
+      "joker": true,
+      "note_son": 9.5,
+      "note_livret": 9,
+      "note_repertoire": 9,
+      "note_interpretation": 10
     },
     {
       "id": "elsa-barraine-symphonies-wdr-schwarz-cpo",
@@ -263,13 +453,18 @@
       "compositeurs": [
         "Elsa Barraine"
       ],
+      "interpretes": [],
       "label": "CPO",
       "date_critique": "2025-12-01",
       "critique_url": "https://www.crescendo-magazine.be/elena-schwarz-cheffe-dorchestre/",
       "millesime_annee": 2025,
       "millesime_categorie": "prix_special",
       "millesime_libelle": "Prix Bernadette Beyne & Michelle Debra 2025",
-      "joker": false
+      "joker": false,
+      "note_son": null,
+      "note_livret": null,
+      "note_repertoire": null,
+      "note_interpretation": null
     },
     {
       "id": "berio-et-zuraj-par-sir-simon-rattle",
@@ -278,13 +473,21 @@
       "compositeurs": [
         "Luciano Berio"
       ],
+      "interpretes": [
+        "Chor und Symphonieorchester des Bayerischen Rundfunks",
+        "Sir Simon Rattle"
+      ],
       "label": "BR Klassik",
       "date_critique": "2025-10-22",
       "critique_url": "https://www.crescendo-magazine.be/berio-et-zuraj-par-sir-simon-rattle/",
       "millesime_annee": 2025,
       "millesime_categorie": "enregistrement_annee",
       "millesime_libelle": "Enregistrement de l'année 2025",
-      "joker": true
+      "joker": true,
+      "note_son": null,
+      "note_livret": null,
+      "note_repertoire": null,
+      "note_interpretation": null
     },
     {
       "id": "arnold-schonberg-demystifie-avec-kirill-petrenko",
@@ -293,13 +496,32 @@
       "compositeurs": [
         "Arnold Schönberg"
       ],
+      "interpretes": [
+        "Patricia Kopatchinskaja",
+        "Wolfgang Koch",
+        "Daniel Behle",
+        "Wolfgang Ablinger-Sperrhacke",
+        "Johannes Martin Kränzle",
+        "Gyula Orendt",
+        "Stephan Rügamer",
+        "Nicola Beller Carbone",
+        "Liv Redpath",
+        "Rundfunkchor Berlin",
+        "Gijs Leenaars",
+        "Berliner Philharmoniker",
+        "Kirill Petrenko"
+      ],
       "label": "BPHR",
       "date_critique": "2025-09-30",
       "critique_url": "https://www.crescendo-magazine.be/arnold-schonberg-demystifie-avec-kirill-petrenko/",
       "millesime_annee": 2025,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2025",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "weiss-a-lapogee-du-luth-evangelina-mascardi-signe-un-rare-et-transcendant-parcours",
@@ -308,13 +530,20 @@
       "compositeurs": [
         "Silvius Leopold Weiss"
       ],
+      "interpretes": [
+        "Evangelina Mascardi"
+      ],
       "label": "Arcana",
       "date_critique": "2025-09-29",
       "critique_url": "https://www.crescendo-magazine.be/weiss-a-lapogee-du-luth-evangelina-mascardi-signe-un-rare-et-transcendant-parcours/",
       "millesime_annee": 2025,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2025",
-      "joker": true
+      "joker": true,
+      "note_son": 8.5,
+      "note_livret": 8,
+      "note_repertoire": 9,
+      "note_interpretation": 10
     },
     {
       "id": "leonardo-garcia-alarcon-magnifie-handel-mais-encore-plus-giovanni-paolo-colonna",
@@ -324,13 +553,27 @@
         "Georg Friedrich Händel",
         "Giovanni Paolo Colonna"
       ],
+      "interpretes": [
+        "Elizaveta Sveshnikova",
+        "Mariana Flores",
+        "Paul-Antoine Bénos-Djian",
+        "Valerio Contaldo",
+        "André Morsch",
+        "Cappella Mediterranea",
+        "Chœur de chambre de Namur",
+        "Leonardo García Alarcón"
+      ],
       "label": "Ricercar",
       "date_critique": "2025-07-11",
       "critique_url": "https://www.crescendo-magazine.be/leonardo-garcia-alarcon-magnifie-handel-mais-encore-plus-giovanni-paolo-colonna/",
       "millesime_annee": 2025,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2025",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "miklos-rozsa-loeuvre-pour-piano-par-krisztina-fejes",
@@ -339,13 +582,21 @@
       "compositeurs": [
         "Miklós Rózsa"
       ],
+      "interpretes": [
+        "Complete piano works",
+        "Krisztina Fejes"
+      ],
       "label": "Hungaroton",
       "date_critique": "2025-06-24",
       "critique_url": "https://www.crescendo-magazine.be/miklos-rozsa-loeuvre-pour-piano-par-krisztina-fejes/",
       "millesime_annee": 2025,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2025",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 9,
+      "note_interpretation": 10
     },
     {
       "id": "lensemble-hexameron-ressuscite-les-salons-musicaux-sous-le-premier-empire",
@@ -362,13 +613,26 @@
         "Ferdinand Hérold",
         "Pierre Garat"
       ],
+      "interpretes": [
+        "Marianne Croux",
+        "Cyrille Dubois",
+        "Ensemble Hexaméron",
+        "Luca Montebugnoli",
+        "Roldán Bernabé",
+        "Nicolas Bouils",
+        "Amaryllis Jarczyk"
+      ],
       "label": "EnPhases",
       "date_critique": "2025-05-25",
       "critique_url": "https://www.crescendo-magazine.be/lensemble-hexameron-ressuscite-les-salons-musicaux-sous-le-premier-empire/",
       "millesime_annee": 2025,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2025",
-      "joker": true
+      "joker": true,
+      "note_son": 9.5,
+      "note_livret": 9.5,
+      "note_repertoire": "8-10",
+      "note_interpretation": 10
     },
     {
       "id": "amy-beach-lintensite-dramatique-au-service-de-linspiration",
@@ -377,13 +641,23 @@
       "compositeurs": [
         "Amy Beach"
       ],
+      "interpretes": [
+        "Camille Schnoor",
+        "Angela Brower",
+        "Orchestre symphonique de Munich",
+        "Joseph Bastian"
+      ],
       "label": "Solo Musica",
       "date_critique": "2025-05-20",
       "critique_url": "https://www.crescendo-magazine.be/amy-beach-lintensite-dramatique-au-service-de-linspiration/",
       "millesime_annee": 2025,
       "millesime_categorie": "matrimoine",
       "millesime_libelle": "Millésime Matrimoine musical 2025",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "en-mode-jubilatoire-beatrice-rana-et-lamsterdam-sinfonietta-illuminent-bach",
@@ -392,13 +666,21 @@
       "compositeurs": [
         "Johann Sebastian Bach"
       ],
+      "interpretes": [
+        "Beatrice Rana",
+        "Amsterdam Sinfonietta"
+      ],
       "label": null,
       "date_critique": "2025-04-12",
       "critique_url": "https://www.crescendo-magazine.be/en-mode-jubilatoire-beatrice-rana-et-lamsterdam-sinfonietta-illuminent-bach/",
       "millesime_annee": 2025,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2025",
-      "joker": false
+      "joker": false,
+      "note_son": 9,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "melodies-de-donizetti-volume-iii-michael-spyres-cisele-le-raffinement-francais",
@@ -407,13 +689,21 @@
       "compositeurs": [
         "Gaetano Donizetti"
       ],
+      "interpretes": [
+        "Michael Spyres",
+        "Carlo Rizzi"
+      ],
       "label": null,
       "date_critique": "2025-03-18",
       "critique_url": "https://www.crescendo-magazine.be/melodies-de-donizetti-volume-iii-michael-spyres-cisele-le-raffinement-francais/",
       "millesime_annee": 2025,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2025",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "debussy-chez-lui-par-francois-dumont",
@@ -422,13 +712,21 @@
       "compositeurs": [
         "Claude Debussy"
       ],
+      "interpretes": [
+        "La plus que lente-Valse",
+        "François Dumont"
+      ],
       "label": null,
       "date_critique": "2025-02-17",
       "critique_url": "https://www.crescendo-magazine.be/debussy-chez-lui-par-francois-dumont/",
       "millesime_annee": 2025,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2025",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "rafael-payare-et-lorchestre-symphonique-de-montreal-une-collaboration-fructueuse-au-service-de-la-musique-germanique-post-romantique",
@@ -437,26 +735,46 @@
       "compositeurs": [
         "Arnold Schönberg"
       ],
+      "interpretes": [
+        "Orchestre Symphonique de Montréal",
+        "Rafael Payare"
+      ],
       "label": "Pentatone",
       "date_critique": "2025-02-01",
       "critique_url": "https://www.crescendo-magazine.be/rafael-payare-et-lorchestre-symphonique-de-montreal-une-collaboration-fructueuse-au-service-de-la-musique-germanique-post-romantique/",
       "millesime_annee": 2025,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2025",
-      "joker": true
+      "joker": true,
+      "note_son": 8.5,
+      "note_livret": 9,
+      "note_repertoire": 9,
+      "note_interpretation": 10
     },
     {
       "id": "florilege-eblouissant-de-pages-orchestrales-deugene-ysaye",
       "titre": "Florilège éblouissant de pages orchestrales d’Eugène Ysaÿe",
       "titre_critique": "Florilège éblouissant de pages orchestrales d’Eugène Ysaÿe",
       "compositeurs": [],
+      "interpretes": [
+        "Sarah Defrise",
+        "Svetlin Roussev",
+        "George Tudorache",
+        "Henri Demarquette",
+        "Orchestre Philharmonique Royal de Liège",
+        "Pablo González"
+      ],
       "label": "Musique en Wallonie",
       "date_critique": "2025-01-21",
       "critique_url": "https://www.crescendo-magazine.be/florilege-eblouissant-de-pages-orchestrales-deugene-ysaye/",
       "millesime_annee": 2025,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2025",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "brahms-et-schubert-par-alexandre-kantorow-limpidite-et-profondeur",
@@ -467,13 +785,20 @@
         "Franz Schubert",
         "Franz Liszt"
       ],
+      "interpretes": [
+        "Alexandre Kantorow"
+      ],
       "label": null,
       "date_critique": "2025-01-02",
       "critique_url": "https://www.crescendo-magazine.be/brahms-et-schubert-par-alexandre-kantorow-limpidite-et-profondeur/",
       "millesime_annee": 2025,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2025",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "musique-de-chambre-de-johanna-senfter-la-meilleure-eleve-de-max-reger",
@@ -482,26 +807,43 @@
       "compositeurs": [
         "Johanna Senfter"
       ],
+      "interpretes": [
+        "Else Ensemble"
+      ],
       "label": "CPO",
       "date_critique": "2024-10-06",
       "critique_url": "https://www.crescendo-magazine.be/musique-de-chambre-de-johanna-senfter-la-meilleure-eleve-de-max-reger/",
       "millesime_annee": 2024,
       "millesime_categorie": "matrimoine",
       "millesime_libelle": "Millésime Matrimoine musical 2024",
-      "joker": false
+      "joker": false,
+      "note_son": 8.5,
+      "note_livret": 10,
+      "note_repertoire": 8,
+      "note_interpretation": 10
     },
     {
       "id": "hommage-a-catherine-collard-chez-erato",
       "titre": "Hommage à Catherine Collard chez Erato",
       "titre_critique": "Hommage à Catherine Collard chez Erato",
       "compositeurs": [],
+      "interpretes": [
+        "Catherine Collard",
+        "Anne Queffélec",
+        "Catherine Courtois",
+        "Orchestre philharmonique de Radio-France"
+      ],
       "label": "Erato",
       "date_critique": "2024-10-01",
       "critique_url": "https://www.crescendo-magazine.be/hommage-a-catherine-collard-chez-erato/",
       "millesime_annee": 2024,
       "millesime_categorie": "enregistrement_annee",
       "millesime_libelle": "Enregistrement de l'année 2024",
-      "joker": true
+      "joker": true,
+      "note_son": null,
+      "note_livret": null,
+      "note_repertoire": null,
+      "note_interpretation": null
     },
     {
       "id": "aline-piboule-celebre-gabriel-faure-sur-un-piano-gaveau-de-1929",
@@ -510,39 +852,62 @@
       "compositeurs": [
         "Gabriel Fauré"
       ],
+      "interpretes": [
+        "Aline Piboule"
+      ],
       "label": "Harmonia Mundi",
       "date_critique": "2024-09-29",
       "critique_url": "https://www.crescendo-magazine.be/aline-piboule-celebre-gabriel-faure-sur-un-piano-gaveau-de-1929/",
       "millesime_annee": 2024,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2024",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "les-mondes-symphoniques-enchantees-de-margaret-brouwer",
       "titre": "Les mondes symphoniques enchantées de Margaret Brouwer",
       "titre_critique": "Les mondes symphoniques enchantées de Margaret Brouwer ",
       "compositeurs": [],
+      "interpretes": [
+        "ORF Vienna Radio Symphony Orchestra",
+        "Marin Alsop"
+      ],
       "label": "Naxos",
       "date_critique": "2024-08-20",
       "critique_url": "https://www.crescendo-magazine.be/les-mondes-symphoniques-enchantees-de-margaret-brouwer/",
       "millesime_annee": 2024,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2024",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 9,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "john-adams-a-la-conquete-de-louest",
       "titre": "John Adams à la conquête de l’Ouest",
       "titre_critique": "John Adams à la conquête de l’Ouest ",
       "compositeurs": [],
+      "interpretes": [
+        "Julia Bullock",
+        "Ryan McKinny"
+      ],
       "label": "Nonesuch",
       "date_critique": "2024-07-25",
       "critique_url": "https://www.crescendo-magazine.be/john-adams-a-la-conquete-de-louest/",
       "millesime_annee": 2024,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2024",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "entre-italianisme-et-danse-francaise-premier-et-complet-enregistrement-des-sonates-de-pohle",
@@ -551,13 +916,34 @@
       "compositeurs": [
         "David Pohle"
       ],
+      "interpretes": [
+        "Ensemble Clematis",
+        "Brice Sailly",
+        "Stéphanie De Failly",
+        "Avec Amandine Solano",
+        "Ellie Nimeroski",
+        "Samantha Montgomery",
+        "Jorlen Vega Garcia",
+        "Roberta Michelini",
+        "Sarah Van Oudenhove",
+        "Jérôme Huille",
+        "Anaïs Ramage",
+        "Jérémie Papasergio",
+        "Fabien Moulaert",
+        "Lucie Chabard",
+        "Guy Penson"
+      ],
       "label": "Ricercar",
       "date_critique": "2024-06-30",
       "critique_url": "https://www.crescendo-magazine.be/entre-italianisme-et-danse-francaise-premier-et-complet-enregistrement-des-sonates-de-pohle/",
       "millesime_annee": 2024,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2024",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 9.5,
+      "note_repertoire": 9,
+      "note_interpretation": 10
     },
     {
       "id": "schumann-et-ses-masques-retanne-au-clavier-de-sergey-tanin",
@@ -566,26 +952,41 @@
       "compositeurs": [
         "Robert Schumann"
       ],
+      "interpretes": [
+        "Sergey Tanin"
+      ],
       "label": "Prospero",
       "date_critique": "2024-05-05",
       "critique_url": "https://www.crescendo-magazine.be/schumann-et-ses-masques-retanne-au-clavier-de-sergey-tanin/",
       "millesime_annee": 2024,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2024",
-      "joker": true
+      "joker": true,
+      "note_son": 9.5,
+      "note_livret": 9,
+      "note_repertoire": "9-10",
+      "note_interpretation": 10
     },
     {
       "id": "une-purcell-connection-defile-sur-le-clavecin-de-jean-luc-ho",
       "titre": "Une Purcell connection défile sur le clavecin de Jean-Luc Ho",
       "titre_critique": "Une Purcell connection défile sur le clavecin de Jean-Luc Ho",
       "compositeurs": [],
+      "interpretes": [
+        "British Library",
+        "Jean-Luc Ho"
+      ],
       "label": "Musica Ficta",
       "date_critique": "2024-04-24",
       "critique_url": "https://www.crescendo-magazine.be/une-purcell-connection-defile-sur-le-clavecin-de-jean-luc-ho/",
       "millesime_annee": 2024,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2024",
-      "joker": true
+      "joker": true,
+      "note_son": 9.5,
+      "note_livret": 9,
+      "note_repertoire": "8-10",
+      "note_interpretation": 10
     },
     {
       "id": "happy-birthday-mr-smetana-semyon-bychkov-sublime-ma-vlast",
@@ -594,13 +995,21 @@
       "compositeurs": [
         "Bedřich Smetana"
       ],
+      "interpretes": [
+        "Orchestre philharmonique tchèque",
+        "Semyon Bychkov"
+      ],
       "label": "Pentatone",
       "date_critique": "2024-03-30",
       "critique_url": "https://www.crescendo-magazine.be/happy-birthday-mr-smetana-semyon-bychkov-sublime-ma-vlast/",
       "millesime_annee": 2024,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2024",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "une-nouvelle-distribution-vocale-pour-une-irresistible-platee-de-rameau-au-palais-garnier",
@@ -609,13 +1018,31 @@
       "compositeurs": [
         "Jean-Philippe Rameau"
       ],
+      "interpretes": [
+        "Lawrence Brownlee",
+        "Mathias Vidal",
+        "Julie Fuchs",
+        "Jean Teitgen",
+        "Reinoud Van Mechelen",
+        "Marc Mauillon",
+        "Nahuel Di Pierro",
+        "Tamara Bounazou",
+        "Adriana Bignani Lesca",
+        "Chœurs de l’Opéra national de Paris",
+        "Les Musiciens du Louvre",
+        "Marc Minkowski"
+      ],
       "label": null,
       "date_critique": "2024-03-21",
       "critique_url": "https://www.crescendo-magazine.be/une-nouvelle-distribution-vocale-pour-une-irresistible-platee-de-rameau-au-palais-garnier/",
       "millesime_annee": 2024,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2024",
-      "joker": true
+      "joker": true,
+      "note_son": null,
+      "note_livret": null,
+      "note_repertoire": null,
+      "note_interpretation": null
     },
     {
       "id": "bach-et-creation-contemporaine-une-fresque-cosmogonique-a-lorgelpark",
@@ -624,13 +1051,21 @@
       "compositeurs": [
         "Johann Sebastian Bach"
       ],
+      "interpretes": [
+        "Trevor Grahl",
+        "Francesca Ajossa"
+      ],
       "label": "Cobra Records",
       "date_critique": "2024-03-14",
       "critique_url": "https://www.crescendo-magazine.be/bach-et-creation-contemporaine-une-fresque-cosmogonique-a-lorgelpark/",
       "millesime_annee": 2024,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2024",
-      "joker": true
+      "joker": true,
+      "note_son": 9.5,
+      "note_livret": 9,
+      "note_repertoire": null,
+      "note_interpretation": 10
     },
     {
       "id": "messiaen-et-murail-reunis-autour-du-quatuor-pour-la-fin-du-temps",
@@ -640,13 +1075,20 @@
         "Olivier Messiaen",
         "Tristan Murail"
       ],
+      "interpretes": [
+        "Het Collectief"
+      ],
       "label": "Alpha Classics",
       "date_critique": "2024-02-29",
       "critique_url": "https://www.crescendo-magazine.be/messiaen-et-murail-reunis-autour-du-quatuor-pour-la-fin-du-temps/",
       "millesime_annee": 2024,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2024",
-      "joker": false
+      "joker": false,
+      "note_son": 9,
+      "note_livret": 8,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "daphnis-et-alcimadure-lopera-baroque-occitan-de-cassanea-de-mondonville",
@@ -655,13 +1097,26 @@
       "compositeurs": [
         "Jean-Joseph Cassanéa de Mondonville"
       ],
+      "interpretes": [
+        "Élodie Fonnard",
+        "François-Nicolas Geslot",
+        "Fabien Hyon",
+        "Hélène Le Corre",
+        "Chœur de chambre Les Éléments",
+        "Les Passions - Orchestre baroque de Montauban",
+        "Jean-Marc Andrieu"
+      ],
       "label": "Glossa",
       "date_critique": "2024-01-05",
       "critique_url": "https://www.crescendo-magazine.be/daphnis-et-alcimadure-lopera-baroque-occitan-de-cassanea-de-mondonville/",
       "millesime_annee": 2024,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2024",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 10,
+      "note_repertoire": 9,
+      "note_interpretation": 10
     },
     {
       "id": "la-princesse-de-trebizonde-de-jacques-offenbach",
@@ -670,13 +1125,34 @@
       "compositeurs": [
         "Jacques Offenbach"
       ],
+      "interpretes": [
+        "Virginie Verrez",
+        "Prince Raphaël",
+        "Anne-Catherine Gillet",
+        "Antoinette Dennefeld",
+        "Katia Ledoux",
+        "Josh Lovell",
+        "Prince Casimir",
+        "Christophe Gay",
+        "Loïc Félix",
+        "Sparadrap - Le directeur de la loterie",
+        "Christophe Mortagne",
+        "Opera Rara Chorus",
+        "Stephen Harris",
+        "London Philharmonic Orchestra",
+        "Paul Daniel"
+      ],
       "label": null,
       "date_critique": "2023-11-02",
       "critique_url": "https://www.crescendo-magazine.be/la-princesse-de-trebizonde-de-jacques-offenbach/",
       "millesime_annee": 2023,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2023",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "nicholas-angelich-le-plus-beau-des-hommages",
@@ -685,13 +1161,29 @@
       "compositeurs": [
         "Modeste Moussorgski"
       ],
+      "interpretes": [
+        "Nicholas Angelich",
+        "Martha Argerich",
+        "Myung-Whun Chung pianos",
+        "Quatuor Ebène",
+        "Claude Gengembre",
+        "Camille Baslé",
+        "Orchestre philharmonique de Radio France",
+        "Orchestre national du Capitole de Toulouse",
+        "Myung-Whun Chung",
+        "Tugan Sokhiev"
+      ],
       "label": "Warner Classics",
       "date_critique": "2023-10-02",
       "critique_url": "https://www.crescendo-magazine.be/nicholas-angelich-le-plus-beau-des-hommages/",
       "millesime_annee": 2023,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2023",
-      "joker": true
+      "joker": true,
+      "note_son": null,
+      "note_livret": null,
+      "note_repertoire": null,
+      "note_interpretation": null
     },
     {
       "id": "vibrant-hommage-au-mythe-dorphee-dans-le-paysage-sonore-de-la-reforme-carolingienne",
@@ -701,13 +1193,28 @@
         "Petrus Abalaerdus",
         "Kloster Einsiedeln"
       ],
+      "interpretes": [
+        "Kloster Einsiedeln",
+        "Kloster St",
+        "Anonymes",
+        "Per-Sonat",
+        "Sabine Lutzenberger",
+        "Christine Mothes",
+        "Sarah Mariko Newman",
+        "Hanna Marti",
+        "Marc Lewon"
+      ],
       "label": "Christophorus",
       "date_critique": "2023-09-19",
       "critique_url": "https://www.crescendo-magazine.be/vibrant-hommage-au-mythe-dorphee-dans-le-paysage-sonore-de-la-reforme-carolingienne/",
       "millesime_annee": 2023,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2023",
-      "joker": true
+      "joker": true,
+      "note_son": 9.5,
+      "note_livret": 9,
+      "note_repertoire": null,
+      "note_interpretation": 10
     },
     {
       "id": "franz-liszt-et-francesco-piemontesi-des-affinites-qui-coulent-de-source",
@@ -716,13 +1223,20 @@
       "compositeurs": [
         "Franz Liszt"
       ],
+      "interpretes": [
+        "Francesco Piemontesi"
+      ],
       "label": "Pentatone",
       "date_critique": "2023-09-17",
       "critique_url": "https://www.crescendo-magazine.be/franz-liszt-et-francesco-piemontesi-des-affinites-qui-coulent-de-source/",
       "millesime_annee": 2023,
       "millesime_categorie": "enregistrement_annee",
       "millesime_libelle": "Enregistrement de l'année 2023",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 7,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "musique-chorale-de-kaija-saariaho-un-hommage-imprevisible-a-la-disparue",
@@ -731,13 +1245,24 @@
       "compositeurs": [
         "Kaija Saariaho"
       ],
+      "interpretes": [
+        "Timo Kurkikangas",
+        "Anna Kuvaja",
+        "Ensemble Uusinta",
+        "Chœur de chambre d’Helsinki",
+        "Nils Schweckendiek"
+      ],
       "label": "BIS Records",
       "date_critique": "2023-08-11",
       "critique_url": "https://www.crescendo-magazine.be/musique-chorale-de-kaija-saariaho-un-hommage-imprevisible-a-la-disparue/",
       "millesime_annee": 2023,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2023",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "claude-debussy-par-jean-paul-gasparian",
@@ -746,13 +1271,20 @@
       "compositeurs": [
         "Claude Debussy"
       ],
+      "interpretes": [
+        "Jean-Paul Gasparian"
+      ],
       "label": "Naïve",
       "date_critique": "2023-07-17",
       "critique_url": "https://www.crescendo-magazine.be/claude-debussy-par-jean-paul-gasparian/",
       "millesime_annee": 2023,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2023",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "magistral-programme-lisztien-sur-le-colosse-de-la-hofkirche-de-lucerne",
@@ -761,13 +1293,20 @@
       "compositeurs": [
         "Franz Liszt"
       ],
+      "interpretes": [
+        "Anna-Victoria Baltrusch"
+      ],
       "label": "Audite",
       "date_critique": "2023-07-10",
       "critique_url": "https://www.crescendo-magazine.be/magistral-programme-lisztien-sur-le-colosse-de-la-hofkirche-de-lucerne/",
       "millesime_annee": 2023,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2023",
-      "joker": true
+      "joker": true,
+      "note_son": 9.5,
+      "note_livret": 8.5,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "la-terrifiante-tosca-de-barrie-kosky-a-amsterdam",
@@ -776,26 +1315,51 @@
       "compositeurs": [
         "Giacomo Puccini"
       ],
+      "interpretes": [
+        "Malin Byström",
+        "Joshua Guerrero",
+        "Gevorg Hakobyan",
+        "Martijn Sanders",
+        "Federico De Michelis",
+        "Lucas Van Lierop",
+        "Maksym Nazarenko",
+        "Alexander De Jong",
+        "Chœurs du Dutch National Opera",
+        "Netherlands Philharmonic Orchestra",
+        "Lorenzo Viotti"
+      ],
       "label": "Naxos",
       "date_critique": "2023-05-26",
       "critique_url": "https://www.crescendo-magazine.be/la-terrifiante-tosca-de-barrie-kosky-a-amsterdam/",
       "millesime_annee": 2023,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2023",
-      "joker": false
+      "joker": false,
+      "note_son": null,
+      "note_livret": null,
+      "note_repertoire": null,
+      "note_interpretation": null
     },
     {
       "id": "les-mondes-poetiques-dadrien-tsilogiannis",
       "titre": "Les mondes poétiques d’Adrien Tsilogiannis",
       "titre_critique": "Les mondes poétiques d’Adrien Tsilogiannis",
       "compositeurs": [],
+      "interpretes": [
+        "Ensemble Sturm und Klang",
+        "Thomas van Haeperen"
+      ],
       "label": "Cyprès",
       "date_critique": "2023-04-08",
       "critique_url": "https://www.crescendo-magazine.be/les-mondes-poetiques-dadrien-tsilogiannis/",
       "millesime_annee": 2023,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2023",
-      "joker": true
+      "joker": true,
+      "note_son": null,
+      "note_livret": null,
+      "note_repertoire": null,
+      "note_interpretation": null
     },
     {
       "id": "les-multiples-splendeurs-de-franz-schreker",
@@ -804,13 +1368,25 @@
       "compositeurs": [
         "Franz Schreker"
       ],
+      "interpretes": [
+        "Orchestral Works & Songs",
+        "Nachtstück Interlude de l’acte III de l’opéra",
+        "Chen Reiss",
+        "Matthias Goerne",
+        "Konzerthausorchester Berlin",
+        "Christoph Eschenbach"
+      ],
       "label": null,
       "date_critique": "2023-03-21",
       "critique_url": "https://www.crescendo-magazine.be/les-multiples-splendeurs-de-franz-schreker/",
       "millesime_annee": 2023,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2023",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 9,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "les-cuivres-et-les-rites-de-passage-dans-le-repertoire-baroque-austro-allemand",
@@ -820,13 +1396,20 @@
         "Ludwig van Beethoven",
         "Heinrich Schütz"
       ],
+      "interpretes": [
+        "Lambert Colson"
+      ],
       "label": "Channel Classics",
       "date_critique": "2023-02-04",
       "critique_url": "https://www.crescendo-magazine.be/les-cuivres-et-les-rites-de-passage-dans-le-repertoire-baroque-austro-allemand/",
       "millesime_annee": 2023,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2023",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 9.5,
+      "note_repertoire": "9-10",
+      "note_interpretation": 10
     },
     {
       "id": "influence-croisee-entre-venise-et-la-cour-de-dresde-zefiro-tire-un-feu-dartifice",
@@ -840,13 +1423,40 @@
         "Jan Dismas Zelenka",
         "Antonio Vivaldi"
       ],
+      "interpretes": [
+        "Zefiro",
+        "Alfredo Bernardini",
+        "Paolo Grazzi",
+        "Lorenzo Cavasanti",
+        "Emiliano Rodolfi",
+        "Alberto Grazzi",
+        "Cecilia Bernardini",
+        "Claudia Combs",
+        "Ayako Matsunaga",
+        "Monika Toth",
+        "Rossella Croce",
+        "Ulrike Fischer",
+        "Isotta Grazzi",
+        "Matilde Tosetti",
+        "Stefano Marcocchi",
+        "Teresa Ceccato",
+        "Gaetano Nasillo",
+        "Sara Bennici",
+        "Riccardo Coelati Rama",
+        "Francesco Corti",
+        "Evangelina Mascardi"
+      ],
       "label": "Arcana",
       "date_critique": "2022-12-17",
       "critique_url": "https://www.crescendo-magazine.be/influence-croisee-entre-venise-et-la-cour-de-dresde-zefiro-tire-un-feu-dartifice/",
       "millesime_annee": 2023,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2023",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 9.5,
+      "note_repertoire": "9-10",
+      "note_interpretation": 10
     },
     {
       "id": "le-coq-dor-de-rimsky-korsakov-mis-en-scene-par-barrie-kosky-une-vision-cauchemardesque",
@@ -855,26 +1465,54 @@
       "compositeurs": [
         "Nikolaï Rimski-Korsakov"
       ],
+      "interpretes": [
+        "Dmitry Ulyanov",
+        "Nina Minasyan",
+        "Andrey Popov",
+        "Margarita Nekrasova",
+        "Mischa Schelomianski",
+        "Andrey Zhilikhovsky",
+        "Vasily Efimov",
+        "Maria Nazarova",
+        "Wilfried Gonon",
+        "Stéphane Arestan-Orré",
+        "Rémi Benard",
+        "Vivien Letarnec",
+        "Christophe West",
+        "Orchestre et Chœurs de l’Opéra National de Lyon",
+        "Daniele Rustioni"
+      ],
       "label": "Naxos",
       "date_critique": "2022-10-25",
       "critique_url": "https://www.crescendo-magazine.be/le-coq-dor-de-rimsky-korsakov-mis-en-scene-par-barrie-kosky-une-vision-cauchemardesque/",
       "millesime_annee": 2022,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2022",
-      "joker": true
+      "joker": true,
+      "note_son": null,
+      "note_livret": null,
+      "note_repertoire": null,
+      "note_interpretation": null
     },
     {
       "id": "ingrid-haebler-en-toute-objectivite",
       "titre": "Ingrid Haebler, en toute objectivité",
       "titre_critique": "Ingrid Haebler, en toute objectivité ",
       "compositeurs": [],
+      "interpretes": [
+        "Ingrid Haebler"
+      ],
       "label": "Decca",
       "date_critique": "2022-09-27",
       "critique_url": "https://www.crescendo-magazine.be/ingrid-haebler-en-toute-objectivite/",
       "millesime_annee": 2022,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2022",
-      "joker": true
+      "joker": true,
+      "note_son": null,
+      "note_livret": null,
+      "note_repertoire": null,
+      "note_interpretation": null
     },
     {
       "id": "louis-vierne-par-laurent-wagschal",
@@ -883,13 +1521,20 @@
       "compositeurs": [
         "Louis Vierne"
       ],
+      "interpretes": [
+        "Laurent Wagschal"
+      ],
       "label": "Indesens",
       "date_critique": "2022-09-12",
       "critique_url": "https://www.crescendo-magazine.be/louis-vierne-par-laurent-wagschal/",
       "millesime_annee": 2022,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2022",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 9,
+      "note_interpretation": 10
     },
     {
       "id": "lextase-de-la-vitesse-la-fulgurante-integrale-danoise-des-symphonies-de-brahms-par-adam-fischer",
@@ -898,13 +1543,21 @@
       "compositeurs": [
         "Johannes Brahms"
       ],
+      "interpretes": [
+        "Danish Chambre Orchestra",
+        "Ádám Fischer"
+      ],
       "label": "Naxos",
       "date_critique": "2022-08-28",
       "critique_url": "https://www.crescendo-magazine.be/lextase-de-la-vitesse-la-fulgurante-integrale-danoise-des-symphonies-de-brahms-par-adam-fischer/",
       "millesime_annee": 2022,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2022",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "messiaen-exceptionnels-canyons-aux-etoiles",
@@ -913,26 +1566,43 @@
       "compositeurs": [
         "Olivier Messiaen"
       ],
+      "interpretes": [
+        "Jean-Frédéric Neuburger",
+        "Takénori Némoto",
+        "Adélaïde Ferrière",
+        "Florent Jodelet",
+        "Orchestre de chambre Nouvelle-Aquitaine",
+        "Jean-François Heisser"
+      ],
       "label": "Mirare",
       "date_critique": "2022-08-23",
       "critique_url": "https://www.crescendo-magazine.be/messiaen-exceptionnels-canyons-aux-etoiles/",
       "millesime_annee": 2022,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2022",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "blue-opera-des-temps-contemporains",
       "titre": "Blue, opéra des temps contemporains",
       "titre_critique": "Blue, opéra des temps contemporains ",
       "compositeurs": [],
+      "interpretes": [],
       "label": "Pentatone",
       "date_critique": "2022-08-11",
       "critique_url": "https://www.crescendo-magazine.be/blue-opera-des-temps-contemporains/",
       "millesime_annee": 2022,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2022",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "les-classiques-revisites-par-hakan-hardenberger-et-fabien-gabel",
@@ -944,13 +1614,22 @@
         "André Jolivet",
         "Florent Schmitt"
       ],
+      "interpretes": [
+        "Håkan Hardenberger",
+        "Royal Stockholm Philharmonic Orchestra",
+        "Fabien Gabel"
+      ],
       "label": "BIS Records",
       "date_critique": "2022-07-18",
       "critique_url": "https://www.crescendo-magazine.be/les-classiques-revisites-par-hakan-hardenberger-et-fabien-gabel/",
       "millesime_annee": 2022,
       "millesime_categorie": "enregistrement_annee",
       "millesime_libelle": "Enregistrement de l'année 2022",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "hommage-a-evgeny-svetlanov",
@@ -960,13 +1639,22 @@
         "Igor Stravinski",
         "Evgeny Svetlanov"
       ],
+      "interpretes": [
+        "Vadim Repin",
+        "Orchestre philharmonique de Radio-France",
+        "Evgeny Svetlanov"
+      ],
       "label": "Warner Classics",
       "date_critique": "2022-06-01",
       "critique_url": "https://www.crescendo-magazine.be/hommage-a-evgeny-svetlanov/",
       "millesime_annee": 2022,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2022",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "bertrand-chamayou-et-les-vingt-regards-sur-lenfant-jesus",
@@ -977,26 +1665,41 @@
         "Olivier Messiaen",
         "Jonathan Harvey"
       ],
+      "interpretes": [
+        "György Kurtág",
+        "Bertrand Chamayou"
+      ],
       "label": "Erato",
       "date_critique": "2022-06-01",
       "critique_url": "https://www.crescendo-magazine.be/bertrand-chamayou-et-les-vingt-regards-sur-lenfant-jesus/",
       "millesime_annee": 2022,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2022",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 9,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "julien-libeer-ose-le-dialogue-entre-le-clavier-bien-tempere-de-bach-et-la-posterite",
       "titre": "Julien Libeer ose le dialogue entre le Clavier bien tempéré de Bach et la postérité",
       "titre_critique": "Julien Libeer ose le dialogue entre le Clavier bien tempéré de Bach et la postérité ",
       "compositeurs": [],
+      "interpretes": [
+        "Julien Libeer"
+      ],
       "label": "Harmonia Mundi",
       "date_critique": "2022-05-02",
       "critique_url": "https://www.crescendo-magazine.be/julien-libeer-ose-le-dialogue-entre-le-clavier-bien-tempere-de-bach-et-la-posterite/",
       "millesime_annee": 2022,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2022",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "flamboyante-interpretation-de-loratorio-de-la-resurrection-de-cpe-bac",
@@ -1005,13 +1708,25 @@
       "compositeurs": [
         "Carl Philipp Emanuel Bach"
       ],
+      "interpretes": [
+        "Lore Binon",
+        "Kieran Carrel",
+        "Andreas Wolf",
+        "Bart Van Reyn",
+        "Vlaams Radiokoor",
+        "Il Gardellino Baroque Orchestra"
+      ],
       "label": "Passacaille",
       "date_critique": "2022-04-17",
       "critique_url": "https://www.crescendo-magazine.be/flamboyante-interpretation-de-loratorio-de-la-resurrection-de-cpe-bac/",
       "millesime_annee": 2022,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2022",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 8.5,
+      "note_repertoire": 9.5,
+      "note_interpretation": 10
     },
     {
       "id": "delicieux-recital-de-raretes-galantes-sur-quatre-claviers-en-solo-et-duo",
@@ -1029,13 +1744,21 @@
         "Georg Christoph Wagenseil",
         "Johann Ludwig Stanzen"
       ],
+      "interpretes": [
+        "Artem Belogurov",
+        "Menno van Delft"
+      ],
       "label": null,
       "date_critique": "2022-03-26",
       "critique_url": "https://www.crescendo-magazine.be/delicieux-recital-de-raretes-galantes-sur-quatre-claviers-en-solo-et-duo/",
       "millesime_annee": 2022,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2022",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": "6-10",
+      "note_interpretation": 10
     },
     {
       "id": "alarcon-livre-une-version-superlative-de-semele-un-chef-doeuvre-de-handel",
@@ -1044,13 +1767,28 @@
       "compositeurs": [
         "Georg Friedrich Händel"
       ],
+      "interpretes": [
+        "Ana Maria Labin",
+        "Matthew Newlin",
+        "Dara Savinova",
+        "Lawrence Zazzo",
+        "Andreas Wolf",
+        "Gwendoline Blondeel",
+        "Chœur de Chambre de Namur",
+        "Millenium Orchestra",
+        "Leonardo García Alarcón"
+      ],
       "label": "Ricercar",
       "date_critique": "2022-02-23",
       "critique_url": "https://www.crescendo-magazine.be/alarcon-livre-une-version-superlative-de-semele-un-chef-doeuvre-de-handel/",
       "millesime_annee": 2022,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2022",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "la-pleiade-brille-dans-le-ciel-strasbourgeois",
@@ -1059,13 +1797,18 @@
       "compositeurs": [
         "Iannis Xenakis"
       ],
+      "interpretes": [],
       "label": null,
       "date_critique": "2022-02-16",
       "critique_url": "https://www.crescendo-magazine.be/la-pleiade-brille-dans-le-ciel-strasbourgeois/",
       "millesime_annee": 2022,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2022",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "flutes-a-bec-en-duo-du-moyen-age-a-nos-jours-un-must",
@@ -1078,13 +1821,21 @@
         "Giuseppe Sammartini",
         "Stefan Franz"
       ],
+      "interpretes": [
+        "Tom Beets",
+        "Joris Van Goethem"
+      ],
       "label": "Aeolus",
       "date_critique": "2021-10-20",
       "critique_url": "https://www.crescendo-magazine.be/flutes-a-bec-en-duo-du-moyen-age-a-nos-jours-un-must/",
       "millesime_annee": 2022,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2022",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 9.5,
+      "note_repertoire": "9-10",
+      "note_interpretation": 10
     },
     {
       "id": "cesar-franck-choral-de-lautel-au-salon",
@@ -1093,13 +1844,22 @@
       "compositeurs": [
         "César Franck"
       ],
+      "interpretes": [
+        "Caroline Weynants",
+        "Gwendoline Blondeel",
+        "Maxime Melnik"
+      ],
       "label": "Musique en Wallonie",
       "date_critique": "2021-11-05",
       "critique_url": "https://www.crescendo-magazine.be/cesar-franck-choral-de-lautel-au-salon/",
       "millesime_annee": 2021,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2021",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 9,
+      "note_interpretation": 10
     },
     {
       "id": "la-fascination-de-satyagraha-opera-philosophico-politique-de-philip-glass-au-metropolitan",
@@ -1108,26 +1868,51 @@
       "compositeurs": [
         "Philip Glass"
       ],
+      "interpretes": [
+        "Richard Croft",
+        "Bradley Garvin",
+        "Richard Bernstein",
+        "Rachelle Durkin",
+        "Molly Fillmore",
+        "Maria Zifchak",
+        "Kim Josephson",
+        "Alfred Walker",
+        "Mary Phillips",
+        "Skills Ensemble",
+        "Chœurs et Orchestre du Metropolitan",
+        "Dante Anzolini"
+      ],
       "label": null,
       "date_critique": "2021-10-06",
       "critique_url": "https://www.crescendo-magazine.be/la-fascination-de-satyagraha-opera-philosophico-politique-de-philip-glass-au-metropolitan/",
       "millesime_annee": 2021,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2021",
-      "joker": true
+      "joker": true,
+      "note_son": null,
+      "note_livret": null,
+      "note_repertoire": null,
+      "note_interpretation": null
     },
     {
       "id": "furtwangler-en-integrale",
       "titre": "Furtwängler en intégrale",
       "titre_critique": "Furtwängler en intégrale ",
       "compositeurs": [],
+      "interpretes": [
+        "Wilhelm Furtwängler"
+      ],
       "label": "Warner Classics",
       "date_critique": "2021-09-22",
       "critique_url": "https://www.crescendo-magazine.be/furtwangler-en-integrale/",
       "millesime_annee": 2021,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2021",
-      "joker": true
+      "joker": true,
+      "note_son": null,
+      "note_livret": null,
+      "note_repertoire": null,
+      "note_interpretation": null
     },
     {
       "id": "die-tote-stadt-a-munich",
@@ -1136,13 +1921,35 @@
       "compositeurs": [
         "Erich Wolfgang Korngold"
       ],
+      "interpretes": [
+        "Mise en scène",
+        "Simon Stone",
+        "Ralph Myers",
+        "Mel Page",
+        "Roland Erdrich",
+        "Jonas Kaufmann",
+        "Marlis Petersen",
+        "Marietta/Die Erscheinung Mariens",
+        "Andrzej Filonczyk",
+        "Franz / Fritz",
+        "Jennifer Johnston",
+        "Mirjam Mesak",
+        "Chor der Bayerischen Staatsoper",
+        "Stellario Fagone",
+        "Bayerisches Staatsorchester",
+        "Kirill Petrenko"
+      ],
       "label": "Bayerische Staatsoper Recordings",
       "date_critique": "2021-08-14",
       "critique_url": "https://www.crescendo-magazine.be/die-tote-stadt-a-munich/",
       "millesime_annee": 2021,
       "millesime_categorie": "enregistrement_annee",
       "millesime_libelle": "Enregistrement de l'année 2021",
-      "joker": true
+      "joker": true,
+      "note_son": null,
+      "note_livret": null,
+      "note_repertoire": null,
+      "note_interpretation": null
     },
     {
       "id": "christophe-bertrand-vertiges-du-temps",
@@ -1151,39 +1958,65 @@
       "compositeurs": [
         "Christophe Bertrand"
       ],
+      "interpretes": [
+        "Zafraan Ensemble",
+        "KNM Berlin",
+        "WDR Sinfonieorchester",
+        "GrauSchumacher Piano Duo"
+      ],
       "label": "Bastille Musique",
       "date_critique": "2021-07-24",
       "critique_url": "https://www.crescendo-magazine.be/christophe-bertrand-vertiges-du-temps/",
       "millesime_annee": 2021,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2021",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "sigismondo-dindia-les-fremissements-de-toutes-les-emotions-humaines",
       "titre": "Sigismondo d’India : les frémissements de toutes les émotions humaines",
       "titre_critique": "Sigismondo d’India : les frémissements de toutes les émotions humaines",
       "compositeurs": [],
+      "interpretes": [
+        "Lamenti & Sospiri (",
+        "Mariana Flores",
+        "Julie Roset",
+        "Cappella Mediterranea",
+        "Leonardo García Alarcón"
+      ],
       "label": "Ricercar",
       "date_critique": "2021-06-18",
       "critique_url": "https://www.crescendo-magazine.be/sigismondo-dindia-les-fremissements-de-toutes-les-emotions-humaines/",
       "millesime_annee": 2021,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2021",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "musique-francaise-avec-vents-solistes-orchestre-de-paris-indesens",
       "titre": "Musique française avec vents par les solistes de l'Orchestre de Paris",
       "titre_critique": null,
       "compositeurs": [],
+      "interpretes": [],
       "label": "Indesens",
       "date_critique": "2021-06-01",
       "critique_url": "https://www.crescendo-magazine.be/musique-francaise-avec-vents-par-les-solistes-de-lorchestre-de-paris/",
       "millesime_annee": 2021,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2021",
-      "joker": false
+      "joker": false,
+      "note_son": null,
+      "note_livret": null,
+      "note_repertoire": null,
+      "note_interpretation": null
     },
     {
       "id": "boismortier-par-le-neumeyer-consort-le-tresor-de-lapparence",
@@ -1192,26 +2025,44 @@
       "compositeurs": [
         "Joseph Bodin de Boismortier"
       ],
+      "interpretes": [
+        "Trios",
+        "Felix Koch",
+        "Neumeyer Consort"
+      ],
       "label": "Christophorus",
       "date_critique": "2021-05-20",
       "critique_url": "https://www.crescendo-magazine.be/boismortier-par-le-neumeyer-consort-le-tresor-de-lapparence/",
       "millesime_annee": 2021,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2021",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 9,
+      "note_repertoire": 9,
+      "note_interpretation": 10
     },
     {
       "id": "berio-et-la-quintessence-de-la-voix-avec-lucile-richardot-et-les-cris-de-paris",
       "titre": "Berio et la quintessence de la voix, avec Lucile Richardot et les Cris de Paris",
       "titre_critique": "Berio et la quintessence de la voix, avec Lucile Richardot et les Cris de Paris ",
       "compositeurs": [],
+      "interpretes": [
+        "Berio To Sing",
+        "Les Cris de Paris",
+        "Geoffroy Jourdain"
+      ],
       "label": "Harmonia Mundi",
       "date_critique": "2021-05-05",
       "critique_url": "https://www.crescendo-magazine.be/berio-et-la-quintessence-de-la-voix-avec-lucile-richardot-et-les-cris-de-paris/",
       "millesime_annee": 2021,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2021",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "philippe-pierlot-et-le-collegium-vocale-de-gand-deux-cantates-de-bach-tressees-en-rais-de-coeur",
@@ -1220,13 +2071,24 @@
       "compositeurs": [
         "Johann Sebastian Bach"
       ],
+      "interpretes": [
+        "Bernard Foccroulle",
+        "Julian Prégardien",
+        "Maria Keohane",
+        "Matthias Vieweg",
+        "Philippe Pierlot"
+      ],
       "label": "Mirare",
       "date_critique": "2021-03-30",
       "critique_url": "https://www.crescendo-magazine.be/philippe-pierlot-et-le-collegium-vocale-de-gand-deux-cantates-de-bach-tressees-en-rais-de-coeur/",
       "millesime_annee": 2021,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2021",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 9,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "aline-piboule-le-voyage-pianistique-inattendu",
@@ -1238,52 +2100,80 @@
         "Octave Ferroud",
         "Louis Aubert"
       ],
+      "interpretes": [
+        "Aline Piboule"
+      ],
       "label": "Arts de Monte-Carlo",
       "date_critique": "2021-03-24",
       "critique_url": "https://www.crescendo-magazine.be/aline-piboule-le-voyage-pianistique-inattendu/",
       "millesime_annee": 2021,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2021",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "lonpl-tabea-zimmermann-et-renaud-capucon-limpides-dans-des-oeuvres-troublantes-de-michael-jarrell",
       "titre": "L’ONPL, Tabea Zimmermann et Renaud Capuçon limpides dans des œuvres troublantes de Michael Jarrell",
       "titre_critique": "L’ONPL, Tabea Zimmermann et Renaud Capuçon limpides dans des œuvres troublantes de Michael Jarrell",
       "compositeurs": [],
+      "interpretes": [],
       "label": "BIS Records",
       "date_critique": "2021-03-16",
       "critique_url": "https://www.crescendo-magazine.be/lonpl-tabea-zimmermann-et-renaud-capucon-limpides-dans-des-oeuvres-troublantes-de-michael-jarrell/",
       "millesime_annee": 2021,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2021",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 9,
+      "note_repertoire": 9,
+      "note_interpretation": 10
     },
     {
       "id": "the-only-one-par-louis-andriessen",
       "titre": "The Only One par Louis Andriessen",
       "titre_critique": "The Only One par Louis Andriessen ",
       "compositeurs": [],
+      "interpretes": [
+        "Nora Fischer",
+        "Los Angeles Philharmonic Orchestra",
+        "Esa-Pekka Salonen"
+      ],
       "label": "Nonesuch",
       "date_critique": "2021-03-10",
       "critique_url": "https://www.crescendo-magazine.be/the-only-one-par-louis-andriessen/",
       "millesime_annee": 2021,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2021",
-      "joker": true
+      "joker": true,
+      "note_son": 10,
+      "note_livret": 10,
+      "note_repertoire": 10,
+      "note_interpretation": 10
     },
     {
       "id": "rock-et-heroic-fantasy-a-lorgue-etonnant-spectaculaire-et-contagieux",
       "titre": "Rock et Heroic Fantasy… à l’orgue. Étonnant, spectaculaire et contagieux.",
       "titre_critique": "Rock et Heroic Fantasy… à l’orgue. Étonnant, spectaculaire et contagieux.",
       "compositeurs": [],
+      "interpretes": [
+        "Gunnar Idenstam"
+      ],
       "label": "Toccata Classics",
       "date_critique": "2020-12-22",
       "critique_url": "https://www.crescendo-magazine.be/rock-et-heroic-fantasy-a-lorgue-etonnant-spectaculaire-et-contagieux/",
       "millesime_annee": 2021,
       "millesime_categorie": "autre",
       "millesime_libelle": "Millésime 2021",
-      "joker": true
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 10,
+      "note_repertoire": 9,
+      "note_interpretation": 10
     }
   ]
 }
