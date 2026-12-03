@@ -1,7 +1,7 @@
 {
   "source": "Crescendo Magazine — Phono.Crescendo (https://phono.crescendo-magazine.be)",
   "license": "CC BY-NC-SA 4.0",
-  "generated": "2026-12-02T06:22:10.948Z",
+  "generated": "2026-12-03T07:02:48.891Z",
   "total": 1079,
   "data": [
     {
@@ -21,7 +21,7 @@
         "The Hallé",
         "Thomas Adès"
       ],
-      "label": null,
+      "label": "Hallé",
       "date_critique": "2026-11-25",
       "critique_url": "https://www.crescendo-magazine.be/dialogues-avec-thomas-ades-a-manchester/",
       "millesime_annee": null,
@@ -75,7 +75,7 @@
         "Pierre Monteux",
         "János Ferencsik"
       ],
-      "label": null,
+      "label": "Eloquence",
       "date_critique": "2026-11-13",
       "critique_url": "https://www.crescendo-magazine.be/katchen-et-brahms-le-retour-dune-pierre-angulaire/",
       "millesime_annee": null,
@@ -110,7 +110,7 @@
         "BBC Symphony Orchestra",
         "Carlo Rizzi"
       ],
-      "label": null,
+      "label": "Opera Rara",
       "date_critique": "2026-11-07",
       "critique_url": "https://www.crescendo-magazine.be/opera-rara-ressuscite-lultime-rondine-la-plus-tragique/",
       "millesime_annee": null,
@@ -126,11 +126,13 @@
       "id": "une-lecture-intemporelle-des-saisons-de-peteris-vasks",
       "titre": "Une lecture intemporelle des Saisons de Pēteris Vasks",
       "titre_critique": "Une lecture intemporelle des Saisons de Pēteris Vasks",
-      "compositeurs": [],
+      "compositeurs": [
+        "Pēteris Vasks"
+      ],
       "interpretes": [
         "Terezie Fialová"
       ],
-      "label": null,
+      "label": "Animal Music",
       "date_critique": "2026-11-06",
       "critique_url": "https://www.crescendo-magazine.be/une-lecture-intemporelle-des-saisons-de-peteris-vasks/",
       "millesime_annee": null,
@@ -183,7 +185,7 @@
         "Orchestre symphonique de Montréal",
         "Rafael Payare"
       ],
-      "label": null,
+      "label": "Pentatone",
       "date_critique": "2026-10-29",
       "critique_url": "https://www.crescendo-magazine.be/le-sacre-et-daphnis-par-rafael-payare-un-millesime-majeur/",
       "millesime_annee": 2026,
@@ -235,7 +237,7 @@
         "Kennedy Center Concert Hall",
         "Washington D.C."
       ],
-      "label": null,
+      "label": "National Symphony Orchestra",
       "date_critique": "2026-10-28",
       "critique_url": "https://www.crescendo-magazine.be/les-modernites-de-william-grant-still/",
       "millesime_annee": 2026,
@@ -264,7 +266,7 @@
         "Lucie Chabard",
         "Cindy Castillo"
       ],
-      "label": null,
+      "label": "Ricercar",
       "date_critique": "2026-10-25",
       "critique_url": "https://www.crescendo-magazine.be/fort-de-ses-ensembles-maison-ricercar-publie-la-premiere-integrale-des-oeuvres-disponibles-des-ancetres-de-bach/",
       "millesime_annee": 2026,
@@ -288,7 +290,7 @@
         "Danubia Orchestra Óbuda",
         "Máté Hámori"
       ],
-      "label": null,
+      "label": "Hungaroton",
       "date_critique": "2026-10-23",
       "critique_url": "https://www.crescendo-magazine.be/brahms-transcende-par-balazs-demeny/",
       "millesime_annee": null,
@@ -336,7 +338,7 @@
         "Orquestra Simfònica de Barcelona i Nacional de Catalunya",
         "Ludovic Morlot"
       ],
-      "label": null,
+      "label": "L'Auditori",
       "date_critique": "2026-10-20",
       "critique_url": "https://www.crescendo-magazine.be/ravel-retrouve-ravel-metamorphose/",
       "millesime_annee": null,
@@ -392,7 +394,7 @@
         "Rihards Plešanovs",
         "Kremerata Baltica Nonet"
       ],
-      "label": null,
+      "label": "SKANi",
       "date_critique": "2026-10-13",
       "critique_url": "https://www.crescendo-magazine.be/talivaldis-kenins-lexil-et-la-fugue/",
       "millesime_annee": 2026,
@@ -415,7 +417,7 @@
         "Andrew Wan",
         "Charles Richard-Hamelin"
       ],
-      "label": null,
+      "label": "Analekta",
       "date_critique": "2026-09-26",
       "critique_url": "https://www.crescendo-magazine.be/pour-les-trois-sonates-pour-violon-et-piano-de-brahms-un-duo-canadien-dexcellence/",
       "millesime_annee": null,
@@ -461,7 +463,7 @@
         "Orchester der Akademie für darstellende Kunst",
         "Aleksandr Dmitriyev"
       ],
-      "label": null,
+      "label": "Artalinna",
       "date_critique": "2026-09-22",
       "critique_url": "https://www.crescendo-magazine.be/alice-ader-un-juste-hommage-discographique/",
       "millesime_annee": 2026,
@@ -510,7 +512,7 @@
         "Anna Besson",
         "A Nocte Temporis"
       ],
-      "label": null,
+      "label": "Alpha Classics",
       "date_critique": "2026-09-14",
       "critique_url": "https://www.crescendo-magazine.be/apres-ses-rayonnants-concertos-de-mozart-la-flute-danna-besson-recidive-avec-les-quatuors/",
       "millesime_annee": 2026,
@@ -537,7 +539,7 @@
         "Orchestre de chambre philharmonique tchèque",
         "John Eliot Gardiner"
       ],
-      "label": null,
+      "label": "Supraphon",
       "date_critique": "2026-09-13",
       "critique_url": "https://www.crescendo-magazine.be/jan-mracek-et-gardiner-un-triptyque-de-raretes/",
       "millesime_annee": null,
@@ -553,13 +555,16 @@
       "id": "parcours-symphonique-tcheque-contemporain-avec-kukal-et-teml",
       "titre": "Parcours symphonique tchèque contemporain avec Kukal et Teml",
       "titre_critique": "Parcours symphonique tchèque contemporain avec Kukal et Teml",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ondřej Kukal",
+        "Jiří Teml"
+      ],
       "interpretes": [
         "Orchestre philharmonique tchèque",
         "Jakub Hrůša",
         "Tomáš Netopil"
       ],
-      "label": null,
+      "label": "Animal Music",
       "date_critique": "2026-09-04",
       "critique_url": "https://www.crescendo-magazine.be/parcours-symphonique-tcheque-contemporain-avec-kukal-et-teml/",
       "millesime_annee": null,
@@ -575,14 +580,16 @@
       "id": "anders-hillborg-une-quete-de-la-lumiere-qui-reinvente-lorchestre-symphonique",
       "titre": "Anders Hillborg : une quête de la lumière qui réinvente l’orchestre symphonique",
       "titre_critique": "Anders Hillborg : une quête de la lumière qui réinvente l’orchestre symphonique",
-      "compositeurs": [],
+      "compositeurs": [
+        "Anders Hillborg"
+      ],
       "interpretes": [
         "Ida Falk Winland",
         "Orchestre symphonique de Göteborg",
         "Pekka Kuusisto",
         "Brad Lubman"
       ],
-      "label": null,
+      "label": "Alpha Classics",
       "date_critique": "2026-09-01",
       "critique_url": "https://www.crescendo-magazine.be/anders-hillborg-une-quete-de-la-lumiere-qui-reinvente-lorchestre-symphonique/",
       "millesime_annee": null,
@@ -633,7 +640,7 @@
         "Bamberger Symphoniker",
         "Jakub Hrůša"
       ],
-      "label": null,
+      "label": "Deutsche Grammophon",
       "date_critique": "2026-08-27",
       "critique_url": "https://www.crescendo-magazine.be/jakub-hrusa-magnifie-le-puzzle-multiforme-des-symphonies-de-martinu/",
       "millesime_annee": null,
@@ -671,7 +678,7 @@
         "Johann Stiastny"
       ],
       "interpretes": [],
-      "label": null,
+      "label": "Paladino Music",
       "date_critique": "2026-08-03",
       "critique_url": "https://www.crescendo-magazine.be/johann-stiastny-conversations-au-plus-haut-niveau-entre-de-deux-violoncelles/",
       "millesime_annee": null,
@@ -706,7 +713,7 @@
         "John Wilson",
         "John Mills"
       ],
-      "label": null,
+      "label": "Chandos",
       "date_critique": "2026-07-17",
       "critique_url": "https://www.crescendo-magazine.be/saxophobia-avec-chad-smith-et-john-wilson/",
       "millesime_annee": null,
@@ -730,7 +737,7 @@
         "Pittsburgh Symphony Orchestra",
         "Manfred Honeck"
       ],
-      "label": null,
+      "label": "Reference Recordings",
       "date_critique": "2026-07-03",
       "critique_url": "https://www.crescendo-magazine.be/250-ans-dhistoire-et-de-musique-a-pittsburgh-dvorak-et-simon-deux-lectures-de-lesprit-americain/",
       "millesime_annee": null,
@@ -754,7 +761,7 @@
         "BBC Scottish Symphony Orchestra",
         "Rumon Gamba"
       ],
-      "label": null,
+      "label": "Chandos",
       "date_critique": "2026-07-02",
       "critique_url": "https://www.crescendo-magazine.be/mel-bonis-la-consecration-orchestrale/",
       "millesime_annee": 2026,
@@ -776,7 +783,7 @@
       "interpretes": [
         "Albert Recasens"
       ],
-      "label": null,
+      "label": "Lauda",
       "date_critique": "2026-06-29",
       "critique_url": "https://www.crescendo-magazine.be/le-delizie-di-posilipo-replante-dans-lapparat-festif-pour-la-guerison-de-felipe-iii/",
       "millesime_annee": null,
@@ -816,7 +823,7 @@
         "New Symphony Orchestra of London",
         "George Szell"
       ],
-      "label": null,
+      "label": "Eloquence",
       "date_critique": "2026-06-26",
       "critique_url": "https://www.crescendo-magazine.be/george-szell-lautre-legs-decca-philips-et-deutsche-grammophon-reunis/",
       "millesime_annee": null,
@@ -848,7 +855,7 @@
         "London Symphony Orchestra",
         "Sir Colin Davis"
       ],
-      "label": null,
+      "label": "Eloquence",
       "date_critique": "2026-06-17",
       "critique_url": "https://www.crescendo-magazine.be/sir-colin-davis-a-boston-un-legs-philips-enfin-rassemble/",
       "millesime_annee": null,
@@ -877,7 +884,7 @@
         "Münchner Rundfunkorchester",
         "Howard Arman"
       ],
-      "label": null,
+      "label": "BR Klassik",
       "date_critique": "2026-06-17",
       "critique_url": "https://www.crescendo-magazine.be/ferveur-italienne/",
       "millesime_annee": 2026,
@@ -904,7 +911,7 @@
         "André Schoch",
         "Ania Vegry"
       ],
-      "label": null,
+      "label": "EDA Records",
       "date_critique": "2026-06-15",
       "critique_url": "https://www.crescendo-magazine.be/82361-2/",
       "millesime_annee": null,
@@ -958,7 +965,7 @@
         "Orchestre Symphonique de Barcelone",
         "Ludovic Morlot"
       ],
-      "label": null,
+      "label": "L'Auditori",
       "date_critique": "2026-06-04",
       "critique_url": "https://www.crescendo-magazine.be/avec-ludovic-morlot-a-barcelone-une-plongee-dans-la-fascination-symphonique-de-raquel-garcia-tomas/",
       "millesime_annee": 2026,
@@ -981,7 +988,7 @@
         "Orchestre symphonique de Barcelone",
         "Ludovic Morlot"
       ],
-      "label": null,
+      "label": "L'Auditori",
       "date_critique": "2026-06-03",
       "critique_url": "https://www.crescendo-magazine.be/a-lapproche-du-centenaire-de-betsy-jolas-ludovic-morlot-propose-quatre-jalons-symphoniques-recents/",
       "millesime_annee": null,
@@ -1012,7 +1019,7 @@
         "Hungarian National Philharmonic Orchestra",
         "György Vashegyi"
       ],
-      "label": null,
+      "label": "Bru Zane",
       "date_critique": "2026-06-01",
       "critique_url": "https://www.crescendo-magazine.be/la-belle-au-bois-dormant-de-charles-silver-enfin-reveillee/",
       "millesime_annee": null,
@@ -1035,7 +1042,7 @@
       "interpretes": [
         "Marcos Madrigal"
       ],
-      "label": null,
+      "label": "Habanero",
       "date_critique": "2026-05-25",
       "critique_url": "https://www.crescendo-magazine.be/le-nouveau-label-habanero-rend-hommage-au-bresil-de-santoro-et-de-villa-lobos/",
       "millesime_annee": null,
@@ -1065,7 +1072,7 @@
         "Charlie Lovell-Jones",
         "John Mills"
       ],
-      "label": null,
+      "label": "Chandos",
       "date_critique": "2026-05-23",
       "critique_url": "https://www.crescendo-magazine.be/le-panorama-orchestral-francais-de-john-wilson/",
       "millesime_annee": null,
@@ -1095,7 +1102,7 @@
         "Ensemble Musiques Nouvelles",
         "Jean-Paul Dessy"
       ],
-      "label": null,
+      "label": "Cypres",
       "date_critique": "2026-05-21",
       "critique_url": "https://www.crescendo-magazine.be/benoit-mernier-le-tranquille-chemin-de-lidentite/",
       "millesime_annee": 2026,
@@ -1119,7 +1126,7 @@
         "La Tempête",
         "Simon-Pierre Bestion"
       ],
-      "label": null,
+      "label": "Alpha Classics",
       "date_critique": "2026-05-17",
       "critique_url": "https://www.crescendo-magazine.be/bomba-flamenca-simon-pierre-bestion-embrase-les-funerailles-imaginaires-de-charles-quint/",
       "millesime_annee": null,
@@ -1167,7 +1174,7 @@
         "Jan Van Outryve",
         "Christoph Sommer"
       ],
-      "label": null,
+      "label": "Passacaille",
       "date_critique": "2026-05-07",
       "critique_url": "https://www.crescendo-magazine.be/integrale-du-chansonnier-de-louvain-par-lensemble-sollazzo-magistral-et-deja-historique/",
       "millesime_annee": null,
@@ -1191,7 +1198,7 @@
         "Florent Jodelet",
         "François Vallet"
       ],
-      "label": null,
+      "label": "Radio France",
       "date_critique": "2026-05-01",
       "critique_url": "https://www.crescendo-magazine.be/lorgue-delsa-barraine-entre-contemplation-et-flamboyance/",
       "millesime_annee": 2026,
@@ -1207,11 +1214,22 @@
       "id": "shani-diluka-nous-emmene-en-angleterre-et-en-italie-pour-un-affrontement-musical-aux-confins-de-la-renaissance-et-du-baroque",
       "titre": "Shani Diluka nous emmène en Angleterre et en Italie pour un affrontement musical aux confins de la Renaissance et du Baroque.",
       "titre_critique": "Shani Diluka nous emmène en Angleterre et en Italie pour un affrontement musical aux confins de la Renaissance et du Baroque.",
-      "compositeurs": [],
+      "compositeurs": [
+        "John Eccles",
+        "William Byrd",
+        "John Dowland",
+        "Girolamo Frescobaldi",
+        "Giovanni Pierluigi da Palestrina",
+        "Claudio Monteverdi",
+        "Henry Purcell",
+        "Arcangelo Corelli",
+        "Domenico Scarlatti",
+        "George Frideric Handel"
+      ],
       "interpretes": [
         "Shani Diluka (piano et arrangements"
       ],
-      "label": null,
+      "label": "Warner Classics",
       "date_critique": "2026-04-28",
       "critique_url": "https://www.crescendo-magazine.be/shani-diluka-nous-emmene-en-angleterre-et-en-italie-pour-un-affrontement-musical-aux-confins-de-la-renaissance-et-du-baroque/",
       "millesime_annee": null,
@@ -1349,7 +1367,12 @@
       "id": "east-meets-west-anne-sophie-mutter-revele-quatre-de-ses-commandes-inedites-au-disque",
       "titre": "East Meets West : Anne-Sophie Mutter révèle quatre de ses commandes inédites au disque",
       "titre_critique": "East Meets West : Anne-Sophie Mutter révèle quatre de ses commandes inédites au disque",
-      "compositeurs": [],
+      "compositeurs": [
+        "Aftab Darvishi",
+        "Unsuk Chin",
+        "Jörg Widmann",
+        "Thomas Adès"
+      ],
       "interpretes": [
         "Air – Homage to Sibelius for violin and orchestra",
         "Anne-Sophie Mutter",
@@ -1452,7 +1475,18 @@
       "id": "veronique-gens-et-lensemble-les-surprises-en-pleine-et-souveraine-majeste",
       "titre": "Véronique Gens et l’Ensemble Les Surprises, en pleine et souveraine majesté",
       "titre_critique": "Véronique Gens et l’Ensemble Les Surprises, en pleine et souveraine majesté",
-      "compositeurs": [],
+      "compositeurs": [
+        "Antoine Dauvergne",
+        "Henry Desmarest",
+        "André Cardinal Destouches",
+        "François Francoeur",
+        "Michel Pignolet de Montéclair",
+        "Jean-Philippe Rameau",
+        "Pancrace Royer",
+        "François-Joseph Salomon",
+        "Jean-Baptiste Stuck",
+        "Joseph Valette de Montigny"
+      ],
       "interpretes": [
         "Véronique Gens",
         "Ensemble Les Surprises",
@@ -1544,7 +1578,7 @@
         "Bor Zuljan",
         "Disque et livre de Jane Alden"
       ],
-      "label": null,
+      "label": "Bayard Musique",
       "date_critique": "2026-03-15",
       "critique_url": "https://www.crescendo-magazine.be/seduisant-livre-disque-pour-decouvrir-les-recueils-polyphoniques-de-la-renaissance-en-loire/",
       "millesime_annee": null,
@@ -1926,7 +1960,7 @@
         "James Johnstone",
         "Carole Serasi"
       ],
-      "label": null,
+      "label": "Metronome",
       "date_critique": "2025-12-29",
       "critique_url": "https://www.crescendo-magazine.be/lart-de-la-fugue-par-james-johnstone-moderation-et-sensualite-touchent-au-coeur/",
       "millesime_annee": null,
@@ -2195,7 +2229,13 @@
       "id": "volver-un-voyage-pianistique-immersif-dans-la-riche-musique-latino-americaine",
       "titre": "Volver : Un voyage pianistique immersif dans la riche musique Latino-américaine.",
       "titre_critique": "Volver : Un voyage pianistique immersif dans la riche musique Latino-américaine.  ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Carlos Gardel",
+        "Carlos Guastavino",
+        "Manuel Ponce",
+        "Ernesto Lecuona",
+        "Astor Piazzolla"
+      ],
       "interpretes": [
         "Vittorio Forte"
       ],
@@ -2544,7 +2584,7 @@
         "Aarhus Symphony Orchestra",
         "Leif Segerstam"
       ],
-      "label": null,
+      "label": "Danacord",
       "date_critique": "2025-09-23",
       "critique_url": "https://www.crescendo-magazine.be/hommage-a-leif-segerstam-a-aarhus/",
       "millesime_annee": null,
@@ -2780,7 +2820,13 @@
       "id": "perspective-nouvelle-sur-le-repertoire-des-trouveres",
       "titre": "Perspective nouvelle sur le répertoire des trouvères",
       "titre_critique": "Perspective nouvelle sur le répertoire des trouvères",
-      "compositeurs": [],
+      "compositeurs": [
+        "Étienne de Meaux",
+        "Gauthier de Coincy",
+        "Thibaud IV de Champagne",
+        "Guiot de Dijon",
+        "Maroie de Diergnau"
+      ],
       "interpretes": [
         "Guiot de Dijon",
         "Maroie de Diergnau & anonymes",
@@ -2839,7 +2885,18 @@
       "id": "le-nouvel-orgue-de-vouvant-chausse-ses-bottes-de-sept-lieues-avec-virgile-monin",
       "titre": "Le nouvel orgue de Vouvant chausse ses bottes de sept lieues avec Virgile Monin",
       "titre_critique": "Le nouvel orgue de Vouvant chausse ses bottes de sept lieues avec Virgile Monin",
-      "compositeurs": [],
+      "compositeurs": [
+        "Edward Grieg",
+        "Gabriel Fauré",
+        "Sigfrid Karg-Elert",
+        "Louis Vierne",
+        "Robert Schumann",
+        "Camille Saint-Saëns",
+        "Charles-Marie Widor",
+        "Jeanne Demessieux",
+        "Sergueï Rachmaninov",
+        "Édouard Commette"
+      ],
       "interpretes": [
         "Virgile Monin"
       ],
@@ -3131,7 +3188,14 @@
       "id": "un-premier-disque-aussi-original-queblouissant",
       "titre": "Un premier disque aussi original qu’éblouissant.",
       "titre_critique": "Un premier disque aussi original qu’éblouissant. ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Fazil Say",
+        "Mykola Lysenko",
+        "Sergei Rachmaninov",
+        "Béla Bartók",
+        "Alfred Schnittke",
+        "Arvo Pärt"
+      ],
       "interpretes": [
         "Arvo Pärt",
         "Duo Shum",
@@ -3199,7 +3263,9 @@
       "id": "enivrante-redecouverte-dans-un-lieu-de-memoire-de-loeuvre-sacre-de-george-jeffreys",
       "titre": "Enivrante redécouverte, dans un lieu de mémoire, de l’œuvre sacré de George Jeffreys",
       "titre_critique": "Enivrante redécouverte, dans un lieu de mémoire, de l’œuvre sacré de George Jeffreys",
-      "compositeurs": [],
+      "compositeurs": [
+        "George Jeffreys"
+      ],
       "interpretes": [
         "Solomon’s Knot",
         "Zoë Brookshaw",
@@ -3322,7 +3388,7 @@
         "Michael Spyres",
         "Carlo Rizzi"
       ],
-      "label": null,
+      "label": "Opera Rara",
       "date_critique": "2025-03-18",
       "critique_url": "https://www.crescendo-magazine.be/melodies-de-donizetti-volume-iii-michael-spyres-cisele-le-raffinement-francais/",
       "millesime_annee": 2025,
@@ -3383,12 +3449,14 @@
       "id": "donizetti-en-melodies",
       "titre": "Donizetti en mélodies",
       "titre_critique": "Donizetti en mélodies",
-      "compositeurs": [],
+      "compositeurs": [
+        "Gaetano Donizetti"
+      ],
       "interpretes": [
         "Lawrence Brownlee",
         "Carlo Rizzi"
       ],
-      "label": null,
+      "label": "Opera Rara",
       "date_critique": "2025-03-15",
       "critique_url": "https://www.crescendo-magazine.be/donizetti-en-melodies/",
       "millesime_annee": null,
@@ -3484,7 +3552,7 @@
         "La plus que lente-Valse",
         "François Dumont"
       ],
-      "label": null,
+      "label": "La Musica",
       "date_critique": "2025-02-17",
       "critique_url": "https://www.crescendo-magazine.be/debussy-chez-lui-par-francois-dumont/",
       "millesime_annee": 2025,
@@ -3771,7 +3839,7 @@
       "interpretes": [
         "Alexandre Kantorow"
       ],
-      "label": null,
+      "label": "BIS Records",
       "date_critique": "2025-01-02",
       "critique_url": "https://www.crescendo-magazine.be/brahms-et-schubert-par-alexandre-kantorow-limpidite-et-profondeur/",
       "millesime_annee": 2025,
@@ -3858,7 +3926,18 @@
       "id": "un-precieux-coffret-accent-pour-saluer-le-hautbois-de-marcel-ponseele",
       "titre": "Un précieux coffret Accent pour saluer le hautbois de Marcel Ponseele",
       "titre_critique": "Un précieux coffret Accent pour saluer le hautbois de Marcel Ponseele",
-      "compositeurs": [],
+      "compositeurs": [
+        "Carl Philipp Emmanuel Bach",
+        "Johann Sebastian Bach",
+        "Johann Friedrich Fasch",
+        "Christoph Graupner",
+        "Georg Friedrich Händel",
+        "Johann Gottlieb Janitsch",
+        "Gustav Mahler",
+        "Alessandro Marcello",
+        "Astor Piazzolla",
+        "Georg Philipp Telemann"
+      ],
       "interpretes": [
         "Marcel Ponseele",
         "Il Gardellino"
@@ -3909,7 +3988,7 @@
       "interpretes": [
         "Benoît Mernier"
       ],
-      "label": null,
+      "label": "Cypres",
       "date_critique": "2024-12-14",
       "critique_url": "https://www.crescendo-magazine.be/namur-avenant-portrait-du-nouvel-orgue-thomas-de-leglise-saint-loup-par-benoit-mernier/",
       "millesime_annee": null,
@@ -3934,7 +4013,7 @@
         "Millenium Orchestra",
         "Thibaut Lenaerts"
       ],
-      "label": null,
+      "label": "Ricercar",
       "date_critique": "2024-12-09",
       "critique_url": "https://www.crescendo-magazine.be/premiere-version-du-requiem-et-pages-chorales-de-faure-une-invitation-a-lintimite/",
       "millesime_annee": null,
@@ -3972,7 +4051,16 @@
       "id": "huw-montague-rendall-baryton-celeste",
       "titre": "Huw Montague Rendall : baryton céleste",
       "titre_critique": "Huw Montague Rendall : baryton céleste",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ambroise Thomas",
+        "Charles Gounod",
+        "Erich Wolfgang Korngold",
+        "Gustav Mahler",
+        "Benjamin Britten",
+        "Henri Duparc",
+        "Wolfgang Amadeus Mozart",
+        "Richard Rodgers"
+      ],
       "interpretes": [
         "Huw Montague Rendall",
         "Orchestre de l'Opéra de Rouen Normandie",
@@ -4006,7 +4094,7 @@
         "Etienne Mangot",
         "Aline Zylberajch"
       ],
-      "label": null,
+      "label": "EnPhases",
       "date_critique": "2024-11-22",
       "critique_url": "https://www.crescendo-magazine.be/integrale-des-trios-avec-flute-de-haydn-lexploration-captivante-dun-repertoire-peu-frequente/",
       "millesime_annee": null,
@@ -4116,7 +4204,18 @@
       "id": "ozawa-compagnon-de-route-berlinois",
       "titre": "Ozawa, compagnon de route berlinois",
       "titre_critique": "Ozawa, compagnon de route berlinois ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ludwig van Beethoven",
+        "Max Bruch",
+        "Maurice Ravel",
+        "Béla Bartók",
+        "Joseph Haydn",
+        "Piotr Ilich Tchaïkovski",
+        "Anton Bruckner",
+        "Gustav Mahler",
+        "Paul Hindemith",
+        "Hector Berlioz"
+      ],
       "interpretes": [
         "Solistes",
         "Seiji Ozawa"
@@ -4310,7 +4409,14 @@
       "id": "hommage-a-catherine-collard-chez-erato",
       "titre": "Hommage à Catherine Collard chez Erato",
       "titre_critique": "Hommage à Catherine Collard chez Erato",
-      "compositeurs": [],
+      "compositeurs": [
+        "Robert Schumann",
+        "Guillaume Lekeu",
+        "César Franck",
+        "Serge Prokofiev",
+        "Vincent d’Indy",
+        "Erik Satie"
+      ],
       "interpretes": [
         "Catherine Collard",
         "Anne Queffélec",
@@ -4404,7 +4510,9 @@
       "id": "les-mondes-symphoniques-enchantees-de-margaret-brouwer",
       "titre": "Les mondes symphoniques enchantées de Margaret Brouwer",
       "titre_critique": "Les mondes symphoniques enchantées de Margaret Brouwer ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Margaret Brouwer"
+      ],
       "interpretes": [
         "ORF Vienna Radio Symphony Orchestra",
         "Marin Alsop"
@@ -4505,7 +4613,15 @@
       "id": "samuel-hasselhorn-signe-un-recital-empreint-de-gravite-douloureuse",
       "titre": "Samuel Hasselhorn signe un récital empreint de gravité douloureuse",
       "titre_critique": "Samuel Hasselhorn signe un récital empreint de gravité douloureuse",
-      "compositeurs": [],
+      "compositeurs": [
+        "Gustav Mahler",
+        "Engelbert Humperdinck",
+        "Erich Wolfgang Korngold",
+        "Hans Pfitzner",
+        "Alexander von Zemlinsky",
+        "Walter Braunfels",
+        "Alban Berg"
+      ],
       "interpretes": [
         "Samuel Hasselhorn",
         "Orchestre Philharmonique de Poznan",
@@ -4527,7 +4643,9 @@
       "id": "john-adams-a-la-conquete-de-louest",
       "titre": "John Adams à la conquête de l’Ouest",
       "titre_critique": "John Adams à la conquête de l’Ouest ",
-      "compositeurs": [],
+      "compositeurs": [
+        "John Adams"
+      ],
       "interpretes": [
         "Julia Bullock",
         "Ryan McKinny"
@@ -4958,7 +5076,14 @@
       "id": "une-purcell-connection-defile-sur-le-clavecin-de-jean-luc-ho",
       "titre": "Une Purcell connection défile sur le clavecin de Jean-Luc Ho",
       "titre_critique": "Une Purcell connection défile sur le clavecin de Jean-Luc Ho",
-      "compositeurs": [],
+      "compositeurs": [
+        "François Roberday",
+        "Henry Purcell",
+        "Maurice Greene",
+        "Orlando Gibbons",
+        "John Blow",
+        "Jean-Henry d’Anglebert"
+      ],
       "interpretes": [
         "British Library",
         "Jean-Luc Ho"
@@ -5479,7 +5604,11 @@
       "id": "satie-et-cage-par-bertrand-chamayou",
       "titre": "Satie et Cage par Bertrand Chamayou",
       "titre_critique": "Satie et Cage par Bertrand Chamayou",
-      "compositeurs": [],
+      "compositeurs": [
+        "John Cage",
+        "Erik Satie",
+        "James Tenney"
+      ],
       "interpretes": [
         "Bertrand Chamayou"
       ],
@@ -5674,7 +5803,7 @@
         "Chœur Pygmalion",
         "Raphaël Pichon"
       ],
-      "label": null,
+      "label": "Naxos",
       "date_critique": "2023-11-29",
       "critique_url": "https://www.crescendo-magazine.be/sabine-devieilhe-intense-et-emouvante-lakme/",
       "millesime_annee": null,
@@ -5848,7 +5977,7 @@
         "London Philharmonic Orchestra",
         "Paul Daniel"
       ],
-      "label": null,
+      "label": "Opera Rara",
       "date_critique": "2023-11-02",
       "critique_url": "https://www.crescendo-magazine.be/la-princesse-de-trebizonde-de-jacques-offenbach/",
       "millesime_annee": 2023,
@@ -5864,7 +5993,18 @@
       "id": "avec-jakub-jozef-orlinski-la-richesse-inepuisable-du-seicento-musical",
       "titre": "Avec Jakub Józef Orliński, la richesse inépuisable du Seicento musical",
       "titre_critique": "Avec Jakub Józef Orliński, la richesse inépuisable du Seicento musical",
-      "compositeurs": [],
+      "compositeurs": [
+        "Claudio Monteverdi",
+        "Johannes Hieronymus Kapsberger",
+        "Giulio Caccini",
+        "Girolamo Frescobaldi",
+        "Barbara Strozzi",
+        "Francesco Cavalli",
+        "Johann Caspar von Kerll",
+        "Claudio Saracini",
+        "Carlo Pallavicino",
+        "Pietro Paolo Cappellini"
+      ],
       "interpretes": [
         "Jakub Józef Orliński",
         "Il Pomo d’Oro"
@@ -6085,7 +6225,13 @@
       "id": "karajan-a-lucerne-la-construction-du-mythe",
       "titre": "Karajan à Lucerne, la construction du mythe&nbsp;",
       "titre_critique": "Karajan à Lucerne, la construction du mythe&nbsp;",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Johann Sebastian Bach",
+        "Johannes Brahms",
+        "Arthur Honegger"
+      ],
       "interpretes": [
         "Robert Casadesus",
         "Clara Haskil",
@@ -6624,7 +6770,7 @@
         "Orchestre philharmonique de Varsovie",
         "Andrzej Boreyko"
       ],
-      "label": null,
+      "label": "Accord",
       "date_critique": "2023-07-11",
       "critique_url": "https://www.crescendo-magazine.be/musique-concertante-polonaise-pour-violoncelle/",
       "millesime_annee": null,
@@ -7057,7 +7203,7 @@
         "Britten Sinfonia",
         "Carlo Rizzi"
       ],
-      "label": null,
+      "label": "Opera Rara",
       "date_critique": "2023-05-14",
       "critique_url": "https://www.crescendo-magazine.be/il-proscritto-de-mercadante-une-seduisante-resurrection/",
       "millesime_annee": null,
@@ -7137,7 +7283,7 @@
         "Pierre-Éric Nimylowycz",
         "Nicolas Mackowiak"
       ],
-      "label": null,
+      "label": "L'Encelade",
       "date_critique": "2023-05-07",
       "critique_url": "https://www.crescendo-magazine.be/voyage-dans-lepoque-et-limaginaire-de-proust-autour-du-clavecin-dolivier-baumont/",
       "millesime_annee": null,
@@ -7153,7 +7299,15 @@
       "id": "karl-bohm-les-enregistrements-swr",
       "titre": "Karl Böhm : les enregistrements SWR",
       "titre_critique": "Karl Böhm : les enregistrements SWR",
-      "compositeurs": [],
+      "compositeurs": [
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "Johannes Brahms",
+        "Robert Schumann",
+        "Antonín Dvořák",
+        "Paul Hindemith",
+        "Anton Bruckner"
+      ],
       "interpretes": [
         "Branka Musulin",
         "Ruth-Margret Pütz",
@@ -7394,7 +7548,9 @@
       "id": "les-mondes-poetiques-dadrien-tsilogiannis",
       "titre": "Les mondes poétiques d’Adrien Tsilogiannis",
       "titre_critique": "Les mondes poétiques d’Adrien Tsilogiannis",
-      "compositeurs": [],
+      "compositeurs": [
+        "Adrien Tsilogiannis"
+      ],
       "interpretes": [
         "Ensemble Sturm und Klang",
         "Thomas van Haeperen"
@@ -7489,7 +7645,10 @@
       "id": "wilhelm-backhaus-la-maturite-de-lentre-deux-guerres",
       "titre": "Wilhelm Backhaus, la maturité de l’entre-deux-guerres",
       "titre_critique": "Wilhelm Backhaus, la maturité de l’entre-deux-guerres",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ludwig van Beethoven",
+        "Johannes Brahms"
+      ],
       "interpretes": [
         "Wilhelm Backhaus",
         "BBC Symphony Orchestra",
@@ -7500,7 +7659,7 @@
         "Royal Albert Hall Orchestra",
         "Sir Landon Ronald"
       ],
-      "label": null,
+      "label": "Hänssler",
       "date_critique": "2023-03-29",
       "critique_url": "https://www.crescendo-magazine.be/wilhelm-backhaus-la-maturite-de-lentre-deux-guerres/",
       "millesime_annee": null,
@@ -7527,7 +7686,7 @@
         "Konzerthausorchester Berlin",
         "Christoph Eschenbach"
       ],
-      "label": null,
+      "label": "Deutsche Grammophon",
       "date_critique": "2023-03-21",
       "critique_url": "https://www.crescendo-magazine.be/les-multiples-splendeurs-de-franz-schreker/",
       "millesime_annee": 2023,
@@ -7710,7 +7869,9 @@
       "id": "bruckner-en-version-originale",
       "titre": "Bruckner en version originale",
       "titre_critique": "Bruckner en version originale ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Anton Bruckner"
+      ],
       "interpretes": [
         "Bruckner Orchester Linz",
         "Markus Poschner"
@@ -7776,7 +7937,7 @@
         "The Royal Danish Orchestra",
         "Okko Kamu"
       ],
-      "label": null,
+      "label": "Naxos",
       "date_critique": "2023-02-22",
       "critique_url": "https://www.crescendo-magazine.be/une-interpretation-magistrale-de-la-tempete-de-jean-sibelius/",
       "millesime_annee": null,
@@ -7800,7 +7961,7 @@
         "Coro e Orchestra del Teatro alla Scala",
         "Riccardo Chailly"
       ],
-      "label": null,
+      "label": "Decca",
       "date_critique": "2023-02-19",
       "critique_url": "https://www.crescendo-magazine.be/verdi-danniversaire-pour-riccardo-chailly/",
       "millesime_annee": null,
@@ -7901,7 +8062,7 @@
       "interpretes": [
         "Jérémie Conus"
       ],
-      "label": null,
+      "label": "Prospero",
       "date_critique": "2023-01-25",
       "critique_url": "https://www.crescendo-magazine.be/jeremie-conus-piano-suisse/",
       "millesime_annee": null,
@@ -8089,7 +8250,7 @@
         "BBC Symphony Orchestra",
         "Martyn Brabbins"
       ],
-      "label": null,
+      "label": "Hyperion",
       "date_critique": "2022-12-24",
       "critique_url": "https://www.crescendo-magazine.be/vaughan-williams-en-suite-dintegrale/",
       "millesime_annee": null,
@@ -8115,7 +8276,7 @@
         "Philharmonie de Dresde",
         "Corrado Rovaris"
       ],
-      "label": null,
+      "label": "Pentatone",
       "date_critique": "2022-12-23",
       "critique_url": "https://www.crescendo-magazine.be/un-recital-dairs-francais-de-rossini-et-donizetti-par-lisette-oropesa-un-regal/",
       "millesime_annee": null,
@@ -8264,7 +8425,7 @@
         "Sinfonia of London",
         "John Wilson"
       ],
-      "label": null,
+      "label": "Chandos",
       "date_critique": "2022-11-24",
       "critique_url": "https://www.crescendo-magazine.be/rachmaninov-par-john-wilson/",
       "millesime_annee": null,
@@ -8280,7 +8441,14 @@
       "id": "la-croisette-loperette-et-les-annees-folles",
       "titre": "La Croisette, l'opérette et les Années folles",
       "titre_critique": "La Croisette, l'opérette et les Années folles",
-      "compositeurs": [],
+      "compositeurs": [
+        "Henri Christiné",
+        "Reynaldo Hahn",
+        "André Messager",
+        "Raoul Moretti",
+        "Moïse Simons",
+        "Maurice Yvain"
+      ],
       "interpretes": [
         "Amel Brahim-Djelloul",
         "Patricia Petibon",
@@ -8318,7 +8486,7 @@
         "Jean-Pascal Lamand",
         "Marouan Mankar-Bennis"
       ],
-      "label": null,
+      "label": "L'Encelade",
       "date_critique": "2022-11-23",
       "critique_url": "https://www.crescendo-magazine.be/bernardo-storace-sur-trois-claviers-expedition-meridionale-avec-marouan-mankar-bennis/",
       "millesime_annee": null,
@@ -8383,7 +8551,7 @@
       "titre_critique": "Hommage à Paul Paray&nbsp;",
       "compositeurs": [],
       "interpretes": [],
-      "label": null,
+      "label": "Eloquence",
       "date_critique": "2022-11-11",
       "critique_url": "https://www.crescendo-magazine.be/hommage-a-paul-paray/",
       "millesime_annee": null,
@@ -8584,7 +8752,7 @@
         "BBC National Orchestra of Wales",
         "Andrew Litton"
       ],
-      "label": null,
+      "label": "BIS Records",
       "date_critique": "2022-10-15",
       "critique_url": "https://www.crescendo-magazine.be/aram-khachaturian-piano-concertant-avec-iyad-sughayer/",
       "millesime_annee": null,
@@ -8628,7 +8796,9 @@
       "id": "amandine-beyer-et-les-gli-incogniti-un-tourbillon-vivaldien",
       "titre": "Amandine Beyer et les Gli Incogniti : un tourbillon vivaldien",
       "titre_critique": " Amandine Beyer et les Gli Incogniti : un tourbillon vivaldien",
-      "compositeurs": [],
+      "compositeurs": [
+        "Antonio Vivaldi"
+      ],
       "interpretes": [
         "Il Mondo al rovescio",
         "Concerti con molti istromenti",
@@ -8650,7 +8820,18 @@
       "id": "au-coeur-du-laboratoire-harnoncourt",
       "titre": "Au coeur du laboratoire Harnoncourt",
       "titre_critique": "Au coeur du laboratoire Harnoncourt",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johann Sebastian Bach",
+        "Felix Mendelssohn",
+        "Joseph Haydn",
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "Franz Schubert",
+        "Johannes Brahms",
+        "Robert Schumann",
+        "Antonín Dvořák",
+        "Anton Bruckner"
+      ],
       "interpretes": [
         "Solistes",
         "Royal Concertgebouw Orchestra Amsterdam",
@@ -8745,7 +8926,9 @@
       "id": "les-mondes-sonores-poetiques-dysang-yun",
       "titre": "Les mondes sonores poétiques d’Ysang Yun",
       "titre_critique": "Les mondes sonores poétiques d’Ysang Yun ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ysang Yun"
+      ],
       "interpretes": [
         "Sueye Park",
         "Seoul Philharmonic Orchestra",
@@ -8767,7 +8950,17 @@
       "id": "ingrid-haebler-en-toute-objectivite",
       "titre": "Ingrid Haebler, en toute objectivité",
       "titre_critique": "Ingrid Haebler, en toute objectivité ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johann Sebastian Bach",
+        "Johann Christian Bach",
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "Joseph Haydn",
+        "Franz Schubert",
+        "Frédéric Chopin",
+        "Robert Schumann",
+        "César Franck"
+      ],
       "interpretes": [
         "Ingrid Haebler"
       ],
@@ -8856,7 +9049,18 @@
       "id": "frank-peter-zimmermann-les-enregistrements-warner",
       "titre": "Frank Peter Zimmermann, les enregistrements Warner.",
       "titre_critique": "Frank Peter Zimmermann, les enregistrements Warner. ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Georges Auric",
+        "Johann Sebastian Bach",
+        "Ludwig van Beethoven",
+        "Alban Berg",
+        "Johannes Brahms",
+        "Claude Debussy",
+        "Antonín Dvořák",
+        "Jean Françaix",
+        "Alexander Glazounov",
+        "Leoš Janáček"
+      ],
       "interpretes": [
         "Frank Peter Zimmermann"
       ],
@@ -8993,7 +9197,7 @@
         "Catalina Vicens",
         "Carlo Rizzo"
       ],
-      "label": null,
+      "label": "Eloquentia",
       "date_critique": "2022-09-04",
       "critique_url": "https://www.crescendo-magazine.be/reedition-de-trois-supremes-albums-machaut-autour-de-la-voix-charismatique-de-marc-mauillon/",
       "millesime_annee": null,
@@ -9162,7 +9366,9 @@
       "id": "blue-opera-des-temps-contemporains",
       "titre": "Blue, opéra des temps contemporains",
       "titre_critique": "Blue, opéra des temps contemporains ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Jeanine Tesori"
+      ],
       "interpretes": [],
       "label": "Pentatone",
       "date_critique": "2022-08-11",
@@ -9180,7 +9386,9 @@
       "id": "ondrej-adamek-en-mode-poursuite",
       "titre": "Ondřej Adámek, en mode poursuite",
       "titre_critique": "Ondřej Adámek, en mode poursuite ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ondřej Adámek"
+      ],
       "interpretes": [
         "Isabelle Faust",
         "Magdalena Kožená",
@@ -9496,7 +9704,16 @@
       "id": "sandor-vegh-en-coffret",
       "titre": "Sándor Végh en coffret",
       "titre_critique": "Sándor Végh en coffret ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ludwig van Beethoven",
+        "Joseph Haydn",
+        "Franz Schubert",
+        "Johannes Brahms",
+        "Arnold Schönberg",
+        "Béla Bartók",
+        "Alban Berg",
+        "Igor Stravinsky"
+      ],
       "interpretes": [
         "Camerata Academica des Mozarteum Salzburg",
         "Soloist of International Musicians Seminar",
@@ -10041,7 +10258,18 @@
       "id": "paris-1900-trompette-flute-et-hautbois",
       "titre": "Paris 1900 : trompette, flûte et hautbois",
       "titre_critique": "Paris 1900 : trompette, flûte et hautbois ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Guillaume Balay",
+        "Gabriel Pares",
+        "Georges Hüe",
+        "Jules Charles Pennequin",
+        "Philippe Gaubert",
+        "Théo Charlier",
+        "Guy Ropartz",
+        "Fernand Andrieu",
+        "Joseph Colombo",
+        "Jean-Baptiste Arban"
+      ],
       "interpretes": [
         "Eric Aubier",
         "Laurent Wagschal"
@@ -10076,7 +10304,7 @@
         "Maîtrise de Radio France",
         "Raphaël Pichon"
       ],
-      "label": null,
+      "label": "Harmonia Mundi",
       "date_critique": "2022-03-28",
       "critique_url": "https://www.crescendo-magazine.be/raphael-pichon-et-lensemble-pygmalion-passent-leur-bach-avec-mention/",
       "millesime_annee": null,
@@ -10146,7 +10374,18 @@
       "id": "eminente-anthologie-de-lorgue-de-la-renaissance-et-du-baroque-sur-deux-historiques-instruments-du-tyrol",
       "titre": "Éminente anthologie de l’orgue de la Renaissance et du Baroque sur deux historiques instruments du Tyrol",
       "titre_critique": "Éminente anthologie de l’orgue de la Renaissance et du Baroque sur deux historiques instruments du Tyrol",
-      "compositeurs": [],
+      "compositeurs": [
+        "Paul Hofhaymer",
+        "Johannes Weck",
+        "Matthias Greiter",
+        "Josquin Desprez",
+        "Wolfgang Grefinger",
+        "Domenico Maria Ferrabosco",
+        "Robert Johnson",
+        "John Bull",
+        "Giles Farnaby",
+        "Sebastian Aguilera de Heredia"
+      ],
       "interpretes": [
         "Peter Waldner"
       ],
@@ -10349,7 +10588,7 @@
         "Orchestre de Chambre d’Europe",
         "Paavo Berglund"
       ],
-      "label": null,
+      "label": "ICA Classics",
       "date_critique": "2022-02-18",
       "critique_url": "https://www.crescendo-magazine.be/concerts-grandioses-a-helsinki-les-symphonies-de-sibelius-par-paavo-berglund/",
       "millesime_annee": null,
@@ -10580,7 +10819,11 @@
       "id": "merveilleuse-anthologie-monteverdienne",
       "titre": "Merveilleuse anthologie montéverdienne",
       "titre_critique": "Merveilleuse anthologie montéverdienne  ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Claudio Monteverdi",
+        "Andrea Falconiero",
+        "Biagio Marini"
+      ],
       "interpretes": [
         "Concerto Italiano",
         "Rinaldo Alessandrini"
@@ -11348,7 +11591,18 @@
       "id": "la-grandeur-de-richter-dans-le-repertoire-russe",
       "titre": "La grandeur de Richter dans le répertoire russe",
       "titre_critique": "La grandeur de Richter dans le répertoire russe ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Piotr Illich Tchaïkovski",
+        "Alexandre Borodine",
+        "Anatole Liadov",
+        "Alexandre Glazounov",
+        "Modeste Moussorgsky",
+        "Serge Rachmaninov",
+        "Alexandre Scriabine",
+        "Serge Prokofiev",
+        "Dmitri Chostakovitch",
+        "Mikhaïl Glinka"
+      ],
       "interpretes": [
         "Sviatoslav Richter"
       ],
@@ -11385,7 +11639,7 @@
         "Chœurs et Orchestre du Metropolitan",
         "Dante Anzolini"
       ],
-      "label": null,
+      "label": "Orange Mountain Music",
       "date_critique": "2021-10-06",
       "critique_url": "https://www.crescendo-magazine.be/la-fascination-de-satyagraha-opera-philosophico-politique-de-philip-glass-au-metropolitan/",
       "millesime_annee": 2021,
@@ -11730,7 +11984,18 @@
       "id": "hommage-musical-a-la-poesie-galante-de-la-comtesse-de-la-suze",
       "titre": "Hommage musical à la poésie galante de la Comtesse de la Suze",
       "titre_critique": "Hommage musical à la poésie galante de la Comtesse de la Suze",
-      "compositeurs": [],
+      "compositeurs": [
+        "Sébastien Le Camus",
+        "François Campion",
+        "Bertrand de Bacilly",
+        "Michel Lambert",
+        "Marin Marais",
+        "Henry Du Mont",
+        "Monsieur de Sainte-Colombe",
+        "Honoré d’Ambruis",
+        "Robert Cambert",
+        "Jean-Benjamin de la Borde"
+      ],
       "interpretes": [
         "Marc Mauillon",
         "Angélique Mauillon",
@@ -11949,7 +12214,10 @@
       "id": "crepuscule-le-soleil-couchant-est-beau-en-auvergne-schoenberg-et-strauss-magnifies",
       "titre": "Crépuscule : le soleil couchant est beau en Auvergne. Schoenberg et Strauss magnifiés.",
       "titre_critique": "Crépuscule : le soleil couchant est beau en Auvergne. Schoenberg et Strauss magnifiés.",
-      "compositeurs": [],
+      "compositeurs": [
+        "Arnold Schönberg",
+        "Richard Strauss"
+      ],
       "interpretes": [
         "Orchestre national d'Auvergne",
         "Roberto Forés Veses"
@@ -12050,7 +12318,9 @@
       "id": "sigismondo-dindia-les-fremissements-de-toutes-les-emotions-humaines",
       "titre": "Sigismondo d’India : les frémissements de toutes les émotions humaines",
       "titre_critique": "Sigismondo d’India : les frémissements de toutes les émotions humaines",
-      "compositeurs": [],
+      "compositeurs": [
+        "Sigismondo d’India"
+      ],
       "interpretes": [
         "Lamenti & Sospiri (",
         "Mariana Flores",
@@ -12335,7 +12605,9 @@
       "id": "berio-et-la-quintessence-de-la-voix-avec-lucile-richardot-et-les-cris-de-paris",
       "titre": "Berio et la quintessence de la voix, avec Lucile Richardot et les Cris de Paris",
       "titre_critique": "Berio et la quintessence de la voix, avec Lucile Richardot et les Cris de Paris ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Luciano Berio"
+      ],
       "interpretes": [
         "Berio To Sing",
         "Les Cris de Paris",
@@ -12667,7 +12939,9 @@
       "id": "lonpl-tabea-zimmermann-et-renaud-capucon-limpides-dans-des-oeuvres-troublantes-de-michael-jarrell",
       "titre": "L’ONPL, Tabea Zimmermann et Renaud Capuçon limpides dans des œuvres troublantes de Michael Jarrell",
       "titre_critique": "L’ONPL, Tabea Zimmermann et Renaud Capuçon limpides dans des œuvres troublantes de Michael Jarrell",
-      "compositeurs": [],
+      "compositeurs": [
+        "Michael Jarrell"
+      ],
       "interpretes": [],
       "label": "BIS Records",
       "date_critique": "2021-03-16",
@@ -12717,7 +12991,9 @@
       "id": "the-only-one-par-louis-andriessen",
       "titre": "The Only One par Louis Andriessen",
       "titre_critique": "The Only One par Louis Andriessen ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Louis Andriessen"
+      ],
       "interpretes": [
         "Nora Fischer",
         "Los Angeles Philharmonic Orchestra",
@@ -13354,7 +13630,7 @@
         "Tristan Murail",
         "Martine Vialatte"
       ],
-      "label": null,
+      "label": "Ciar Classics",
       "date_critique": "2021-01-12",
       "critique_url": "https://www.crescendo-magazine.be/debussy-et-murail-echos-et-resonances/",
       "millesime_annee": null,
@@ -13605,7 +13881,9 @@
       "id": "rock-et-heroic-fantasy-a-lorgue-etonnant-spectaculaire-et-contagieux",
       "titre": "Rock et Heroic Fantasy… à l’orgue. Étonnant, spectaculaire et contagieux.",
       "titre_critique": "Rock et Heroic Fantasy… à l’orgue. Étonnant, spectaculaire et contagieux.",
-      "compositeurs": [],
+      "compositeurs": [
+        "Gunnar Idenstam"
+      ],
       "interpretes": [
         "Gunnar Idenstam"
       ],
@@ -13686,7 +13964,17 @@
       "id": "le-chant-des-vanites-un-recital-eblouissant-de-philippe-jaroussky",
       "titre": "Le chant des vanités, un récital éblouissant de Philippe Jaroussky",
       "titre_critique": "Le chant des vanités, un récital éblouissant de Philippe Jaroussky",
-      "compositeurs": [],
+      "compositeurs": [
+        "Antonio Maria Bononcini",
+        "Antonio Caldara",
+        "Fortunato Chelleri",
+        "Nicola Fago",
+        "Georg Friedrich Haendel",
+        "Johann Adolph Hasse",
+        "Benedetto Marcello",
+        "Alessandro Scarlatti",
+        "Pietro Torri"
+      ],
       "interpretes": [
         "Philippe Jaroussky",
         "Ensemble Artaserse"
@@ -13843,7 +14131,18 @@
       "id": "foudroyant-recital-de-violon-baroque-un-singulier-visage-de-la-beaute-et-une-surprise-a-la-fin",
       "titre": "Foudroyant récital de violon baroque : un singulier visage de la beauté. Et une surprise à la fin !",
       "titre_critique": "Foudroyant récital de violon baroque : un singulier visage de la beauté. Et une surprise à la fin !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Romanus Weichlein",
+        "Biagio Marini",
+        "Johann Heinrich Schmelzer",
+        "Andrea Falconieri",
+        "Heinrich Ignaz Franz von Biber",
+        "Antonio Bertali",
+        "Johann Paul Westhoff",
+        "Dietrich Buxtehude",
+        "Marco Uccellini",
+        "Paolo Cima"
+      ],
       "interpretes": [
         "Lina Tur Bonet",
         "Musica Alchemica"
@@ -14003,7 +14302,7 @@
         "Isaac Karabtchevsky",
         "Livrets en portugais et anglais"
       ],
-      "label": null,
+      "label": "Naxos",
       "date_critique": "2020-11-23",
       "critique_url": "https://www.crescendo-magazine.be/villa-lobos-en-symphoniste-majeur/",
       "millesime_annee": null,
@@ -14266,7 +14565,18 @@
       "id": "un-legendaire-pianiste-anglais-du-siecle-dernier-ample-et-significative-anthologie",
       "titre": "Un légendaire pianiste anglais du siècle dernier : ample et significative anthologie",
       "titre_critique": "Un légendaire pianiste anglais du siècle dernier : ample et significative anthologie",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johann Sebastian Bach",
+        "Ludwig van Beethoven",
+        "Arthur Bliss",
+        "Johannes Brahms",
+        "Frédéric Chopin",
+        "Édouard Grieg",
+        "Joseph Haydn",
+        "Franz Liszt",
+        "Wolfgang Amadeus Mozart",
+        "Robert Schumann"
+      ],
       "interpretes": [
         "Anthony Pini",
         "Lorin Maazel",
@@ -14401,7 +14711,7 @@
         "Chanté en allemand",
         "Sous titres en"
       ],
-      "label": null,
+      "label": "Naxos",
       "date_critique": "2020-10-11",
       "critique_url": "https://www.crescendo-magazine.be/zemlinsky-foncierement-autobiographique/",
       "millesime_annee": null,
@@ -14659,7 +14969,18 @@
       "id": "bells-la-touche-eclectique-danthony-romaniuk",
       "titre": "1929), Ludwig van Beethoven (1770-1827), Federico Mompou (1893-1987), Wolfgang Amadeus Mozart (1756-1791), Chick Corea (",
       "titre_critique": "Bells - la touche éclectique d’Anthony Romaniuk",
-      "compositeurs": [],
+      "compositeurs": [
+        "Béla Bartók",
+        "Johann Sebastian Bach",
+        "Claude Debussy",
+        "György Ligeti",
+        "William Byrd",
+        "George Crumb",
+        "Ludwig van Beethoven",
+        "Federico Mompou",
+        "Wolfgang Amadeus Mozart",
+        "Chick Corea"
+      ],
       "interpretes": [
         "Anthony Romaniuk",
         "Fender Rhodes"
@@ -14920,7 +15241,13 @@
       "id": "aux-sources-de-la-sonate-italienne-pour-violon-superbe-anthologie-aux-couleurs-inouies",
       "titre": "Aux sources de la sonate italienne pour violon : superbe anthologie, aux couleurs inouïes",
       "titre_critique": "Aux sources de la sonate italienne pour violon : superbe anthologie, aux couleurs inouïes",
-      "compositeurs": [],
+      "compositeurs": [
+        "Giovanni Girolamo Kapsberger",
+        "Giovanni Battista Fontana",
+        "Marco Uccellini",
+        "Giovanni Antonio Pandolfi Mealli",
+        "Alessandro Stradella"
+      ],
       "interpretes": [
         "Enrico Onofri",
         "Simone Vallerotonda",
@@ -15075,7 +15402,7 @@
         "Millenium Orchestra",
         "Leonard Garcia Alarcon"
       ],
-      "label": null,
+      "label": "Ricercar",
       "date_critique": "2020-08-17",
       "critique_url": "https://www.crescendo-magazine.be/samson-de-handel-par-alarcon-sublime/",
       "millesime_annee": null,
@@ -15361,7 +15688,7 @@
         "Orchestra La Scintilla",
         "Riccardo Minasi"
       ],
-      "label": null,
+      "label": "Philharmonia Records",
       "date_critique": "2020-07-22",
       "critique_url": "https://www.crescendo-magazine.be/8-saisons-a-lheure-suisse-avec-riccardo-minasi-dans-vivaldi-et-verdi/",
       "millesime_annee": null,
@@ -15796,7 +16123,7 @@
         "Heinel"
       ],
       "interpretes": [],
-      "label": null,
+      "label": "HugoVox",
       "date_critique": "2020-06-01",
       "critique_url": "https://www.crescendo-magazine.be/a-la-decouverte-du-flageolet-francais-avec-hugo-reyne-et-la-simphonie-du-marais/",
       "millesime_annee": null,
@@ -15944,7 +16271,9 @@
       "id": "maxim-rysanov-la-voix-sacree-de-vasks",
       "titre": "Maxim Rysanov, la voix sacrée de Vasks",
       "titre_critique": "Maxim Rysanov, la voix sacrée de Vasks ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Pēteris Vasks"
+      ],
       "interpretes": [
         "Maxim Rysanov",
         "Sinfonietta Rīga"
@@ -15965,7 +16294,9 @@
       "id": "wolfgang-rihm-chants-du-depart-a-la-lisiere-du-silence",
       "titre": "Wolfgang Rihm: chants du départ à la lisière du silence",
       "titre_critique": "Wolfgang Rihm: chants du départ à la lisière du silence",
-      "compositeurs": [],
+      "compositeurs": [
+        "Wolfgang Rihm"
+      ],
       "interpretes": [
         "Bastille Musique",
         "Wolfgang Rihm"
@@ -16273,7 +16604,11 @@
       "id": "la-belgique-a-lhonneur-connaissez-vous-georges-lonque-et-eric-feldbusch",
       "titre": "La Belgique à l’honneur : connaissez-vous Georges Lonque et Éric Feldbusch ?",
       "titre_critique": "La Belgique à l’honneur : connaissez-vous Georges Lonque et Éric Feldbusch ?",
-      "compositeurs": [],
+      "compositeurs": [
+        "Pietro Locatelli",
+        "Georges Lonque",
+        "Éric Feldbusch"
+      ],
       "interpretes": [
         "Olsi Leka",
         "Piet Kuijken"
@@ -17469,7 +17804,9 @@
       "id": "penthesilea-lopera-coup-de-poing-de-dusapin",
       "titre": "Penthesilea, l’opéra « coup-de-poing » de Dusapin",
       "titre_critique": "Penthesilea, l’opéra « coup-de-poing » de Dusapin",
-      "compositeurs": [],
+      "compositeurs": [
+        "Pascal Dusapin"
+      ],
       "interpretes": [
         "Cyprès records",
         "Eve-Maud Hubeaux",
@@ -17665,7 +18002,9 @@
       "id": "john-adams-par-kent-nagano",
       "titre": "John Adams par Kent Nagano",
       "titre_critique": "John Adams par Kent Nagano ",
-      "compositeurs": [],
+      "compositeurs": [
+        "John Adams"
+      ],
       "interpretes": [
         "Orchestre symphonique de Montréal",
         "Kent Nagano"
@@ -17739,7 +18078,7 @@
       "interpretes": [
         "Elisabeth Leonskaja"
       ],
-      "label": null,
+      "label": "eaSonus",
       "date_critique": "2019-08-29",
       "critique_url": "https://www.crescendo-magazine.be/poesie-et-humanite-leonskaja-joue-schubert/",
       "millesime_annee": null,
@@ -18102,7 +18441,9 @@
       "id": "albert-roussel-le-coffret-aux-tresors",
       "titre": "Albert Roussel, le coffret aux trésors",
       "titre_critique": "Albert Roussel, le coffret aux trésors",
-      "compositeurs": [],
+      "compositeurs": [
+        "Albert Roussel"
+      ],
       "interpretes": [
         "Colette Alliot-Lugaz",
         "Claire Croiza",
@@ -18255,7 +18596,9 @@
       "id": "premier-enregistrement-consacre-aux-oeuvres-de-la-jeune-compositrice-francaise-camille-pepin",
       "titre": "Premier enregistrement consacré aux œuvres de la jeune compositrice française Camille Pépin !",
       "titre_critique": "Premier enregistrement consacré aux œuvres de la jeune compositrice française Camille Pépin !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Camille Pépin"
+      ],
       "interpretes": [
         "Raphaëlle Moreau",
         "Louisa Salmona",
@@ -18284,7 +18627,11 @@
       "id": "le-violoncelle-et-la-renaissance-musicale-anglaise",
       "titre": "Le violoncelle et la renaissance musicale anglaise",
       "titre_critique": "Le violoncelle et la renaissance musicale anglaise",
-      "compositeurs": [],
+      "compositeurs": [
+        "Rebecca Clarke",
+        "Frank Bridge",
+        "Ralph Vaughan Williams"
+      ],
       "interpretes": [
         "Six Studies in English Folk Song",
         "Natalie Clein"
@@ -18885,7 +19232,9 @@
       "id": "paul-hermann-une-redecouverte-majeure",
       "titre": "Paul Hermann, une redécouverte majeure",
       "titre_critique": "Paul Hermann, une redécouverte majeure",
-      "compositeurs": [],
+      "compositeurs": [
+        "Paul Hermann"
+      ],
       "interpretes": [],
       "label": "Etcetera",
       "date_critique": "2018-09-17",
@@ -18934,9 +19283,11 @@
       "id": "des-rives-de-lescaut-a-la-place-saint-marc",
       "titre": "Des rives de l'Escaut à la place Saint Marc",
       "titre_critique": "Des rives de l'Escaut à la place Saint Marc",
-      "compositeurs": [],
+      "compositeurs": [
+        "Claudio Monteverdi"
+      ],
       "interpretes": [
-        "PHI",
+        "Collegium Vocale Gent",
         "Philippe Herreweghe"
       ],
       "label": "Phi",
@@ -18955,11 +19306,13 @@
       "id": "pyrotechnies-baroques-pour-senesino-et-farinelli",
       "titre": "Pyrotechnies baroques pour Senesino et Farinelli",
       "titre_critique": "Pyrotechnies baroques pour Senesino et Farinelli",
-      "compositeurs": [],
+      "compositeurs": [
+        "Nicola Antonio Porpora"
+      ],
       "interpretes": [
-        "Cencic",
-        "Petrou",
-        "Porpora"
+        "Max Emmanuel Cencic",
+        "Armonia Atenea",
+        "George Petrou"
       ],
       "label": "Decca",
       "date_critique": "2018-07-21",
@@ -18977,10 +19330,11 @@
       "id": "entre-religion-et-soumission-au-parti",
       "titre": "Entre religion et soumission au parti",
       "titre_critique": "Entre religion et soumission au parti",
-      "compositeurs": [],
+      "compositeurs": [
+        "Georgy Sviridov"
+      ],
       "interpretes": [
-        "Klava",
-        "Sviridov"
+        "Segvards Klava"
       ],
       "label": "Ondine",
       "date_critique": "2018-07-19",
@@ -18998,7 +19352,9 @@
       "id": "tous-les-operas-de-tchaikovski-servis-par-ses-meilleurs-interpretes",
       "titre": "Tous les opéras de Tchaikovski servis par ses meilleurs interprètes",
       "titre_critique": "Tous les opéras de Tchaikovski servis par ses meilleurs interprètes",
-      "compositeurs": [],
+      "compositeurs": [
+        "Piotr Ilitch Tchaïkovski"
+      ],
       "interpretes": [
         "Ivanov",
         "Nebolssine",
@@ -19021,8 +19377,26 @@
       "id": "der-rosenkavalier-en-1950",
       "titre": "Der Rosenkavalier en 1950",
       "titre_critique": "Der Rosenkavalier en 1950",
-      "compositeurs": [],
+      "compositeurs": [
+        "Richard Strauss"
+      ],
       "interpretes": [
+        "Die Feldmarschallin Fürstin Werdenberg",
+        "Margarete Bäumer",
+        "Kurt Böhme",
+        "Tiana Lemnitz",
+        "Herr von Faninal",
+        "Hans Löbel",
+        "Ursula Richter",
+        "Angela Kolniak",
+        "Franz Sautter",
+        "Emilie Walter-Sacks",
+        "Ein Notar",
+        "Erich Händel",
+        "Ein Sänger",
+        "Werner Liebing",
+        "Chor der Staatsoper Dresden",
+        "Staatskapelle Dresden",
         "Rudolf Kempe"
       ],
       "label": "Hänssler",
@@ -19041,10 +19415,12 @@
       "id": "un-ravel-feerique",
       "titre": "Un Ravel féérique",
       "titre_critique": "Un Ravel féérique",
-      "compositeurs": [],
+      "compositeurs": [
+        "Maurice Ravel"
+      ],
       "interpretes": [
-        "François-Xavier Roth",
-        "Les Siècles"
+        "Les Siècles",
+        "François-Xavier Roth"
       ],
       "label": "Harmonia Mundi",
       "date_critique": "2018-07-09",
@@ -19062,9 +19438,12 @@
       "id": "a-ecouter-absolument",
       "titre": "A écouter absolument !",
       "titre_critique": "A écouter absolument !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Antonio Vivaldi"
+      ],
       "interpretes": [
-        "Podger"
+        "Rachel Podger",
+        "Brecon Baroque"
       ],
       "label": "Channel Classics",
       "date_critique": "2018-07-05",
@@ -19107,10 +19486,12 @@
       "id": "pour-aimer-brahms",
       "titre": "Pour aimer Brahms",
       "titre_critique": "Pour aimer Brahms",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johannes Brahms"
+      ],
       "interpretes": [
-        "Saraste",
-        "WDR Sinfonieorchester"
+        "WDR Sinfonieorchester",
+        "Jukka-Pekka Saraste"
       ],
       "label": "Hänssler",
       "date_critique": "2018-06-27",
@@ -19128,9 +19509,12 @@
       "id": "une-vie-en-quatre-symphonies",
       "titre": "Une vie en quatre symphonies",
       "titre_critique": "Une vie en quatre symphonies",
-      "compositeurs": [],
-      "interpretes": [
+      "compositeurs": [
         "Arvo Pärt"
+      ],
+      "interpretes": [
+        "Nfm Wroclaw Philarmonic",
+        "Tonu Kaljuste"
       ],
       "label": "ECM",
       "date_critique": "2018-06-25",
@@ -19168,8 +19552,15 @@
       "id": "sensuelle-lumineuse",
       "titre": "Sensuelle, lumineuse",
       "titre_critique": "Sensuelle, lumineuse",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Aram Khatchatourian",
+        "Krzysztof Penderecki"
+      ],
+      "interpretes": [
+        "Astrig Siranossian",
+        "Sinfonia Varsovia",
+        "Adam Klocek"
+      ],
       "label": "Claves",
       "date_critique": "2018-06-11",
       "critique_url": "https://www.crescendo-magazine.be/sensuelle-lumineuse/",
@@ -19186,8 +19577,12 @@
       "id": "un-disque-qui-fera-date-dans-la-discographie-haendelienne",
       "titre": "Un disque qui fera date dans la discographie haendélienne !",
       "titre_critique": "Un disque qui fera date dans la discographie haendélienne !",
-      "compositeurs": [],
+      "compositeurs": [
+        "George Frederic Haendel"
+      ],
       "interpretes": [
+        "Franco Fagioli",
+        "Il Pomo D'Oro",
         "Zefira Valova"
       ],
       "label": "Deutsche Grammophon",
@@ -19206,8 +19601,14 @@
       "id": "la-troisieme-etape-de-lintegrale-bruckner-du-gewandhaus-et-son-chef-andris-nelsons",
       "titre": "La troisième étape de l'intégrale Bruckner du Gewandhaus et son chef Andris Nelsons",
       "titre_critique": "La troisième étape de l'intégrale Bruckner du Gewandhaus et son chef Andris Nelsons",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Richard Wagner",
+        "Anton Bruckner"
+      ],
+      "interpretes": [
+        "Gewandhausorchester Leipzig",
+        "Andris Nelsons"
+      ],
       "label": "Deutsche Grammophon",
       "date_critique": "2018-05-29",
       "critique_url": "https://www.crescendo-magazine.be/la-troisieme-etape-de-lintegrale-bruckner-du-gewandhaus-et-son-chef-andris-nelsons/",
@@ -19224,7 +19625,11 @@
       "id": "superbe-quatuor-hermes",
       "titre": "Superbe Quatuor Hermès",
       "titre_critique": "Superbe Quatuor Hermès",
-      "compositeurs": [],
+      "compositeurs": [
+        "Maurice Ravel",
+        "Henri Dutilleux",
+        "Claude Debussy"
+      ],
       "interpretes": [
         "Quatuor Hermès"
       ],
@@ -19244,7 +19649,12 @@
       "id": "dolce-duello",
       "titre": "Dolce duello",
       "titre_critique": "Dolce duello",
-      "compositeurs": [],
+      "compositeurs": [
+        "Antonio Caldara",
+        "Tomaso Albinoni",
+        "Domenico Gabrielli",
+        "Antonio Vivaldi"
+      ],
       "interpretes": [],
       "label": "Decca",
       "date_critique": "2018-05-08",
@@ -19280,8 +19690,12 @@
       "id": "30184-2",
       "titre": "Une interprétation superlative !",
       "titre_critique": "Une interprétation superlative !",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Ludwig van Beethoven"
+      ],
+      "interpretes": [
+        "Quatuor Mosaïques"
+      ],
       "label": "Naïve",
       "date_critique": "2018-04-30",
       "critique_url": "https://www.crescendo-magazine.be/30184-2/",
@@ -19298,9 +19712,14 @@
       "id": "leonard-bernstein-par-marin-alsop",
       "titre": "Leonard Bernstein par Marin Alsop",
       "titre_critique": "Leonard Bernstein par Marin Alsop",
-      "compositeurs": [],
+      "compositeurs": [
+        "Leonard Bernstein"
+      ],
       "interpretes": [
-        "Alsop"
+        "Baltimore Symphony Orchestra",
+        "Bournemouth Symphony Orchestra",
+        "Sao Paulo Symphony Orchestra",
+        "Marin Alsop"
       ],
       "label": "Naxos",
       "date_critique": "2018-04-15",
@@ -19318,11 +19737,12 @@
       "id": "lanniversaire-de-bernstein",
       "titre": "L’anniversaire de Bernstein",
       "titre_critique": "L’anniversaire de Bernstein",
-      "compositeurs": [],
+      "compositeurs": [
+        "Leonard Bernstein"
+      ],
       "interpretes": [
-        "Christian Lindberg",
-        "Musiques de film",
-        "Royal Liverpool Philharmonic"
+        "Orchestre Philharmonique Royal de Liverpool",
+        "Christian Lindberg"
       ],
       "label": "BIS Records",
       "date_critique": "2018-04-15",
@@ -19340,7 +19760,12 @@
       "id": "violon-solo",
       "titre": "Violon Solo",
       "titre_critique": "Violon Solo",
-      "compositeurs": [],
+      "compositeurs": [
+        "Salvatore Sciarrino",
+        "Guiseppe Tartini",
+        "Luciano Berio",
+        "Niccolò Paganini"
+      ],
       "interpretes": [
         "Michael Barenboim",
         "Sciarrino"
@@ -19361,10 +19786,19 @@
       "id": "larmes-de-resurrection",
       "titre": "Larmes de résurrection",
       "titre_critique": "Larmes de résurrection",
-      "compositeurs": [],
+      "compositeurs": [
+        "Heinrich Schütz",
+        "Johann Hermann Schein"
+      ],
       "interpretes": [
-        "La Tempête",
-        "Schein",
+        "Georges Abdallah",
+        "Claire Lefilliâtre",
+        "Fiona McGown",
+        "Vincent Lièvre-Picard",
+        "Sébastien Obrecht",
+        "Lisandro Nesis",
+        "Victor Sicard",
+        "Ensemble La Tempête",
         "Simon-Pierre Bestion"
       ],
       "label": "Alpha Classics",
@@ -19383,9 +19817,16 @@
       "id": "magnifique-couronnement-discographique-pour-stephen-cleobury",
       "titre": "Magnifique couronnement discographique pour Stephen Cleobury",
       "titre_critique": "Magnifique couronnement discographique pour Stephen Cleobury",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ralph Vaughan Williams",
+        "Leonard Bernstein"
+      ],
       "interpretes": [
+        "Ailish Tynan",
         "Roderick Williams",
+        "George Hill",
+        "The Choir of King's College",
+        "Britten Sinfonia",
         "Stephen Cleobury"
       ],
       "label": "BIS Records",
@@ -19404,8 +19845,24 @@
       "id": "une-grande-oeuvre-homogene",
       "titre": "Une grande œuvre homogène",
       "titre_critique": "Une grande œuvre homogène",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "André Jolivet"
+      ],
+      "interpretes": [
+        "Filippo Farinelli",
+        "Monica Cattarossi",
+        "Claudia Giottoli",
+        "Nora Cismondi",
+        "Simone Simonelli",
+        "David Brutti",
+        "Vincenzo Pierotti",
+        "Roberto Costa",
+        "Giovanni Menna",
+        "Giacomo Menna",
+        "Laura Mancini",
+        "Nadia Ratsimandresy",
+        "Quatuor à cordes Henao"
+      ],
       "label": "Brilliant Classics",
       "date_critique": "2018-03-26",
       "critique_url": "https://www.crescendo-magazine.be/une-grande-oeuvre-homogene/",
@@ -19422,9 +19879,18 @@
       "id": "la-conscience-du-peuple-russe",
       "titre": "La conscience du peuple russe",
       "titre_critique": "La conscience du peuple russe",
-      "compositeurs": [],
+      "compositeurs": [
+        "Alfred Schnittke"
+      ],
       "interpretes": [
-        "Schnittke"
+        "Katarzyna Oles-Blacha",
+        "Monika Korybalska",
+        "Agnieszka Kuk",
+        "Olga Maroszek",
+        "Dominik Sutowicz",
+        "Ensemble instrumental de la Philharmonie Artur Malawski à Rzeszow",
+        "Choeur de la Faculté de Musique de Rzeszow",
+        "Bozena Statiowska-Chrobak"
       ],
       "label": "Dux",
       "date_critique": "2018-03-26",
@@ -19442,8 +19908,12 @@
       "id": "29547-2",
       "titre": "Perahia surclasse de légendaires interprétations...",
       "titre_critique": "Perahia surclasse de légendaires interprétations...",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Ludwig van Beethoven"
+      ],
+      "interpretes": [
+        "Murray Perahia"
+      ],
       "label": "Deutsche Grammophon",
       "date_critique": "2018-03-23",
       "critique_url": "https://www.crescendo-magazine.be/29547-2/",
@@ -19460,8 +19930,13 @@
       "id": "huit-grandes-symphonies",
       "titre": "Huit grandes symphonies",
       "titre_critique": "Huit grandes symphonies",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Miloslav Kabelac"
+      ],
+      "interpretes": [
+        "Prague Radio Symphony Orchestra",
+        "Marko Ivanovic"
+      ],
       "label": "Supraphon",
       "date_critique": "2018-03-18",
       "critique_url": "https://www.crescendo-magazine.be/huit-grandes-symphonies/",
@@ -19478,11 +19953,15 @@
       "id": "la-saudade-russe-lui-va-si-bien",
       "titre": "La \"Saudade\" russe lui va si bien !",
       "titre_critique": "La \"Saudade\" russe lui va si bien !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Pyotr Ilyich Tchaikovsky",
+        "Dmitry Chostakovitch",
+        "Sergey Rachmaninov"
+      ],
       "interpretes": [
         "Leonskaja"
       ],
-      "label": null,
+      "label": "eaSonus",
       "date_critique": "2018-03-08",
       "critique_url": "https://www.crescendo-magazine.be/la-saudade-russe-lui-va-si-bien/",
       "millesime_annee": null,
@@ -19516,9 +19995,13 @@
       "id": "vasks-guerisseur-du-desarroi-universel",
       "titre": "Vasks, guérisseur du désarroi universel ?",
       "titre_critique": "Vasks, guérisseur du désarroi universel ?",
-      "compositeurs": [],
+      "compositeurs": [
+        "Pēteris Vasks"
+      ],
       "interpretes": [
-        "Klava"
+        "Ilze Reine",
+        "Sinfonietta Riga",
+        "Sigvards Klava"
       ],
       "label": "Ondine",
       "date_critique": "2018-02-25",
@@ -19536,7 +20019,9 @@
       "id": "sacre-sacre",
       "titre": "Sacré Sacre !",
       "titre_critique": "Sacré Sacre !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Igor Stravinsky"
+      ],
       "interpretes": [
         "Riccardo Chailly",
         "Sophie Koch"
@@ -19557,8 +20042,12 @@
       "id": "dans-la-cour-des-grands-avec-lugansky-et-tchaikovski",
       "titre": "Dans la cour des grands avec Lugansky et Tchaïkovski",
       "titre_critique": "Dans la cour des grands avec Lugansky et Tchaïkovski",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Piotr Ilitch Tchaïkovski"
+      ],
+      "interpretes": [
+        "Nikolai Lugansky"
+      ],
       "label": "Naïve",
       "date_critique": "2018-01-29",
       "critique_url": "https://www.crescendo-magazine.be/dans-la-cour-des-grands-avec-lugansky-et-tchaikovski/",
@@ -19575,10 +20064,12 @@
       "id": "le-wiener-symphoniker-toujours-au-sommet-avec-philippe-jordan",
       "titre": "Le Wiener Symphoniker toujours au sommet avec Philippe Jordan",
       "titre_critique": "Le Wiener Symphoniker toujours au sommet avec Philippe Jordan",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ludwig van Beethoven"
+      ],
       "interpretes": [
-        "Philippe Jordan",
-        "Wiener Symphoniker"
+        "Wiener Symphoniker",
+        "Philippe Jordan"
       ],
       "label": "Wiener Symphoniker",
       "date_critique": "2018-01-21",
@@ -19596,9 +20087,10 @@
       "id": "daniel-barenboim-celebre-et-sublime-debussy",
       "titre": "Daniel Barenboïm célèbre et sublime Debussy",
       "titre_critique": "Daniel Barenboïm célèbre et sublime Debussy",
-      "compositeurs": [],
+      "compositeurs": [
+        "Claude Debussy"
+      ],
       "interpretes": [
-        "Claude Debussy",
         "Daniel Barenboïm"
       ],
       "label": "Deutsche Grammophon",
@@ -19617,7 +20109,9 @@
       "id": "un-messiaen-intimement-habite",
       "titre": "Un Messiaen intimement habité",
       "titre_critique": "Un Messiaen intimement habité",
-      "compositeurs": [],
+      "compositeurs": [
+        "Olivier Messiaen"
+      ],
       "interpretes": [],
       "label": "Sony Classical",
       "date_critique": "2018-01-09",
@@ -19655,7 +20149,11 @@
       "id": "le-violon-de-proust",
       "titre": "Le violon de Proust",
       "titre_critique": "Le violon de Proust",
-      "compositeurs": [],
+      "compositeurs": [
+        "César Franck",
+        "Reynaldo Hahn",
+        "Camille Saint-Saëns"
+      ],
       "interpretes": [
         "Evidence",
         "Hahn",
@@ -19677,7 +20175,9 @@
       "id": "echos-du-ciel",
       "titre": "Echos du ciel",
       "titre_critique": "Echos du ciel",
-      "compositeurs": [],
+      "compositeurs": [
+        "Claudio Monteverdi"
+      ],
       "interpretes": [
         "Dunedin Consort",
         "John Butt",
@@ -19699,7 +20199,9 @@
       "id": "debut-dannee-debussy-exceptionnel",
       "titre": "Début d'année Debussy exceptionnel",
       "titre_critique": "Début d'année Debussy exceptionnel",
-      "compositeurs": [],
+      "compositeurs": [
+        "Claude Debussy"
+      ],
       "interpretes": [
         "Seong-Jin Cho"
       ],
@@ -19721,6 +20223,8 @@
       "titre_critique": "Feu d'artifice vocal !",
       "compositeurs": [],
       "interpretes": [
+        "Chor des Bayerischen Rundfunks",
+        "Münchner Rundfunkorchester",
         "Marco Armiliato"
       ],
       "label": "BR Klassik",
@@ -19764,10 +20268,12 @@
       "id": "un-coffret-divin",
       "titre": "Un coffret divin",
       "titre_critique": "Un coffret divin",
-      "compositeurs": [],
+      "compositeurs": [
+        "Jean-Sébastien Bach"
+      ],
       "interpretes": [
-        "Kuijken",
-        "La Petite Bande"
+        "La Petite Bande",
+        "Sigiswald Kuijken"
       ],
       "label": "Accent",
       "date_critique": "2017-11-28",
@@ -19785,9 +20291,11 @@
       "id": "un-exploit-pianistique",
       "titre": "Un exploit pianistique",
       "titre_critique": "Un exploit pianistique",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ludwig van Beethoven"
+      ],
       "interpretes": [
-        "Kissin"
+        "Evgeny Kissin"
       ],
       "label": "Deutsche Grammophon",
       "date_critique": "2017-11-24",
@@ -19809,9 +20317,12 @@
         "Marie-Nicole Lemieux"
       ],
       "interpretes": [
-        "Julien Véronèse",
         "Marie-Nicole Lemieux",
-        "Patrizia Ciofi"
+        "Patrizia Ciofi",
+        "Julien Veronèse",
+        "Chœur de l’Opéra national de Montpellier Occitanie",
+        "Orchestre National de Montpellier Occitanie",
+        "Enrique Mazzola"
       ],
       "label": "Erato",
       "date_critique": "2017-11-16",
@@ -19829,8 +20340,12 @@
       "id": "magnifique-et-rare-integrale-de-loeuvre-pour-piano-de-schumann",
       "titre": "Magnifique et rare intégrale de l'oeuvre pour piano de Schumann",
       "titre_critique": "Magnifique et rare intégrale de l'oeuvre pour piano de Schumann",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Robert Schumann"
+      ],
+      "interpretes": [
+        "Dana Ciocarlie"
+      ],
       "label": "La Dolce Volta",
       "date_critique": "2017-11-15",
       "critique_url": "https://www.crescendo-magazine.be/magnifique-et-rare-integrale-de-loeuvre-pour-piano-de-schumann/",
@@ -19847,11 +20362,15 @@
       "id": "coup-denvoi-de-lannee-debussy",
       "titre": "Coup d'envoi de l'Année Debussy",
       "titre_critique": "Coup d'envoi de l'Année Debussy",
-      "compositeurs": [],
+      "compositeurs": [
+        "Claude Debussy"
+      ],
       "interpretes": [
-        "Bertrand Chamayou.",
-        "Edgar Moreau",
         "Emmanuel Pahud",
+        "Gérard Caussé",
+        "Edgar Moreau",
+        "Marie-Pierre Langlemet",
+        "Bertrand Chamayou",
         "Renaud Capuçon"
       ],
       "label": "Erato",
@@ -19870,8 +20389,12 @@
       "id": "a-la-decouverte-du-sibelius-pianiste",
       "titre": "À la découverte du Sibelius pianiste",
       "titre_critique": "À la découverte du Sibelius pianiste",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Jean Sibelius"
+      ],
+      "interpretes": [
+        "Leif Ove Andsnes"
+      ],
       "label": "Sony Classical",
       "date_critique": "2017-11-08",
       "critique_url": "https://www.crescendo-magazine.be/a-la-decouverte-du-sibelius-pianiste/",
@@ -19888,9 +20411,13 @@
       "id": "musique-lumineuse",
       "titre": "Musique lumineuse",
       "titre_critique": "Musique lumineuse",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johann Sebastian Bach",
+        "Georg Friedrich Haendel"
+      ],
       "interpretes": [
-        "Vox Luminis"
+        "Vox Luminis",
+        "Lionel Meunier"
       ],
       "label": "Alpha Classics",
       "date_critique": "2017-11-08",
@@ -19928,8 +20455,13 @@
       "id": "un-chef-doeuvre-trop-rare-au-disque",
       "titre": "Un chef-d’oeuvre trop rare au disque",
       "titre_critique": "Un chef-d’oeuvre trop rare au disque",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Ralph Vaughan Williams"
+      ],
+      "interpretes": [
+        "Orchestre Philharmonique de Bergen",
+        "Andrew Davis"
+      ],
       "label": "Chandos",
       "date_critique": "2017-10-30",
       "critique_url": "https://www.crescendo-magazine.be/un-chef-doeuvre-trop-rare-au-disque/",
@@ -19946,7 +20478,9 @@
       "id": "deux-conceptions-du-2e-rachmaninov",
       "titre": "Deux conceptions du 2e Rachmaninov",
       "titre_critique": "Deux conceptions du 2e Rachmaninov",
-      "compositeurs": [],
+      "compositeurs": [
+        "Sergueï Rachmaninov"
+      ],
       "interpretes": [
         "NDR Elbphilharmonie Orchestra"
       ],
@@ -19970,11 +20504,7 @@
         "Boyle dans le futur"
       ],
       "interpretes": [
-        "Ars Produktion",
-        "Nadège Rochat",
-        "Paul Meyer",
-        "Staatskapelle Weimar",
-        "Walton"
+        "Nadège Rochat"
       ],
       "label": "ARS Produktion",
       "date_critique": "2017-10-19",
@@ -19992,9 +20522,12 @@
       "id": "les-tres-riches-heures-de-johannes-tinctoris",
       "titre": "Les très riches heures de Johannes Tinctoris",
       "titre_critique": "Les très riches heures de Johannes Tinctoris",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johannes Tinctoris"
+      ],
       "interpretes": [
-        "Agricola"
+        "Francesco Spinacino",
+        "Baptiste Romain"
       ],
       "label": "Ricercar",
       "date_critique": "2017-10-15",
@@ -20012,12 +20545,15 @@
       "id": "saint-saens-a-litalienne",
       "titre": "Saint-Saëns à l’italienne",
       "titre_critique": "Saint-Saëns à l’italienne",
-      "compositeurs": [],
-      "interpretes": [
-        "Argerich",
-        "Pappano"
+      "compositeurs": [
+        "Camille Saint-Saëns"
       ],
-      "label": null,
+      "interpretes": [
+        "Martha Argerich",
+        "Antonio Pappano",
+        "Orchestra dell’Accademia Nazionale di Santa Cecilia"
+      ],
+      "label": "Warner Classics",
       "date_critique": "2017-10-13",
       "critique_url": "https://www.crescendo-magazine.be/saint-saens-a-litalienne/",
       "millesime_annee": null,
@@ -20033,10 +20569,13 @@
       "id": "faurefranck-papavramigoerner",
       "titre": "Faure/Franck – Papavrami/Goerner",
       "titre_critique": "Faure/Franck – Papavrami/Goerner",
-      "compositeurs": [],
+      "compositeurs": [
+        "Gabriel Fauré",
+        "César Franck"
+      ],
       "interpretes": [
-        "Nelson Goerner",
-        "Tedi Papavrami"
+        "Tedi Papavrami",
+        "Nelson Goerner"
       ],
       "label": "Alpha Classics",
       "date_critique": "2017-10-13",
@@ -20054,7 +20593,9 @@
       "id": "splendeurs-automnales",
       "titre": "Splendeurs automnales",
       "titre_critique": "Splendeurs automnales",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johannes Brahms"
+      ],
       "interpretes": [
         "Nelson Freire"
       ],
@@ -20074,11 +20615,13 @@
       "id": "meyerbeer-par-diana-damrau-une-evidence",
       "titre": "Meyerbeer par Diana Damrau : une évidence !",
       "titre_critique": "Meyerbeer par Diana Damrau : une évidence !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Giacomo Meyerbeer"
+      ],
       "interpretes": [
         "Diana Damrau",
-        "Meyerbeer",
-        "Villaume."
+        "Orchestre et chœur de l’Opéra National de Lyon",
+        "Emmanuel Villaume"
       ],
       "label": "Erato",
       "date_critique": "2017-10-09",
@@ -20096,7 +20639,12 @@
       "id": "trois-freres-et-une-altiste-dans-le-celebre-fratres-de-part-et-dans-trois-autres-paysages-envoutants",
       "titre": "Trois frères et une altiste dans le célèbre Fratres de Pärt et dans trois autres \"paysages\" envoûtants !",
       "titre_critique": "Trois frères et une altiste dans le célèbre Fratres de Pärt et dans trois autres \"paysages\" envoûtants !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Joseph Haydn",
+        "Toru Takemitsu",
+        "Béla Bartók",
+        "Arvo Pärt"
+      ],
       "interpretes": [
         "Pärt"
       ],
@@ -20139,8 +20687,12 @@
       "id": "directement-pour-la-posterite",
       "titre": "Directement pour la postérité",
       "titre_critique": "Directement pour la postérité",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Franz Schubert"
+      ],
+      "interpretes": [
+        "Krystian Zimerman"
+      ],
       "label": "Deutsche Grammophon",
       "date_critique": "2017-10-05",
       "critique_url": "https://www.crescendo-magazine.be/directement-pour-la-posterite/",
@@ -20157,8 +20709,12 @@
       "id": "la-fascination-des-sons",
       "titre": "La fascination des sons",
       "titre_critique": "La fascination des sons",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Morton Feldman"
+      ],
+      "interpretes": [
+        "Marc-André Hamelin"
+      ],
       "label": "Hyperion",
       "date_critique": "2017-09-17",
       "critique_url": "https://www.crescendo-magazine.be/la-fascination-des-sons/",
@@ -20175,13 +20731,15 @@
       "id": "vision-bouleversante-de-chostakovitch",
       "titre": "Une vision bouleversante de Chostakovitch",
       "titre_critique": "Une vision bouleversante de Chostakovitch",
-      "compositeurs": [],
-      "interpretes": [
-        "Honeck",
-        "Pittsburg Symphony Orchestra",
-        "Reference recording"
+      "compositeurs": [
+        "Dmitri Chostakovitch",
+        "Samuel Barber"
       ],
-      "label": null,
+      "interpretes": [
+        "Pittsburgh Symphony Orchestra",
+        "Manfred Honeck"
+      ],
+      "label": "Reference Recordings",
       "date_critique": "2017-09-11",
       "critique_url": "https://www.crescendo-magazine.be/vision-bouleversante-de-chostakovitch/",
       "millesime_annee": null,
@@ -20197,7 +20755,9 @@
       "id": "michael-gielen-mahlerien-universel",
       "titre": "Michael Gielen, mahlérien universel",
       "titre_critique": "Michael Gielen, mahlérien universel",
-      "compositeurs": [],
+      "compositeurs": [
+        "Gustav Mahler"
+      ],
       "interpretes": [
         "Gielen"
       ],
@@ -20217,8 +20777,13 @@
       "id": "quintessence-de-musique-de-chambre",
       "titre": "La quintessence de la musique de chambre",
       "titre_critique": "La quintessence de la musique de chambre",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Anton Dvorak"
+      ],
+      "interpretes": [
+        "Busch Trio",
+        "Miguel Da Silva"
+      ],
       "label": "Alpha Classics",
       "date_critique": "2017-09-11",
       "critique_url": "https://www.crescendo-magazine.be/quintessence-de-musique-de-chambre/",
@@ -20235,8 +20800,13 @@
       "id": "toute-lumiere-de-bach",
       "titre": "Toute la lumière de Bach",
       "titre_critique": "Toute la lumière de Bach",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Jean Sébastien Bach"
+      ],
+      "interpretes": [
+        "Ensemble Vox Luminis",
+        "Lionel Meunier"
+      ],
       "label": "Alpha Classics",
       "date_critique": "2017-09-11",
       "critique_url": "https://www.crescendo-magazine.be/toute-lumiere-de-bach/",
@@ -20253,9 +20823,14 @@
       "id": "genie-dalessandro-scarlatti-toute-splendeur",
       "titre": "Le génie d'Alessandro Scarlatti dans toute sa splendeur",
       "titre_critique": "Le génie d'Alessandro Scarlatti dans toute sa splendeur",
-      "compositeurs": [],
+      "compositeurs": [
+        "Alessandro Scarlatti"
+      ],
       "interpretes": [
-        "Choeur de Chambre de Namur"
+        "Giuseppina Bridelli",
+        "Salvo Vitale",
+        "Millenium Orchestra",
+        "Leonardo Garcia Alarcon"
       ],
       "label": "Ricercar",
       "date_critique": "2017-09-11",
@@ -20273,12 +20848,15 @@
       "id": "gloria-in-excelcis-deo",
       "titre": "Gloria in excelcis Deo",
       "titre_critique": "Gloria in excelcis Deo",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johann Sebastian Bach"
+      ],
       "interpretes": [
         "Bach Collegium Japan",
-        "Cantates",
-        "Johann Sebastian Bach",
-        "Masaaki Suzuki"
+        "Masaaki Suzuki",
+        "Robin Blaze",
+        "Gerd Türk",
+        "Peter Kooij"
       ],
       "label": "BIS Records",
       "date_critique": "2017-09-02",
@@ -20296,10 +20874,12 @@
       "id": "visions-musicales-dhildegard-von-bingen",
       "titre": "Visions musicales d'Hildegard von Bingen",
       "titre_critique": "Visions musicales d'Hildegard von Bingen",
-      "compositeurs": [],
+      "compositeurs": [
+        "Hildegard von Bingen"
+      ],
       "interpretes": [
-        "Hildegard von Bingen",
-        "Tiburtina ensemble"
+        "Tiburtina ensemble",
+        "Barbora Kabatkova"
       ],
       "label": null,
       "date_critique": "2017-09-02",
@@ -20319,8 +20899,9 @@
       "titre_critique": "Simplement fabuleux",
       "compositeurs": [],
       "interpretes": [
-        "Dietrich Fischer Dieskau",
-        "Profil Günther Hänssler"
+        "Julia Varady",
+        "Dietrich Fischer-Dieskau",
+        "Hartmut Höll"
       ],
       "label": "Profil",
       "date_critique": "2017-08-13",
@@ -20338,9 +20919,11 @@
       "id": "mariss-jansons-et-mahler-la-justesse-a-son-plus-haut-niveau",
       "titre": "Mariss Jansons et Mahler : la justesse à son plus haut niveau !",
       "titre_critique": "Mariss Jansons et Mahler : la justesse à son plus haut niveau !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Gustav Mahler"
+      ],
       "interpretes": [
-        "BR klassic",
+        "Symphoniorchester des Bayerischen Rundfunks",
         "Mariss Jansons"
       ],
       "label": "BR Klassik",
@@ -20359,8 +20942,15 @@
       "id": "cedric-tiberghien-sattaque-a-bartok",
       "titre": "Cédric Tiberghien s’attaque à Bartók !",
       "titre_critique": "Cédric Tiberghien s’attaque à Bartók !",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Béla Bartók"
+      ],
+      "interpretes": [
+        "Cédric Tiberghien",
+        "François-Frédéric Guy",
+        "Colin Currie",
+        "Sam Walton"
+      ],
       "label": "Hyperion",
       "date_critique": "2017-08-12",
       "critique_url": "https://www.crescendo-magazine.be/cedric-tiberghien-sattaque-a-bartok/",
@@ -20377,8 +20967,17 @@
       "id": "rencontre-de-passage-printaniere-sextuors-de-brahms",
       "titre": "Une rencontre de passage printanière dans les sextuors de Brahms",
       "titre_critique": "Une rencontre de passage printanière dans les sextuors de Brahms",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Johannes Brahms"
+      ],
+      "interpretes": [
+        "Renaud Capuçon",
+        "Christoph Koncz",
+        "Gérard Caussé",
+        "Marie Chilemme",
+        "Gautier Capuçon",
+        "Clemens Hagen"
+      ],
       "label": "Erato",
       "date_critique": "2017-08-08",
       "critique_url": "https://www.crescendo-magazine.be/rencontre-de-passage-printaniere-sextuors-de-brahms/",
@@ -20395,8 +20994,20 @@
       "id": "dutilleux-intime",
       "titre": "Dutilleux intime",
       "titre_critique": "Dutilleux intime",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Henri Dutilleux"
+      ],
+      "interpretes": [
+        "Nora Cismondi",
+        "Emmanuel Curt",
+        "Alexis Descharmes",
+        "Mathieu Dupouy",
+        "Fany Maselli",
+        "Magali Mosnier",
+        "Jonathan Reith",
+        "Axel Salles",
+        "Sébastien Vichard"
+      ],
       "label": null,
       "date_critique": "2017-07-27",
       "critique_url": "https://www.crescendo-magazine.be/dutilleux-intime/",
@@ -20449,7 +21060,12 @@
       "id": "lexcellence-de-lensemble-esperanza",
       "titre": "L’excellence de l’Ensemble Esperanza",
       "titre_critique": "L’excellence de l’Ensemble Esperanza",
-      "compositeurs": [],
+      "compositeurs": [
+        "Edvard Grieg",
+        "Frank Bridge",
+        "Carl Nielsen",
+        "Gustav Holst"
+      ],
       "interpretes": [
         "Ars Produktion",
         "Chouchane Siranossian",
@@ -20471,12 +21087,14 @@
       "id": "decouverte-ideale-dun-volet-connu-de-loeuvre-de-saint-saens",
       "titre": "Découverte idéale d'un volet moins connu de l'oeuvre de Saint-Saëns",
       "titre_critique": "Découverte idéale d'un volet moins connu de l'oeuvre de Saint-Saëns",
-      "compositeurs": [],
+      "compositeurs": [
+        "Camille Saint-Saëns"
+      ],
       "interpretes": [
-        "Camille Saint-Saëns",
-        "Markus Poschner",
+        "Yann Beuron",
         "Tassis Christoyannis",
-        "Yann Beuron"
+        "Orchestra della Svizzera Italiana",
+        "Markus Poschner"
       ],
       "label": "Alpha Classics",
       "date_critique": "2017-07-11",
@@ -20495,7 +21113,11 @@
       "titre": "\"Chanter c'est prier deux fois\"",
       "titre_critique": "\"Chanter c'est prier deux fois\"",
       "compositeurs": [],
-      "interpretes": [],
+      "interpretes": [
+        "Bart Jacobs",
+        "Vox Luminis",
+        "Lionel Meunier"
+      ],
       "label": null,
       "date_critique": "2017-07-10",
       "critique_url": "https://www.crescendo-magazine.be/chanter-cest-prier-deux/",
@@ -20512,9 +21134,16 @@
       "id": "la-messe-tout-court",
       "titre": "La Messe tout court",
       "titre_critique": "La Messe tout court",
-      "compositeurs": [],
+      "compositeurs": [
+        "Jean-Sébastien Bach"
+      ],
       "interpretes": [
-        "Messe en Si"
+        "Julia Doyle",
+        "Alex Potter",
+        "Daniel Johannsen",
+        "Klaus Mertens",
+        "Chœur et orchestre de la Fondation J.-S. Bach",
+        "Rudolf Lutz"
       ],
       "label": null,
       "date_critique": "2017-06-30",
@@ -20532,7 +21161,12 @@
       "id": "a-la-francaise",
       "titre": "À la française",
       "titre_critique": "À la française",
-      "compositeurs": [],
+      "compositeurs": [
+        "Maurice Ravel",
+        "Germaine Tailleferre",
+        "Nadia Boulanger",
+        "Jean Françaix"
+      ],
       "interpretes": [
         "Deutsche Radio Philharmonie"
       ],
@@ -20552,9 +21186,11 @@
       "id": "etonnant-gustav-holst",
       "titre": "Etonnant Gustav Holst!",
       "titre_critique": "Etonnant Gustav Holst!",
-      "compositeurs": [],
+      "compositeurs": [
+        "Gustav Holst"
+      ],
       "interpretes": [
-        "Holst"
+        "Ensemble Arabesques"
       ],
       "label": "Farao Classics",
       "date_critique": "2017-05-20",
@@ -20572,10 +21208,12 @@
       "id": "un-monument",
       "titre": "Un monument",
       "titre_critique": "Un monument",
-      "compositeurs": [],
+      "compositeurs": [
+        "Gustav Mahler"
+      ],
       "interpretes": [
-        "Profil",
-        "Sanderling"
+        "Orchestre symphonique de la NDR",
+        "Kurt Sanderling"
       ],
       "label": "Profil",
       "date_critique": "2017-05-20",
@@ -20593,10 +21231,20 @@
       "id": "lorgue-de-la-philharmonie-de-paris-un-orchestre-de-couleurs",
       "titre": "L’orgue de la Philharmonie de Paris : un orchestre de couleurs",
       "titre_critique": "L’orgue de la Philharmonie de Paris : un orchestre de couleurs",
-      "compositeurs": [],
+      "compositeurs": [
+        "Aram Khatchaturian",
+        "Manuel de Falla",
+        "Felix Mendelssohn",
+        "Johann Sebastian Bach",
+        "Franz Liszt",
+        "Richard Wagner",
+        "Frédéric Chopin",
+        "Nikolaï Rimsky-Korsakov",
+        "Claude Debussy",
+        "Gabriel Fauré"
+      ],
       "interpretes": [
-        "Olivier Latry",
-        "Transcription"
+        "Olivier Latry"
       ],
       "label": "Erato",
       "date_critique": "2017-05-11",
@@ -20614,7 +21262,12 @@
       "id": "hommage-a-langlaise-a-louis-fremaux",
       "titre": "Hommage à l’anglaise à Louis Frémaux.",
       "titre_critique": "Hommage à l’anglaise à Louis Frémaux.",
-      "compositeurs": [],
+      "compositeurs": [
+        "Hector Berlioz",
+        "Jules Massenet",
+        "Georges Bizet",
+        "Édouard Lalo"
+      ],
       "interpretes": [],
       "label": "Warner Classics",
       "date_critique": "2017-05-02",
@@ -20636,8 +21289,8 @@
         "Einsamkeit Robert Schumann"
       ],
       "interpretes": [
-        "Markus Hinterhäuser",
-        "Matthias Goerne"
+        "Matthias Goerne",
+        "Markus Hinterhäuser"
       ],
       "label": "Harmonia Mundi",
       "date_critique": "2017-04-28",
@@ -20655,9 +21308,14 @@
       "id": "szymon-nehring-un-pianiste-a-suivre",
       "titre": "Szymon Nehring, un pianiste à suivre !",
       "titre_critique": "Szymon Nehring, un pianiste à suivre !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Frédéric Chopin"
+      ],
       "interpretes": [
-        "Krzysztof Penderecki"
+        "Szymon Nehring",
+        "Sinfonietta Cracovia",
+        "Krzysztof Penderecki",
+        "Jurek Dybal"
       ],
       "label": "Dux",
       "date_critique": "2017-04-09",
@@ -20675,11 +21333,16 @@
       "id": "mendelssohn-de-17-a-33-ans",
       "titre": "Mendelssohn, de 17 à 33 ans",
       "titre_critique": "Mendelssohn, de 17 à 33 ans",
-      "compositeurs": [],
+      "compositeurs": [
+        "Felix Mendelssohn"
+      ],
       "interpretes": [
-        "John Eliot Gardiner",
         "London Symphony Orchestra",
-        "LSO Live"
+        "Sir John Eliot Gardiner",
+        "Ceri-Lyn Cissone",
+        "Alexander Knox",
+        "Frankie Wakefield",
+        "Monteverdi Choir"
       ],
       "label": "LSO Live",
       "date_critique": "2017-04-04",
@@ -20703,7 +21366,11 @@
         "John Cage",
         "Morton Feldman"
       ],
-      "interpretes": [],
+      "interpretes": [
+        "Jérôme Comte",
+        "Jens McManama",
+        "Matthias Pintscher"
+      ],
       "label": "Alpha Classics",
       "date_critique": "2017-04-03",
       "critique_url": "https://www.crescendo-magazine.be/lensemble-intercontemporain-les-40-ans-dun-eternel-jeune-homme/",
@@ -20720,8 +21387,13 @@
       "id": "mille-et-une-voix",
       "titre": "Mille et une voix",
       "titre_critique": "Mille et une voix",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Heinrich Ignaz Franz Biber"
+      ],
+      "interpretes": [
+        "Solistes des St. Florianer Sängerknaben",
+        "Ars Antiqua Austria"
+      ],
       "label": "Accent",
       "date_critique": "2017-04-03",
       "critique_url": "https://www.crescendo-magazine.be/mille-et-une-voix/",
@@ -20738,7 +21410,10 @@
       "id": "elegance-et-intelligence-un-brillant-jalon-dans-lexploration-de-dietrich-buxtehude",
       "titre": "Elégance et intelligence: un brillant jalon dans l'exploration de Dietrich Buxtehude",
       "titre_critique": "Elégance et intelligence: un brillant jalon dans l'exploration de Dietrich Buxtehude",
-      "compositeurs": [],
+      "compositeurs": [
+        "Dietrich Buxtehude",
+        "Dietrich Becker"
+      ],
       "interpretes": [
         "Bolton",
         "La Rêveuse"
@@ -20759,12 +21434,14 @@
       "id": "le-chant-de-la-terre",
       "titre": "Le Chant de la Terre",
       "titre_critique": "Le Chant de la Terre",
-      "compositeurs": [],
+      "compositeurs": [
+        "Gustav Mahler"
+      ],
       "interpretes": [
         "Bamberger Symphoniker",
         "Jonathan Nott",
-        "Stephen Gadd",
-        "Tudor"
+        "Roberto Sacca",
+        "Stephen Gadd"
       ],
       "label": "Tudor",
       "date_critique": "2017-03-27",
@@ -20784,12 +21461,8 @@
       "titre_critique": "Un collier de perles rares",
       "compositeurs": [],
       "interpretes": [
-        "Catalani",
-        "Chailly",
-        "Giordano",
-        "Leoncavallo",
-        "Ponchielli",
-        "Puccini"
+        "Filarmonia della Scala",
+        "Riccardo Chailly"
       ],
       "label": "Decca",
       "date_critique": "2017-03-23",
@@ -20807,13 +21480,19 @@
       "id": "la-revelation-moderne-du-dernier-grand-chef-doeuvre-acheve-de-mozart",
       "titre": "La révélation moderne du dernier grand chef-d'oeuvre achevé de Mozart",
       "titre_critique": "La révélation moderne du dernier grand chef-d'oeuvre achevé de Mozart",
-      "compositeurs": [],
+      "compositeurs": [
+        "Wolfgang Amadeus Mozart"
+      ],
       "interpretes": [
-        "Boulianne",
-        "Fuchs",
-        "Gauvin",
-        "Rhorer",
-        "Streit"
+        "Kurt Streit",
+        "Karina Gauvin",
+        "Julie Fuchs",
+        "Kate Lindsey",
+        "Julie Boulianne",
+        "Robert Gleadow",
+        "Ensemble Aedes",
+        "Mathieu Romano",
+        "Jérémie Rhorer"
       ],
       "label": "Alpha Classics",
       "date_critique": "2017-03-23",
@@ -20860,7 +21539,9 @@
       ],
       "interpretes": [
         "Leningrad Philharmonic Orchestra",
-        "Yevgeny Mravinsky"
+        "Yevgeny Mravinsky",
+        "Boris Trizno",
+        "Elena Sinitzyna"
       ],
       "label": "Hänssler",
       "date_critique": "2017-03-09",
@@ -20878,8 +21559,12 @@
       "id": "dans-lintimite-de-chostakovitch",
       "titre": "Dans l'intimité de Chostakovitch",
       "titre_critique": "Dans l'intimité de Chostakovitch",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Dimitri Chostakovitch"
+      ],
+      "interpretes": [
+        "Quatuor Brodsky"
+      ],
       "label": "Chandos",
       "date_critique": "2017-02-20",
       "critique_url": "https://www.crescendo-magazine.be/dans-lintimite-de-chostakovitch/",
@@ -20896,8 +21581,12 @@
       "id": "ex-voto-pianistique",
       "titre": "Ex-voto pianistique",
       "titre_critique": "Ex-voto pianistique",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Olivier Messiaen"
+      ],
+      "interpretes": [
+        "Jean-Luc Ayroles"
+      ],
       "label": "Calliope",
       "date_critique": "2017-02-20",
       "critique_url": "https://www.crescendo-magazine.be/ex-voto-pianistique/",
@@ -20914,10 +21603,13 @@
       "id": "lelegance-de-laventurier",
       "titre": "L'élégance de l'aventurier",
       "titre_critique": "L'élégance de l'aventurier",
-      "compositeurs": [],
+      "compositeurs": [
+        "Bellerofonte Castaldi"
+      ],
       "interpretes": [
-        "Dumestre",
-        "Le Poème Harmonique"
+        "Guillemette Laurens",
+        "Le Poème Harmonique",
+        "Vincent Dumestre"
       ],
       "label": "Alpha Classics",
       "date_critique": "2017-02-12",
@@ -20935,10 +21627,11 @@
       "id": "beatrice-berrut-magnifie-liszt",
       "titre": "Béatrice Berrut magnifie Liszt",
       "titre_critique": "Béatrice Berrut magnifie Liszt ",
-      "compositeurs": [],
-      "interpretes": [
-        "Beatrice Berrut",
+      "compositeurs": [
         "Franz Liszt"
+      ],
+      "interpretes": [
+        "Béatrice Berrut"
       ],
       "label": "Aparté",
       "date_critique": "2017-02-10",
@@ -20956,9 +21649,12 @@
       "id": "du-grand-orchestre",
       "titre": "Du grand orchestre !",
       "titre_critique": "Du grand orchestre !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Pyotr Ilyich Tchaikovsky"
+      ],
       "interpretes": [
-        "Gergiev"
+        "Mariinsky Orchestra",
+        "Valery Gergiev"
       ],
       "label": "Mariinsky",
       "date_critique": "2017-02-10",
@@ -20996,13 +21692,22 @@
       "id": "le-premier-opera-de-mondonville-savere-deja-un-chef-doeuvre",
       "titre": "Le premier opéra de Mondonville s'avère déjà un chef-d'oeuvre",
       "titre_critique": "Le premier opéra de Mondonville s'avère déjà un chef-d'oeuvre",
-      "compositeurs": [],
+      "compositeurs": [
+        "Jean-Joseph Cassanéa de Mondonville"
+      ],
       "interpretes": [
-        "Buet",
-        "Santon-Jeffery",
-        "Sargsyan",
-        "Van Mechelen",
-        "Vashegyi"
+        "Katherine Watson",
+        "Reinoud Van Mechelen",
+        "Thomas Dolié",
+        "Chantal Santon-Jeffery",
+        "Alain Buet",
+        "Blandine Folio Peres",
+        "Rachel Redmond",
+        "Artavazd Sargsyan",
+        "Marton Komaromi",
+        "Purcell Choir",
+        "Orfeo Orchestra",
+        "György Vashegyi"
       ],
       "label": "Glossa",
       "date_critique": "2017-01-28",
@@ -21020,7 +21725,9 @@
       "id": "epicurisme",
       "titre": "Épicurisme",
       "titre_critique": "Épicurisme",
-      "compositeurs": [],
+      "compositeurs": [
+        "Richard Strauss"
+      ],
       "interpretes": [
         "La Vie d’un héros–Macbeth Frankfurt Radio Symphony"
       ],
@@ -21040,7 +21747,9 @@
       "id": "verve-shakespearienne-et-tempete-celtique",
       "titre": "Verve shakespearienne et tempête celtique",
       "titre_critique": "Verve shakespearienne et tempête celtique",
-      "compositeurs": [],
+      "compositeurs": [
+        "Gustav Holst"
+      ],
       "interpretes": [
         "AT THE Boar'S Head",
         "Eric Barry",
@@ -21076,8 +21785,11 @@
       "id": "ces-odes-a-la-joie-de-connesson-qui-illuminent-la-creation-contemporaine",
       "titre": "Ces odes à la joie de Connesson qui illuminent la création contemporaine",
       "titre_critique": "Ces odes à la joie de Connesson qui illuminent la création contemporaine",
-      "compositeurs": [],
+      "compositeurs": [
+        "Guillaume Connesson"
+      ],
       "interpretes": [
+        "Mathieu Dufour",
         "Brussels Philharmonic",
         "Stéphane Denève"
       ],
@@ -21099,16 +21811,20 @@
       "titre_critique": "Une formidable anthologie puisée parmi les gemmes des catalogues Alpha et Zig Zag Territoires",
       "compositeurs": [],
       "interpretes": [
-        "Campra",
+        "Capriccio Stravagante",
+        "Skip Sempe",
+        "Le Poème Harmonique",
+        "Vincent Dumestre",
+        "Café Zimmermann",
         "Céline Frisch",
-        "Champion de Chambonnières",
-        "Charpentier",
-        "Dauce",
-        "Dumestre",
-        "Lambert",
-        "Le Roux",
-        "Marin Marais",
-        "Skip Sempé"
+        "Choeur Capella Cracoviensis",
+        "Jan Tomasz Adamus",
+        "Ensemble Pierre Robert",
+        "Frédéric Desenclos",
+        "Ensemble Correspondances",
+        "Sébastien Dauce",
+        "Il Seminario Musicale",
+        "Gérard Lesne"
       ],
       "label": "Alpha Classics",
       "date_critique": "2017-01-23",
@@ -21159,8 +21875,12 @@
       "id": "piano-de-lespagnol-manuel-de-falla-revele-francais-wilhem-latchoumia",
       "titre": "Le piano de l'espagnol Manuel de Falla révélé par le français Wilhem Latchoumia",
       "titre_critique": "Le piano de l'espagnol Manuel de Falla révélé par le français Wilhem Latchoumia",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Manuel de Falla"
+      ],
+      "interpretes": [
+        "Wilhem Latchoumia"
+      ],
       "label": "La Dolce Volta",
       "date_critique": "2017-01-23",
       "critique_url": "https://www.crescendo-magazine.be/piano-de-lespagnol-manuel-de-falla-revele-francais-wilhem-latchoumia/",
@@ -21177,8 +21897,12 @@
       "id": "une-decouverte-tant-de-loeuvre-que-de-linterprete",
       "titre": "Une découverte, tant de l'oeuvre que de l'interprète",
       "titre_critique": "Une découverte, tant de l'oeuvre que de l'interprète",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Sergei Lyapounov"
+      ],
+      "interpretes": [
+        "Florian Noack"
+      ],
       "label": "RCA",
       "date_critique": "2017-01-16",
       "critique_url": "https://www.crescendo-magazine.be/une-decouverte-tant-de-loeuvre-que-de-linterprete/",
@@ -21196,7 +21920,11 @@
       "titre": "Nuits d’ivresse",
       "titre_critique": "Nuits d’ivresse",
       "compositeurs": [],
-      "interpretes": [],
+      "interpretes": [
+        "Det Norske Solistkor",
+        "Oslo Sinfonietta",
+        "Grete Pedersen"
+      ],
       "label": "BIS Records",
       "date_critique": "2017-01-10",
       "critique_url": "https://www.crescendo-magazine.be/nuits-divresse/",
@@ -21215,10 +21943,11 @@
       "titre_critique": "Bienfaisante beauté",
       "compositeurs": [],
       "interpretes": [
-        "Frieder Bernius",
         "Kammerchor Stuttgart",
-        "Schein",
-        "Schwemmer"
+        "Frieder Bernius",
+        "Athesinus Consort Berlin",
+        "Klaus-Martin Bresgott",
+        "Detlef Bratschke"
       ],
       "label": "Carus",
       "date_critique": "2017-01-10",
@@ -21236,11 +21965,14 @@
       "id": "ysaye-sur-la-corde-sensible",
       "titre": "Ysaÿe sur la corde sensible",
       "titre_critique": "Ysaÿe sur la corde sensible",
-      "compositeurs": [],
+      "compositeurs": [
+        "Eugène Ysaÿe"
+      ],
       "interpretes": [
         "Amaury Coeytaux",
-        "Berceuse",
-        "Musique en Wallonie"
+        "Sveltin Roussev",
+        "Orchestre Philharmonique Royal de Liège",
+        "Jean-Jacques Kantorow"
       ],
       "label": "Musique en Wallonie",
       "date_critique": "2017-01-10",
@@ -21258,8 +21990,12 @@
       "id": "aux-quatre-coins-du-monde",
       "titre": "Aux quatre coins du monde",
       "titre_critique": "Aux quatre coins du monde",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Mauricio Kagel"
+      ],
+      "interpretes": [
+        "Ensemble Aleph"
+      ],
       "label": "Evidence",
       "date_critique": "2017-01-04",
       "critique_url": "https://www.crescendo-magazine.be/aux-quatre-coins-du-monde/",
@@ -21276,9 +22012,13 @@
       "id": "la-magie-eblouissante-de-la-musique-de-zelenka",
       "titre": "La magie éblouissante de la musique de Zelenka",
       "titre_critique": "La magie éblouissante de la musique de Zelenka",
-      "compositeurs": [],
+      "compositeurs": [
+        "Jan Dismas Zelenka"
+      ],
       "interpretes": [
-        "Zelenka"
+        "Collegium 1704",
+        "Collegium Vocale 1704",
+        "Vaclav Luks"
       ],
       "label": "Accent",
       "date_critique": "2016-12-30",
@@ -21296,13 +22036,25 @@
       "id": "bostridge-et-pappano-toujours-au-sommet",
       "titre": "Bostridge et Pappano toujours au sommet !",
       "titre_critique": "Bostridge et Pappano toujours au sommet ! ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Gerald Finzi",
+        "William Byrd",
+        "Thomas Morley",
+        "John Wilson",
+        "Robert Johnson",
+        "Franz Schubert",
+        "Joseph Haydn",
+        "Roger Quilter",
+        "Ivor Gurney",
+        "Peter Warlock"
+      ],
       "interpretes": [
-        "Adam Walker",
+        "Ian Bostridge",
         "Antonio Pappano",
         "Elizabeth Kenny",
-        "Lawrence Power",
-        "Michael Collins"
+        "Adam Walker",
+        "Michael Collins",
+        "Lawrence Power"
       ],
       "label": "Warner Classics",
       "date_critique": "2016-12-26",
@@ -21320,8 +22072,14 @@
       "id": "22671",
       "titre": "L'Aufbruch de Carl Philipp Emanuel",
       "titre_critique": "L'Aufbruch de Carl Philipp Emanuel",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Carl Philipp Emanuel Bach"
+      ],
+      "interpretes": [
+        "Emmanuel Pahud",
+        "Kammerakademie Potsdam",
+        "Trevor Pinnock"
+      ],
       "label": "Warner Classics",
       "date_critique": "2016-12-24",
       "critique_url": "https://www.crescendo-magazine.be/22671/",
@@ -21338,9 +22096,11 @@
       "id": "la-resurrection-dun-inestimable-tresor",
       "titre": "La résurrection d'un inestimable trésor",
       "titre_critique": "La résurrection d'un inestimable trésor",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ludwig van Beethoven"
+      ],
       "interpretes": [
-        "Pavane Records"
+        "Eduardo del Pueyo"
       ],
       "label": "Pavane",
       "date_critique": "2016-12-21",
@@ -21358,7 +22118,11 @@
       "id": "rencontres-au-sommet-argerich-et-perlman-au-zenith-de-leur-art",
       "titre": "Rencontres au sommet... Argerich et Perlman au zénith de leur art",
       "titre_critique": "Rencontres au sommet... Argerich et Perlman au zénith de leur art",
-      "compositeurs": [],
+      "compositeurs": [
+        "Robert Schumann",
+        "Johannes Brahms",
+        "Jean-Sébastien Bach"
+      ],
       "interpretes": [
         "Argerich"
       ],
@@ -21378,9 +22142,11 @@
       "id": "le-bach-impressionnant-de-johanna-martzy",
       "titre": "Le Bach impressionnant de Johanna Martzy",
       "titre_critique": "Le Bach impressionnant de Johanna Martzy ",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johan Sebatian Bach"
+      ],
       "interpretes": [
-        "Profil Hänssler"
+        "Johanna Martzy"
       ],
       "label": "Hänssler",
       "date_critique": "2016-12-07",
@@ -21398,8 +22164,12 @@
       "id": "pascal-amoyel-dans-les-polonaises-de-chopin",
       "titre": "Pascal Amoyel dans les Polonaises de Chopin",
       "titre_critique": "Pascal Amoyel dans les Polonaises de Chopin",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Frédéric Chopin"
+      ],
+      "interpretes": [
+        "Pascal Amoyel"
+      ],
       "label": "La Dolce Volta",
       "date_critique": "2016-12-06",
       "critique_url": "https://www.crescendo-magazine.be/pascal-amoyel-dans-les-polonaises-de-chopin/",
@@ -21416,8 +22186,12 @@
       "id": "un-coeur-grand-comme-ca-fazil-say-dans-mozart",
       "titre": "Un coeur grand comme ça: Fazil Say dans Mozart",
       "titre_critique": "Un coeur grand comme ça: Fazil Say dans Mozart",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Wolfgang Amadeus Mozart"
+      ],
+      "interpretes": [
+        "Fazil Say"
+      ],
       "label": "Warner Classics",
       "date_critique": "2016-11-29",
       "critique_url": "https://www.crescendo-magazine.be/un-coeur-grand-comme-ca-fazil-say-dans-mozart/",
@@ -21434,7 +22208,9 @@
       "id": "la-poesie-de-schumann-par-philippe-bianconi",
       "titre": "La poésie de Schumann par Philippe Bianconi",
       "titre_critique": "La poésie de Schumann par Philippe Bianconi",
-      "compositeurs": [],
+      "compositeurs": [
+        "Robert Schumann"
+      ],
       "interpretes": [
         "Philippe Bianconi"
       ],
@@ -21454,10 +22230,15 @@
       "id": "resound-beethoven-volume-3",
       "titre": "Resound Beethoven : Volume 3",
       "titre_critique": "Resound Beethoven : Volume 3",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ludwig van Beethoven"
+      ],
       "interpretes": [
-        "Martin Haselböck",
-        "Orchester Wiener Akademie"
+        "Herbert Föttinger",
+        "John Malkovich",
+        "Bernarda Bobro",
+        "Orchester Wiener Akademie",
+        "Martin Haselböck"
       ],
       "label": "Alpha Classics",
       "date_critique": "2016-11-16",
@@ -21475,9 +22256,13 @@
       "id": "alisa-weilerstein-epoustouflante",
       "titre": "Alisa Weilerstein époustouflante",
       "titre_critique": "Alisa Weilerstein époustouflante",
-      "compositeurs": [],
+      "compositeurs": [
+        "Dimiti Chostakovitch"
+      ],
       "interpretes": [
-        "Weilerstein"
+        "Alisa Weilerstein",
+        "Symphonieorchester des Bayerrischen Rundfunks",
+        "Pablo Heras-Casado"
       ],
       "label": "Decca",
       "date_critique": "2016-11-14",
@@ -21495,8 +22280,13 @@
       "id": "une-musique-sur-un-petit-nuage-lunivers-magique-de-johann-pachelbel",
       "titre": "Une musique sur un petit nuage: l'univers magique de Johann Pachelbel",
       "titre_critique": "Une musique sur un petit nuage: l'univers magique de Johann Pachelbel",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Johann Pachelbel"
+      ],
+      "interpretes": [
+        "Hans Jörg Hamel",
+        "Gli Incogniti"
+      ],
       "label": "Harmonia Mundi",
       "date_critique": "2016-11-12",
       "critique_url": "https://www.crescendo-magazine.be/une-musique-sur-un-petit-nuage-lunivers-magique-de-johann-pachelbel/",
@@ -21513,11 +22303,13 @@
       "id": "retrouvailles-avec-brahms",
       "titre": "Retrouvailles avec Brahms",
       "titre_critique": "Retrouvailles avec Brahms",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johannes Brahms"
+      ],
       "interpretes": [
-        "Christian Thielemann",
         "Maurizio Pollini",
-        "Staatskapelle Dresden"
+        "Staatskapelle Dresden",
+        "Christian Thielemann"
       ],
       "label": "Deutsche Grammophon",
       "date_critique": "2016-11-06",
@@ -21535,10 +22327,12 @@
       "id": "du-pur-debussy",
       "titre": "Du pur Debussy",
       "titre_critique": "Du pur Debussy",
-      "compositeurs": [],
+      "compositeurs": [
+        "Claude Debussy"
+      ],
       "interpretes": [
-        "Images",
-        "Tilson Thomas"
+        "Orchestre symphonique de San Francisco",
+        "Michael Tilson Thomas"
       ],
       "label": "SFS Media",
       "date_critique": "2016-10-29",
@@ -21556,7 +22350,9 @@
       "id": "un-label-tres-soigne",
       "titre": "Un label très soigné",
       "titre_critique": "Un label très soigné",
-      "compositeurs": [],
+      "compositeurs": [
+        "Claude Vivier"
+      ],
       "interpretes": [
         "Kopernikus Svea Schildknecht",
         "Dorothea Winkel",
@@ -21584,10 +22380,14 @@
       "id": "messes-des-morts-a-vienne",
       "titre": "Messes des morts à Vienne",
       "titre_critique": "Messes des morts à Vienne",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johann Caspar Kerll",
+        "Johann Joseph Fux"
+      ],
       "interpretes": [
-        "Joubert-Caillet",
-        "L'Acheron"
+        "Vox Luminis",
+        "Ensemble L'Achéron",
+        "Lionel Meunier"
       ],
       "label": "Ricercar",
       "date_critique": "2016-10-27",
@@ -21605,9 +22405,12 @@
       "id": "frederick-haas-a-lassaut-de-scarlatti-ames-sensibles-sabstenir",
       "titre": "Frédérick Haas à l'assaut de Scarlatti: âmes sensibles s'abstenir!",
       "titre_critique": "Frédérick Haas à l'assaut de Scarlatti: âmes sensibles s'abstenir!",
-      "compositeurs": [],
+      "compositeurs": [
+        "Domenico Scarlatti",
+        "Padre Antonio Soler"
+      ],
       "interpretes": [
-        "Haas"
+        "Frédérick Haas"
       ],
       "label": "Hitasura",
       "date_critique": "2016-10-27",
@@ -21625,8 +22428,12 @@
       "id": "de-grandes-petites-choses",
       "titre": "De grandes petites choses",
       "titre_critique": "De grandes petites choses",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Ludwig van Beethoven"
+      ],
+      "interpretes": [
+        "Jean-Claude Henriot"
+      ],
       "label": "Dux",
       "date_critique": "2016-10-17",
       "critique_url": "https://www.crescendo-magazine.be/de-grandes-petites-choses/",
@@ -21643,8 +22450,13 @@
       "id": "un-brahms-bouleversant-par-le-duo-goerneeschenbach",
       "titre": "Un Brahms bouleversant par le duo Goerne/Eschenbach",
       "titre_critique": "Un Brahms bouleversant par le duo Goerne/Eschenbach",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Johannes Brahms"
+      ],
+      "interpretes": [
+        "Matthias Goerne",
+        "Christoph Eschenbach"
+      ],
       "label": "Harmonia Mundi",
       "date_critique": "2016-10-11",
       "critique_url": "https://www.crescendo-magazine.be/un-brahms-bouleversant-par-le-duo-goerneeschenbach/",
@@ -21661,9 +22473,13 @@
       "id": "exaltation-symphonique-avec-antonio-pappano-a-rome",
       "titre": "Exaltation symphonique avec Antonio Pappano à Rome",
       "titre_critique": "Exaltation symphonique avec Antonio Pappano à Rome",
-      "compositeurs": [],
+      "compositeurs": [
+        "Edward Elgar",
+        "Robert Schumann"
+      ],
       "interpretes": [
-        "Pappano"
+        "Orchestra dell’Accademia Nazionale di Santa Cecilia",
+        "Antonio Pappano"
       ],
       "label": "ICA Classics",
       "date_critique": "2016-10-11",
@@ -21681,8 +22497,13 @@
       "id": "une-revelation",
       "titre": "Une révélation !",
       "titre_critique": "Une révélation !",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Ludwig van Beethoven",
+        "Franz Liszt"
+      ],
+      "interpretes": [
+        "Sophie Pacini"
+      ],
       "label": "Warner Classics",
       "date_critique": "2016-09-22",
       "critique_url": "https://www.crescendo-magazine.be/une-revelation/",
@@ -21707,7 +22528,11 @@
         "Richard Strauss"
       ],
       "interpretes": [
-        "Von Weber"
+        "Kai Vogler",
+        "Peter Bruns",
+        "Staatskapelle de Dresde",
+        "Peter Ruzicka",
+        "Giuseppe Sinopoli"
       ],
       "label": "Hänssler",
       "date_critique": "2016-09-18",
@@ -21725,10 +22550,12 @@
       "id": "un-cd-aussi-important-que-beau",
       "titre": "Un CD aussi important que beau !",
       "titre_critique": "Un CD aussi important que beau !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Henry Du Mont"
+      ],
       "interpretes": [
         "Ensemble Correspondances",
-        "Sébastien Daucé"
+        "Sébastien Dauce"
       ],
       "label": "Harmonia Mundi",
       "date_critique": "2016-09-05",
@@ -21746,7 +22573,9 @@
       "id": "les-variations-stravinski",
       "titre": "Les variations Stravinski",
       "titre_critique": "Les variations Stravinski",
-      "compositeurs": [],
+      "compositeurs": [
+        "Igor Stravinski"
+      ],
       "interpretes": [
         "Petrouchka Sinfonieorchester Basel",
         "Dennis Russell Davies"
@@ -21767,15 +22596,19 @@
       "id": "comment-defendre-a-la-perfection-un-opera-meconnu-dun-grand-maitre",
       "titre": "Comment défendre à la perfection un opéra méconnu d'un grand maître",
       "titre_critique": "Comment défendre à la perfection un opéra méconnu d'un grand maître",
-      "compositeurs": [],
+      "compositeurs": [
+        "Charles Gounod"
+      ],
       "interpretes": [
-        "Andrew Foster-Williams",
-        "Charles Gounod",
-        "Marie Lenormand",
-        "Mathias Vidal",
-        "Tassis Christoyannis",
-        "Ulf Schirmer",
-        "Véronique Gens"
+        "M. Vidal",
+        "V. Gens",
+        "T. Christoyannis",
+        "A. Foster-Williams",
+        "A. Heyboer",
+        "N. Nahoun",
+        "M. Lenormand",
+        "Münchner Rundfunkorchester",
+        "Ulf Schirmer"
       ],
       "label": "Arion",
       "date_critique": "2016-08-21",
@@ -21800,7 +22633,7 @@
         "Leonskaja",
         "Richter"
       ],
-      "label": null,
+      "label": "eaSonus",
       "date_critique": "2016-08-11",
       "critique_url": "https://www.crescendo-magazine.be/lintime-rencontre-dune-pianiste-et-dun-compositeur/",
       "millesime_annee": null,
@@ -21816,9 +22649,20 @@
       "id": "hommage-a-la-grande-martha",
       "titre": "Hommage à la grande Martha",
       "titre_critique": "Hommage à la grande Martha",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johannes Brahms",
+        "Robert Schumann",
+        "Franz Schubert",
+        "Joaquin Turina",
+        "Béla Bartók",
+        "Claude Debussy",
+        "Luis Bacalov",
+        "Francis Poulenc",
+        "Philip Glass",
+        "Alberto Ginastera"
+      ],
       "interpretes": [],
-      "label": null,
+      "label": "Warner Classics",
       "date_critique": "2016-07-29",
       "critique_url": "https://www.crescendo-magazine.be/hommage-a-la-grande-martha/",
       "millesime_annee": null,
@@ -21834,9 +22678,14 @@
       "id": "le-quatuor-ebene-renouvelle-linterpretation-du-quintette-de-schubert",
       "titre": "Le Quatuor Ebène renouvelle l’interprétation du Quintette de Schubert",
       "titre_critique": "Le Quatuor Ebène renouvelle l’interprétation du Quintette de Schubert",
-      "compositeurs": [],
+      "compositeurs": [
+        "Franz Schubert"
+      ],
       "interpretes": [
-        "Quatuor Ebène."
+        "Quatuor Ebène",
+        "Gautier Capuçon",
+        "Matthias Goerne",
+        "Laurène Durantel"
       ],
       "label": "Dux",
       "date_critique": "2016-07-26",
@@ -21854,7 +22703,12 @@
       "id": "la-clarinette-sublimee-par-jorg-widmann",
       "titre": "La clarinette sublimée par Jörg Widmann",
       "titre_critique": "La clarinette sublimée par Jörg Widmann",
-      "compositeurs": [],
+      "compositeurs": [
+        "Wolfgang Amadeus Mozart",
+        "Jörg Widmann",
+        "Drei Schattentänze",
+        "Carl Maria von Weber"
+      ],
       "interpretes": [
         "Deutsches Symphonie-Orchester Berlin",
         "Jörg Widmann"
@@ -21875,7 +22729,9 @@
       "id": "mirror-la-stabilite-des-plaines-destonie",
       "titre": "Mirror : La stabilité des plaines d’Estonie",
       "titre_critique": "Mirror : La stabilité des plaines d’Estonie",
-      "compositeurs": [],
+      "compositeurs": [
+        "Tõnu Kõrvits"
+      ],
       "interpretes": [
         "Anja Lechner",
         "Tallin Chamber Orchestra",
@@ -21899,8 +22755,12 @@
       "id": "a-la-decouverte-de-benjamin-godard-avec-eliane-reyes",
       "titre": "- Au matin op. 83",
       "titre_critique": "A la découverte de Benjamin Godard avec Eliane Reyes",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Benjamin Godard"
+      ],
+      "interpretes": [
+        "Eliane Reyes"
+      ],
       "label": "Grand Piano",
       "date_critique": "2016-06-21",
       "critique_url": "https://www.crescendo-magazine.be/a-la-decouverte-de-benjamin-godard-avec-eliane-reyes/",
@@ -21919,7 +22779,9 @@
       "titre_critique": "L'oreille de Léon XV",
       "compositeurs": [],
       "interpretes": [
-        "La Morra"
+        "Ensemble La Morra",
+        "Corina Marti",
+        "Michal Gondko"
       ],
       "label": "Ramée",
       "date_critique": "2016-06-18",
@@ -21937,11 +22799,17 @@
       "id": "vittorio-forte-au-sommet-de-son-art",
       "titre": "Vittorio Forte au sommet de son art",
       "titre_critique": "Vittorio Forte au sommet de son art",
-      "compositeurs": [],
-      "interpretes": [
-        "Earl Wild",
+      "compositeurs": [
         "Franz Liszt",
-        "Lyrinx",
+        "Franz Schubert",
+        "Felix Mendelssohn",
+        "Frédéric Chopin",
+        "Robert Schumann",
+        "Earl Wild",
+        "Sergeï Rachmaninoff",
+        "George Gershwin"
+      ],
+      "interpretes": [
         "Vittorio Forte"
       ],
       "label": "Lyrinx",
@@ -21960,8 +22828,12 @@
       "id": "le-brahms-project-de-francois-frederic-guy",
       "titre": "Le Brahms Project de François-Frédéric Guy",
       "titre_critique": "Le Brahms Project de François-Frédéric Guy",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Johannes Brahms"
+      ],
+      "interpretes": [
+        "François-Frédéric Guy"
+      ],
       "label": "Evidence",
       "date_critique": "2016-06-07",
       "critique_url": "https://www.crescendo-magazine.be/le-brahms-project-de-francois-frederic-guy/",
@@ -21978,12 +22850,18 @@
       "id": "pour-la-plus-grande-gloire-de-mondonville",
       "titre": "Pour la plus grande gloire de Mondonville",
       "titre_critique": "Pour la plus grande gloire de Mondonville",
-      "compositeurs": [],
+      "compositeurs": [
+        "Jean-Joseph Cassanéa de Mondonville"
+      ],
       "interpretes": [
-        "Buet",
-        "Thompson",
-        "Vashegyi",
-        "Vidal"
+        "Chantal Santon-Jeffery",
+        "Daniela Skorka",
+        "Mathias Vidal",
+        "Jeffrey Thompson",
+        "Alain Buet",
+        "Purcell Choir",
+        "Orfeo Orchestra",
+        "György Vashegyi"
       ],
       "label": "Audite",
       "date_critique": "2016-06-07",
@@ -22001,9 +22879,18 @@
       "id": "tout-le-genie-de-rameau-servi-avec-excellence",
       "titre": "Tout le génie de Rameau servi avec excellence",
       "titre_critique": "Tout le génie de Rameau servi avec excellence",
-      "compositeurs": [],
+      "compositeurs": [
+        "Jean-Philippe Rameau"
+      ],
       "interpretes": [
-        "Dardanus"
+        "Bernard Richter",
+        "Gaëlle Arquez",
+        "Benoît Arnould",
+        "Joao Fernandes",
+        "Alain Buet",
+        "Romain Champion",
+        "Sabine Devieilhe",
+        "Emmanuelle De Negri"
       ],
       "label": "Alpha Classics",
       "date_critique": "2016-06-05",
@@ -22021,7 +22908,10 @@
       "id": "tchaikovskydvorakhoneck-au-disque",
       "titre": "Tchaikovsky/Dvorak/Honeck au disque",
       "titre_critique": "Tchaikovsky/Dvorak/Honeck au disque",
-      "compositeurs": [],
+      "compositeurs": [
+        "Piotr Ilitch Tchaïkovsky",
+        "Antonín Dvořák"
+      ],
       "interpretes": [
         "Rusalka Fantasy Pittsburgh Symphony Orchestra",
         "Manfred Honeck"
@@ -22042,10 +22932,15 @@
       "id": "les-voix-de-ginastera",
       "titre": "Les voix de Ginastera",
       "titre_critique": "Les voix de Ginastera",
-      "compositeurs": [],
+      "compositeurs": [
+        "Alberto Ginastera"
+      ],
       "interpretes": [
-        "Domingo",
-        "Ginastera"
+        "Plácido Domingo",
+        "Ana Maria Martinez",
+        "Virginia Tola",
+        "Santa Barbara Symphony",
+        "Gisèle Ben-Dor"
       ],
       "label": "Warner Classics",
       "date_critique": "2016-05-16",
@@ -22063,7 +22958,9 @@
       "id": "mendelssohn-au-sommet-par-pablo-heras-casado",
       "titre": "Mendelssohn au sommet par Pablo Heras-Casado",
       "titre_critique": "Mendelssohn au sommet par Pablo Heras-Casado",
-      "compositeurs": [],
+      "compositeurs": [
+        "Felix Mendelssohn-Bartholdy"
+      ],
       "interpretes": [
         "Freiburger Barockorchester",
         "Pablo Heras-Casado"
@@ -22084,11 +22981,13 @@
       "id": "bartok-au-sommet-par-papavrami",
       "titre": "Bartók au sommet par Papavrami",
       "titre_critique": "Bartók au sommet par Papavrami",
-      "compositeurs": [],
+      "compositeurs": [
+        "Béla Bartók"
+      ],
       "interpretes": [
-        "Emmanuel Krivine",
+        "Tedi Papavrami",
         "Orchestre Philharmonique du Luxembourg",
-        "Tedi Papavrami"
+        "Emmanuel Krivine"
       ],
       "label": "Alpha Classics",
       "date_critique": "2016-04-04",
@@ -22106,8 +23005,16 @@
       "id": "diptyque-singulier-peut-etre-mais-tres-reussi",
       "titre": "Diptyque singulier peut-être, mais très réussi",
       "titre_critique": "Diptyque singulier peut-être, mais très réussi",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Johannes Brahms",
+        "Béla Bartók"
+      ],
+      "interpretes": [
+        "Janine Jansen",
+        "Orchestra dell'Accademia Nazionale di Santa Cecilia",
+        "London Symphony Orchestra",
+        "Antonio Pappano"
+      ],
       "label": "Decca",
       "date_critique": "2016-03-31",
       "critique_url": "https://www.crescendo-magazine.be/diptyque-singulier-peut-etre-mais-tres-reussi/",
@@ -22126,7 +23033,8 @@
       "titre_critique": "Evgeny Mravinsky en majesté",
       "compositeurs": [],
       "interpretes": [
-        "Richter"
+        "Sviatoslav Richter",
+        "Orchestre Philharmonique de Léningrad"
       ],
       "label": "Profil",
       "date_critique": "2016-03-20",
@@ -22144,9 +23052,14 @@
       "id": "captivante-vilde-frang",
       "titre": "Captivante Vilde Frang !",
       "titre_critique": "Captivante Vilde Frang !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Erich Wolfgang Korngold",
+        "Benjamin Britten"
+      ],
       "interpretes": [
-        "Gaffigan"
+        "Vilde Frang",
+        "Orchestre symphonique de la Radio de Francfort",
+        "James Gaffigan"
       ],
       "label": "Warner Classics",
       "date_critique": "2016-03-15",
@@ -22226,12 +23139,18 @@
       "id": "tilson-thomasaxsan-francisco-symphony-un-plaisir-reciproque",
       "titre": "Tilson Thomas/Ax/San Francisco Symphony : un plaisir réciproque",
       "titre_critique": "Tilson Thomas/Ax/San Francisco Symphony : un plaisir réciproque",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ludwig van Beethoven"
+      ],
       "interpretes": [
-        "Emanuel Ax",
-        "Michael Tilson Thomas",
         "San Francisco Symphony",
-        "SFS Media"
+        "Michael Tilson Thomas",
+        "Emanuel Ax",
+        "Joelle Harvey",
+        "Kelley O’Connor",
+        "William Burden",
+        "San Francisco Symphony Chorus",
+        "Ragnar Bohlin"
       ],
       "label": "SFS Media",
       "date_critique": "2016-03-06",
@@ -22249,11 +23168,20 @@
       "id": "lopera-mal-aime-de-rameau-servi-de-main-de-maitre",
       "titre": "L'opéra mal aimé de Rameau servi de main de maître",
       "titre_critique": "L'opéra mal aimé de Rameau servi de main de maître",
-      "compositeurs": [],
+      "compositeurs": [
+        "Jean-Philippe Rameau"
+      ],
       "interpretes": [
-        "Piau",
-        "Prégardien",
-        "Rousset"
+        "Julian Pregardien",
+        "Sandrine Piau",
+        "Aimery Lefevre",
+        "Benoit Arnould",
+        "Amel Brahim-Djelloul",
+        "Hasnaa Bennani",
+        "Zachary Wilder",
+        "Choeur de Chambre de Namur",
+        "Les Talens Lyriques",
+        "Christophe Rousset"
       ],
       "label": "Aparté",
       "date_critique": "2016-03-06",
@@ -22271,10 +23199,13 @@
       "id": "universelle-beaute",
       "titre": "Universelle beauté",
       "titre_critique": "Universelle beauté",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johann Sebastian Bach",
+        "Marco Gioseppe Peranda"
+      ],
       "interpretes": [
-        "Masaaki Suzuki",
-        "Peranda"
+        "Bach Collegium Japan Choeur et Orchestre",
+        "Masaaki Suzuki"
       ],
       "label": "BIS Records",
       "date_critique": "2016-03-04",
@@ -22294,9 +23225,8 @@
       "titre_critique": "Quand les éléments se déchaînent...",
       "compositeurs": [],
       "interpretes": [
-        "Marais",
-        "Rebel",
-        "Savall"
+        "Le Concert des Nations",
+        "Jordi Savall"
       ],
       "label": "Alia Vox",
       "date_critique": "2016-03-04",
@@ -22314,11 +23244,24 @@
       "id": "la-resurrection-dune-version-majeure-de-lorfeo-de-monteverdi",
       "titre": "La résurrection d'une version majeure de l'Orfeo de Monteverdi",
       "titre_critique": "La résurrection d'une version majeure de l'Orfeo de Monteverdi",
-      "compositeurs": [],
+      "compositeurs": [
+        "Claudio Monteverdi"
+      ],
       "interpretes": [
-        "Alia Vox",
-        "Mingardo",
-        "Savall"
+        "Montserrat Figueras",
+        "Furio Zanasi",
+        "Arianna Savall",
+        "Sara Mingardo",
+        "Cécile van de Sant",
+        "Antonio Abete",
+        "Adriana Fernandez",
+        "Daniele Carnovich",
+        "Fulvio Bettini",
+        "Mercedes Hernandez",
+        "Marilia Vargas",
+        "La Capella Reial de Catalunya",
+        "Le Concert des Nations",
+        "Jordi Savall"
       ],
       "label": "Orfeo",
       "date_critique": "2016-03-02",
@@ -22338,9 +23281,9 @@
       "titre_critique": "Tombée du ciel !",
       "compositeurs": [],
       "interpretes": [
-        "Dmitry Sinkovsky",
-        "Giovanni Antonini",
-        "Julia Lezhneva"
+        "Julia Lezhneva",
+        "Il Giardino Armonico",
+        "Giovanni Antonini"
       ],
       "label": "Decca",
       "date_critique": "2016-02-21",
@@ -22358,9 +23301,14 @@
       "id": "beatrice-rana-elle-a-tout-dune-grande",
       "titre": "Beatrice Rana : elle a tout d’une grande !",
       "titre_critique": "Beatrice Rana : elle a tout d’une grande !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Sergei Prokofiev",
+        "Piotr Ilyich Tchaikovsky"
+      ],
       "interpretes": [
-        "Pappano"
+        "Beatrice Rana",
+        "Orchestra dell’Accademia Nazionale di Santa Cecilia",
+        "Antionio Pappano"
       ],
       "label": "Warner Classics",
       "date_critique": "2016-02-18",
@@ -22384,9 +23332,8 @@
         "Jubel March Jan Ladislav Dussek"
       ],
       "interpretes": [
-        "Martin Haselböck",
         "Orchester Wiener Akademie",
-        "Pleyel"
+        "Martin Haselböck"
       ],
       "label": "Alpha Classics",
       "date_critique": "2016-02-14",
@@ -22404,8 +23351,13 @@
       "id": "comment-ne-pas-rester-emerveille-par-ce-superbe-projet",
       "titre": "Comment ne pas rester émerveillé par ce superbe projet ?",
       "titre_critique": "Comment ne pas rester émerveillé par ce superbe projet ?",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Antonio Vivaldi"
+      ],
+      "interpretes": [
+        "Sergio Azzolini",
+        "L'Onde Armonica"
+      ],
       "label": "Naïve",
       "date_critique": "2016-02-10",
       "critique_url": "https://www.crescendo-magazine.be/comment-ne-pas-rester-emerveille-par-ce-superbe-projet/",
@@ -22443,7 +23395,13 @@
       "compositeurs": [
         "Felix Mendelssohn"
       ],
-      "interpretes": [],
+      "interpretes": [
+        "Swedish Chamber Orchestra",
+        "Thomas Dausgaard",
+        "Swedish Radio Choir",
+        "Camilla Tilling",
+        "Magdalena Risberg"
+      ],
       "label": "BIS Records",
       "date_critique": "2016-02-08",
       "critique_url": "https://www.crescendo-magazine.be/le-mendelssohn-bouillonnant-du-swedish-chamber-orchestra/",
@@ -22460,8 +23418,14 @@
       "id": "dutilleux-aurait-eu-cent-ans",
       "titre": "Dutilleux aurait eu cent ans",
       "titre_critique": "Dutilleux aurait eu cent ans",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Henri Dutilleux"
+      ],
+      "interpretes": [
+        "Vincent Le Texier",
+        "Orchestre national des Pays de la Loire",
+        "Pascal Rophé"
+      ],
       "label": "BIS Records",
       "date_critique": "2016-02-07",
       "critique_url": "https://www.crescendo-magazine.be/dutilleux-aurait-eu-cent-ans/",
@@ -22478,8 +23442,13 @@
       "id": "superbe-integrale-de-loeuvre-pour-violoncelle-et-piano-de-beethoven",
       "titre": "Superbe intégrale de l’oeuvre pour violoncelle et piano de Beethoven",
       "titre_critique": "Superbe intégrale de l’oeuvre pour violoncelle et piano de Beethoven",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Ludwig van Beethoven"
+      ],
+      "interpretes": [
+        "Xavier Phillips",
+        "François-Frédéric Guy"
+      ],
       "label": "Evidence",
       "date_critique": "2016-01-27",
       "critique_url": "https://www.crescendo-magazine.be/superbe-integrale-de-loeuvre-pour-violoncelle-et-piano-de-beethoven/",
@@ -22516,12 +23485,12 @@
       "id": "le-chant-de-la-nuit-phenomene-naturel",
       "titre": "Le Chant de la nuit : « phénomène naturel »",
       "titre_critique": "Le Chant de la nuit : « phénomène naturel »",
-      "compositeurs": [],
+      "compositeurs": [
+        "Gustav Mahler"
+      ],
       "interpretes": [
-        "Accentus Music",
         "Gewandhaus Orchester Leipzig",
-        "Riccardo Chailly",
-        "Richard Wagner"
+        "Riccardo Chailly"
       ],
       "label": "Accentus Music",
       "date_critique": "2016-01-21",
@@ -22539,7 +23508,9 @@
       "id": "retrouvailles-reussies-entre-john-adams-et-le-san-francisco-symphony",
       "titre": "Retrouvailles réussies entre John Adams et le San Francisco Symphony",
       "titre_critique": "Retrouvailles réussies entre John Adams et le San Francisco Symphony",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johan Adams"
+      ],
       "interpretes": [
         "Grand Pianola Music – Absolute Jest San Francisco Symphony",
         "Michael Tilson Thomas – John Adams",
@@ -22584,7 +23555,15 @@
       "titre_critique": "Une nouvelle réussite de René Jacobs",
       "compositeurs": [],
       "interpretes": [
-        "Jacobs"
+        "Marie-Claude Chappuis",
+        "Johannes Weisser",
+        "Gyula Orendt",
+        "Mark Milhofer",
+        "Marcos Fink",
+        "Staatsopernchor Berlin",
+        "Concerto Vocale",
+        "Akademie für Alte Musik Berlin",
+        "René Jacobs"
       ],
       "label": "Harmonia Mundi",
       "date_critique": "2015-12-29",
@@ -22602,9 +23581,12 @@
       "id": "un-digest-de-toute-beaute-de-loeuvre-symphonique-de-rachmaninov",
       "titre": "Un digest de toute beauté de l'oeuvre symphonique de Rachmaninov",
       "titre_critique": "Un digest de toute beauté de l'oeuvre symphonique de Rachmaninov",
-      "compositeurs": [],
+      "compositeurs": [
+        "Sergei Rachmaninov"
+      ],
       "interpretes": [
-        "Järvi"
+        "Orchestre de Paris",
+        "Paavo Järvi"
       ],
       "label": "Erato",
       "date_critique": "2015-12-28",
@@ -22622,12 +23604,20 @@
       "id": "une-aida-pour-notre-epoque",
       "titre": "Une Aida pour notre époque ?",
       "titre_critique": "Une Aida pour notre époque ?",
-      "compositeurs": [],
+      "compositeurs": [
+        "Giuseppe Verdi"
+      ],
       "interpretes": [
-        "Kaufmann",
-        "Pappano",
-        "Schrott.",
-        "Tézier"
+        "A. Harteros",
+        "J. Kaufmann",
+        "E. Semenchuk",
+        "L. Tézier",
+        "E. Schrott",
+        "M. Spotti",
+        "P. Fanale",
+        "E. Buratto",
+        "Choeurs et orchestre de l'Accademia Nazionale di Santa Cecilia",
+        "Antonio Pappano"
       ],
       "label": "Warner Classics",
       "date_critique": "2015-12-18",
@@ -22663,13 +23653,18 @@
       "id": "herculanum-renait-de-ses-cendres",
       "titre": "Herculanum renaît de ses cendres",
       "titre_critique": "Herculanum renaît de ses cendres",
-      "compositeurs": [],
+      "compositeurs": [
+        "Félicien David"
+      ],
       "interpretes": [
-        "Edgaras Montvidas",
-        "Hervé Niquet",
-        "Julien Véronèse",
-        "Karine Deshayes",
-        "Véronique Gens"
+        "V. Gens",
+        "K. Deshayes",
+        "E. Montvidas",
+        "N. Courjal",
+        "J. Véronèse",
+        "Flemish Radio Choir",
+        "Brussels Philharmonic",
+        "Hervé Niquet"
       ],
       "label": "EMI",
       "date_critique": "2015-12-14",
@@ -22687,12 +23682,17 @@
       "id": "la-messe-des-morts-de-dvorak",
       "titre": "La Messe des morts de Dvorak",
       "titre_critique": "La Messe des morts de Dvorak",
-      "compositeurs": [],
+      "compositeurs": [
+        "Antonín Dvořák"
+      ],
       "interpretes": [
-        "Fink",
-        "PHI",
+        "Collegium Vocale Gent",
+        "Royal Flemish Phlharmonic",
         "Philippe Herreweghe",
-        "Schmitt"
+        "Ilse Eerens",
+        "Bernarda Fink",
+        "Maximilian Schmitt",
+        "Nathan Berg"
       ],
       "label": "Phi",
       "date_critique": "2015-12-14",
@@ -22711,7 +23711,10 @@
       "titre": "Joyce &#038; Tony... pour le meilleur",
       "titre_critique": "Joyce &#038; Tony... pour le meilleur",
       "compositeurs": [],
-      "interpretes": [],
+      "interpretes": [
+        "Joyce DiDonato",
+        "Antonio Pappano"
+      ],
       "label": "Erato",
       "date_critique": "2015-12-10",
       "critique_url": "https://www.crescendo-magazine.be/joyce-tony-pour-le-meilleur/",
@@ -22728,8 +23731,19 @@
       "id": "des-voix-doutre-tombe",
       "titre": "Des voix d’outre-tombe",
       "titre_critique": "Des voix d’outre-tombe",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Benjamin Britten"
+      ],
+      "interpretes": [
+        "Éric Barry",
+        "Emily Workman",
+        "Kathleen Reveille",
+        "Diana Montague",
+        "Rosie Lomas",
+        "Dominic Lynch",
+        "Wykonanie Koncertowe",
+        "Lukasz Borowicz"
+      ],
       "label": null,
       "date_critique": "2015-12-08",
       "critique_url": "https://www.crescendo-magazine.be/des-voix-doutre-tombe/",
@@ -22746,7 +23760,12 @@
       "id": "un-petit-bijou-dhommages-au-piano-francais",
       "titre": "Un petit bijou d'hommages au Piano français...",
       "titre_critique": "Un petit bijou d'hommages au Piano français...",
-      "compositeurs": [],
+      "compositeurs": [
+        "Jehan Alain",
+        "Henri Dutilleux",
+        "Maurice Ravel",
+        "Olivier Messiaen"
+      ],
       "interpretes": [],
       "label": "BIS Records",
       "date_critique": "2015-11-16",
@@ -22764,10 +23783,16 @@
       "id": "eblouissante-anna-vinnitskaya",
       "titre": "Eblouissante Anna Vinnitskaya",
       "titre_critique": "Eblouissante Anna Vinnitskaya",
-      "compositeurs": [],
+      "compositeurs": [
+        "Dmitri Chostakovitch"
+      ],
       "interpretes": [
         "Kremerata Baltica",
-        "Vinnitskaya"
+        "Vents de la Staatskapelle de Dresde",
+        "Omer Meir Wellber",
+        "Tobias Willner",
+        "Ivan Rudin",
+        "Anna Vinnitskaya"
       ],
       "label": "Alpha Classics",
       "date_critique": "2015-11-12",
@@ -22785,9 +23810,11 @@
       "id": "a-majorque-avec-maxence-pilchen",
       "titre": "A Majorque avec Maxence Pilchen",
       "titre_critique": "A Majorque avec Maxence Pilchen",
-      "compositeurs": [],
+      "compositeurs": [
+        "Frédéric Chopin"
+      ],
       "interpretes": [
-        "Paraty"
+        "Maxence Pilchen"
       ],
       "label": "Paraty",
       "date_critique": "2015-11-12",
@@ -22805,13 +23832,13 @@
       "id": "baroque-splendor",
       "titre": "Baroque Splendor",
       "titre_critique": "Baroque Splendor",
-      "compositeurs": [],
+      "compositeurs": [
+        "Heinrich Ignaz Franz von Biber"
+      ],
       "interpretes": [
-        "Alia Vox",
-        "Hesperion XXI",
-        "Jordi Savall",
-        "La Capella Reial de Catalunya",
-        "Le Concert des Nations"
+        "La Capella Reial De CATALUNYAn Le Concert Des Nations",
+        "Hesperion Xxi",
+        "Jordi Savall"
       ],
       "label": "Audite",
       "date_critique": "2015-11-08",
@@ -22829,8 +23856,15 @@
       "id": "les-cantates-de-chostakovitch-par-paavo-jarvi",
       "titre": "Les Cantates de Chostakovitch par Paavo Järvi",
       "titre_critique": "Les Cantates de Chostakovitch par Paavo Järvi",
-      "compositeurs": [],
+      "compositeurs": [
+        "Dmitry Chostakovitch"
+      ],
       "interpretes": [
+        "Estonian National Symphony orchestra",
+        "Narva Boys Choir",
+        "Estonian Concert Choir",
+        "Alexei Tanovitski",
+        "Konstantin Andreyev",
         "Paavo Järvi"
       ],
       "label": "Erato",
@@ -22854,9 +23888,8 @@
         "Richard Strauss"
       ],
       "interpretes": [
-        "Emanuel Ax",
-        "Gabriel Fauré",
-        "Itzhak Perlman"
+        "Itzhak Perlman",
+        "Emanuel Ax"
       ],
       "label": "Deutsche Grammophon",
       "date_critique": "2015-10-21",
@@ -22892,10 +23925,17 @@
       "id": "augustin-dumay-trois-cordes-a-son-arc",
       "titre": "Augustin Dumay : trois cordes à son arc",
       "titre_critique": "Augustin Dumay : trois cordes à son arc",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ludwig van Beethoven",
+        "Johannes Brahms"
+      ],
       "interpretes": [
-        "Onyx",
-        "SInfonia Varsovia"
+        "Augustin Dumay",
+        "Svetlin Roussev",
+        "Miguel de Silva",
+        "Marie Chilemme",
+        "Henri Demarquette",
+        "Aurélien Pascal"
       ],
       "label": "Onyx",
       "date_critique": "2015-10-12",
@@ -22913,8 +23953,14 @@
       "id": "deux-nouvelles-merveilles-du-festival-de-lucerne",
       "titre": "Deux nouvelles merveilles du Festival de Lucerne",
       "titre_critique": "Deux nouvelles merveilles du Festival de Lucerne",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Robert Schumann",
+        "Ludwig van Beethoven"
+      ],
+      "interpretes": [
+        "Swiss Festival Orchestra",
+        "George Szell"
+      ],
       "label": "Audite",
       "date_critique": "2015-10-12",
       "critique_url": "https://www.crescendo-magazine.be/deux-nouvelles-merveilles-du-festival-de-lucerne/",
@@ -22931,7 +23977,11 @@
       "id": "keith-jarrett-grand-virtuose-classique",
       "titre": "Keith Jarrett, grand virtuose classique",
       "titre_critique": "Keith Jarrett, grand virtuose classique",
-      "compositeurs": [],
+      "compositeurs": [
+        "Samuel Barber",
+        "Béla Bartók",
+        "Keith Jarrett"
+      ],
       "interpretes": [],
       "label": "ECM",
       "date_critique": "2015-10-08",
@@ -22949,15 +23999,20 @@
       "id": "une-fantastique-integrale-de-loeuvre-de-scriabine",
       "titre": "Une fantastique intégrale de l'oeuvre de Scriabine",
       "titre_critique": "Une fantastique intégrale de l'oeuvre de Scriabine",
-      "compositeurs": [],
+      "compositeurs": [
+        "Alexandre Scriabine"
+      ],
       "interpretes": [
-        "Ashkenazy",
-        "Kissin",
-        "Lisitsa",
-        "Maazel",
-        "Richter",
-        "Thompson",
-        "Trifonov"
+        "Brigitte Balleys",
+        "Sergei Larin",
+        "Chœur de la Radio de Berlin",
+        "Anna-Kristiina Kaapola",
+        "Ernst Senff chor",
+        "Choeur de Chambre de Saint Petersbourg",
+        "Vladimir Ashkenazy",
+        "Orchestre Radio-Symphonique de Francfort",
+        "Eliahu Inbal Chœurs et orchestre du Kirov",
+        "Valery Gergiev"
       ],
       "label": "Decca",
       "date_critique": "2015-10-06",
@@ -22975,14 +24030,18 @@
       "id": "vertigineuse-premiere-mondiale",
       "titre": "Vertigineuse Première mondiale",
       "titre_critique": "Vertigineuse Première mondiale",
-      "compositeurs": [],
+      "compositeurs": [
+        "Léonardo Vinci"
+      ],
       "interpretes": [
-        "Cencic",
-        "Fagioli",
-        "Il Pomo d'Oro",
-        "Minasi",
-        "Mitterrutzner",
-        "Sancho"
+        "Juan Sancho",
+        "Franco Fagioli",
+        "Valer Sabatus",
+        "Max Emanuel Cencic",
+        "Vince Yi",
+        "Martin Mitterutzner",
+        "Il Pomo D'Oro",
+        "Ricardo Minasi"
       ],
       "label": "Decca",
       "date_critique": "2015-10-04",
@@ -23000,9 +24059,18 @@
       "id": "pierre-fournier-au-sommet-de-son-art",
       "titre": "Pierre Fournier au sommet de son art",
       "titre_critique": "Pierre Fournier au sommet de son art",
-      "compositeurs": [],
+      "compositeurs": [
+        "Antonín Dvořák",
+        "Camille Saint-Saëns",
+        "Pablo Casals"
+      ],
       "interpretes": [
-        "Casals"
+        "Pierre Fournier",
+        "Orchestre du festival de Lucerne",
+        "Istvan Kertesz",
+        "Orchestre philharmonique de la Rtf",
+        "Jean Martinon",
+        "Matthias Bamert"
       ],
       "label": "Audite",
       "date_critique": "2015-09-24",
@@ -23020,10 +24088,15 @@
       "id": "dynastie-bach",
       "titre": "Dynastie BACH",
       "titre_critique": "Dynastie BACH",
-      "compositeurs": [],
+      "compositeurs": [
+        "Johann Bach",
+        "Johann Christoph Bach",
+        "Johann Michael Bach"
+      ],
       "interpretes": [
-        "Lionel Meunier",
-        "Vox Luminis"
+        "Integrale Des Motets",
+        "Vox Luminis",
+        "Lionel Meunier"
       ],
       "label": "Ricercar",
       "date_critique": "2015-09-21",
@@ -23061,9 +24134,14 @@
       "id": "un-vent-frais-venu-de-grande-bretagne",
       "titre": "Un vent frais venu de Grande-Bretagne",
       "titre_critique": "Un vent frais venu de Grande-Bretagne",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ralph Vaughan Williams",
+        "Benjamin Britten"
+      ],
       "interpretes": [
-        "MacMillan"
+        "Nicholas Daniel",
+        "Britten Sinfonia",
+        "James MacMillan"
       ],
       "label": "Harmonia Mundi",
       "date_critique": "2015-09-17",
@@ -23081,9 +24159,12 @@
       "id": "un-ravel-de-toute-beaute-chatoyant-et-sensuel",
       "titre": "Un Ravel de toute beauté, chatoyant et sensuel",
       "titre_critique": "Un Ravel de toute beauté, chatoyant et sensuel",
-      "compositeurs": [],
+      "compositeurs": [
+        "Maurice Ravel"
+      ],
       "interpretes": [
-        "Nézet Seguin"
+        "Orchestre Philharmonique de Rotterdam",
+        "Yannick Nézet-Séguin"
       ],
       "label": "BIS Records",
       "date_critique": "2015-09-14",
@@ -23101,7 +24182,9 @@
       "id": "schumann-par-eugen-indjic",
       "titre": "Schumann par Eugen Indjic",
       "titre_critique": "Schumann par Eugen Indjic",
-      "compositeurs": [],
+      "compositeurs": [
+        "Robert Schumann"
+      ],
       "interpretes": [
         "Robert Schumann"
       ],
@@ -23121,8 +24204,12 @@
       "id": "du-vent-frais-dans-les-sonates-et-partitas-de-bach",
       "titre": "Du vent frais dans les Sonates et Partitas de Bach",
       "titre_critique": "Du vent frais dans les Sonates et Partitas de Bach",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Johann Sebastian Bach"
+      ],
+      "interpretes": [
+        "Gil Shaham"
+      ],
       "label": "Stradivarius",
       "date_critique": "2015-07-13",
       "critique_url": "https://www.crescendo-magazine.be/du-vent-frais-dans-les-sonates-et-partitas-de-bach/",
@@ -23139,7 +24226,9 @@
       "id": "mendelssohn-par-le-trio-van-baerle-strepitoso-ma-con-eleganza",
       "titre": "Mendelssohn par le Trio Van Baerle : strepitoso, ma con eleganza",
       "titre_critique": "Mendelssohn par le Trio Van Baerle : strepitoso, ma con eleganza",
-      "compositeurs": [],
+      "compositeurs": [
+        "Felix Mendelssohn-Bartholdy"
+      ],
       "interpretes": [
         "Hannes Minnaar",
         "Maria Milstein",
@@ -23165,9 +24254,8 @@
         "Felix Mendelssohn"
       ],
       "interpretes": [
-        "Félix Mendelssohn",
-        "John Eliot Gardiner",
-        "London Symphony Orchestra"
+        "London Symphony Orchestra",
+        "Sir John Eliot Gardiner"
       ],
       "label": "LSO Live",
       "date_critique": "2015-07-10",
@@ -23185,9 +24273,13 @@
       "id": "dohnanyi-servi-dans-un-ecrin",
       "titre": "Dohnanyi servi dans un écrin",
       "titre_critique": "Dohnanyi servi dans un écrin",
-      "compositeurs": [],
+      "compositeurs": [
+        "Ernö Dohnanyi"
+      ],
       "interpretes": [
-        "Dohnanyi"
+        "Trio Nota Bene",
+        "Shmuel Ashkenasi",
+        "Nobuko Imai"
       ],
       "label": "Claves",
       "date_critique": "2015-07-10",
@@ -23205,12 +24297,19 @@
       "id": "tancrede-en-son-etincelante-fluidite",
       "titre": "Tancrède en son étincelante fluidité",
       "titre_critique": "Tancrède en son étincelante fluidité",
-      "compositeurs": [],
+      "compositeurs": [
+        "André Campra"
+      ],
       "interpretes": [
-        "Buet",
-        "Campra",
-        "Druet",
-        "Schneebeli"
+        "Benoît Arnould",
+        "Isabelle Druet",
+        "Chantal Santon",
+        "Eric Martin-Bonnet",
+        "Erwin Aros/Anne-Marie Beaudette/Marie Favier",
+        "Orchestre Les Temps Presents",
+        "Dominique Serve",
+        "Les Chantres du Centre De Musique Baroque De Versailles",
+        "Olivier Scneebeli"
       ],
       "label": "Alpha Classics",
       "date_critique": "2015-06-30",
@@ -23228,7 +24327,13 @@
       "id": "johanna-martzy-une-redecouverte-majeure",
       "titre": "Johannes BRAHMS (1833-1897) \n\nSonate pour violon et piano n°1 en sol majeur, op. 78",
       "titre_critique": "Johanna Martzy, une redécouverte majeure",
-      "compositeurs": [],
+      "compositeurs": [
+        "Antonín Dvořák",
+        "Johannes Brahms",
+        "Antonio Vivaldi",
+        "Ottorino Respighi",
+        "Fritz Kreisler"
+      ],
       "interpretes": [],
       "label": "Audite",
       "date_critique": "2015-06-22",
@@ -23246,8 +24351,14 @@
       "id": "attention-genie",
       "titre": "Attention génie !",
       "titre_critique": "Attention génie !",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Galina Oustvolskaïa"
+      ],
+      "interpretes": [
+        "Patricia Kopatchinskaïa",
+        "Markus Hinterhäuser",
+        "Reto Bieri"
+      ],
       "label": "ECM",
       "date_critique": "2015-06-14",
       "critique_url": "https://www.crescendo-magazine.be/attention-genie/",
@@ -23264,7 +24375,9 @@
       "id": "oedipe-sur-la-route-un-chef-doeuvre-de-pierre-barthlomee",
       "titre": "Oedipe sur la route : un chef-d'oeuvre de Pierre Barthlomée",
       "titre_critique": "Oedipe sur la route : un chef-d'oeuvre de Pierre Barthlomée",
-      "compositeurs": [],
+      "compositeurs": [
+        "Pierre Bartholomée"
+      ],
       "interpretes": [
         "José van Dam"
       ],
@@ -23302,10 +24415,14 @@
       "id": "tragedies-armeniennes",
       "titre": "Tragédies arméniennes",
       "titre_critique": "Tragédies arméniennes",
-      "compositeurs": [],
+      "compositeurs": [
+        "Tigran Mansurian"
+      ],
       "interpretes": [
-        "Kopatchinskaja",
-        "Thompson"
+        "Patricia Kopatchinskaia",
+        "Anja Lechner",
+        "Amsterdam Sinfonietta",
+        "Candida Thompson"
       ],
       "label": "ECM",
       "date_critique": "2015-05-27",
@@ -23323,9 +24440,13 @@
       "id": "moussorgskigergievmariinsky-orchestra-levidence-meme",
       "titre": "Moussorgski/Gergiev/Mariinsky Orchestra : l’évidence même !",
       "titre_critique": "Moussorgski/Gergiev/Mariinsky Orchestra : l’évidence même !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Modest Moussorgsky"
+      ],
       "interpretes": [
-        "Valery Gergiev"
+        "Mariinsky Orchestra",
+        "Valery Gergiev",
+        "Ferrucio Furlanetto"
       ],
       "label": "Mariinsky",
       "date_critique": "2015-05-27",
@@ -23343,9 +24464,12 @@
       "id": "c-p-e-bach-haut-en-couleurs",
       "titre": "C.P.E. Bach haut en couleurs !",
       "titre_critique": "C.P.E. Bach haut en couleurs !",
-      "compositeurs": [],
+      "compositeurs": [
+        "Carl Philipp Emanuel Bach"
+      ],
       "interpretes": [
-        "Ton Koopman"
+        "Ton Koopman",
+        "Tini Mathot"
       ],
       "label": "Challenge Classics",
       "date_critique": "2015-05-27",
@@ -23363,8 +24487,12 @@
       "id": "lincandescente-lumiere-de-scarlatti",
       "titre": "L'incandescente lumière de Scarlatti",
       "titre_critique": "L'incandescente lumière de Scarlatti",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Domenico Scarlatti"
+      ],
+      "interpretes": [
+        "Anne Queffélec"
+      ],
       "label": "Mirare",
       "date_critique": "2015-05-20",
       "critique_url": "https://www.crescendo-magazine.be/lincandescente-lumiere-de-scarlatti/",
@@ -23384,7 +24512,9 @@
       "compositeurs": [
         "Wolfgang Amadeus Mozart"
       ],
-      "interpretes": [],
+      "interpretes": [
+        "Menahem Pressler"
+      ],
       "label": "La Dolce Volta",
       "date_critique": "2015-05-18",
       "critique_url": "https://www.crescendo-magazine.be/premier-bijou-dune-integrale/",
@@ -23405,8 +24535,9 @@
         "Igor Stravinski"
       ],
       "interpretes": [
-        "Jean-Efflam Bavouzet",
-        "Sao Paulo Symphony Orchestra"
+        "Sao Paulo Symphony Orchestra",
+        "Yan Pascal Tortelier",
+        "Jean-Efflam Bavouzet"
       ],
       "label": "Chandos",
       "date_critique": "2015-05-11",
@@ -23428,8 +24559,9 @@
         "Henri Dutilleux"
       ],
       "interpretes": [
+        "Orchestre de Paris",
         "Christian Tetzlaff",
-        "Orchestre de Paris"
+        "Paavo Järvi"
       ],
       "label": "Erato",
       "date_critique": "2015-05-06",
@@ -23476,8 +24608,18 @@
         "Piotr Ilitch Tchaïkovski"
       ],
       "interpretes": [
-        "Netrebko",
-        "Villaume."
+        "A. Netrebko",
+        "S. Skorokhodov",
+        "A. Markov",
+        "V. Kowaljow",
+        "L. Debevec Mayer",
+        "J. You",
+        "M. Bohinec",
+        "Th. Plut",
+        "N. Rojko",
+        "Slovenian Philharmonic Orchestra",
+        "Slovenian Chamber Choir",
+        "Emmanuel Villaume"
       ],
       "label": "Deutsche Grammophon",
       "date_critique": "2015-04-15",
@@ -23499,7 +24641,10 @@
         "Georges Antoine"
       ],
       "interpretes": [
-        "Musique en Wallonie"
+        "Ensemble Oxalys Shirly Laub",
+        "Elisabeth Smalt",
+        "Amy Norrington",
+        "Jean-Claude Vanden Eyden"
       ],
       "label": "Musique en Wallonie",
       "date_critique": "2015-04-13",
@@ -23521,7 +24666,7 @@
         "Robert Schumann"
       ],
       "interpretes": [
-        "Harmonie Mundi"
+        "Andreas Staier"
       ],
       "label": "Harmonia Mundi",
       "date_critique": "2015-03-19",
@@ -23588,9 +24733,11 @@
         "Jean-Philippe Rameau"
       ],
       "interpretes": [
-        "Cantates",
-        "Naïve",
-        "Vidal"
+        "Mathias Vidal",
+        "Ensemble Amarillis Héloïse Gaillard",
+        "Violaine Cochard",
+        "Alice Piérot",
+        "Marianne Muller"
       ],
       "label": "Naïve",
       "date_critique": "2015-02-22",
@@ -23612,8 +24759,9 @@
         "Johannes Brahms"
       ],
       "interpretes": [
-        "Capella Amsterdam",
-        "Oeuvres chorales"
+        "Cappella Amsterdam",
+        "Philip Mayers & Angela Gasseznhuber",
+        "Daniel Reuss"
       ],
       "label": "Harmonia Mundi",
       "date_critique": "2015-02-16",
@@ -23631,9 +24779,11 @@
       "id": "herreweghe-revisite-avec-bonheur-william-bird-le-catholique",
       "titre": "Herreweghe revisite avec bonheur William Bird le catholique",
       "titre_critique": "Herreweghe revisite avec bonheur William Bird le catholique",
-      "compositeurs": [],
+      "compositeurs": [
+        "William Bird"
+      ],
       "interpretes": [
-        "PHI",
+        "Collegium Vocale Gent",
         "Philippe Herreweghe"
       ],
       "label": null,
@@ -23652,8 +24802,13 @@
       "id": "12246",
       "titre": "Amadis, Aimé de Dieu",
       "titre_critique": "Amadis, Aimé de Dieu",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Jean-Baptiste Lully"
+      ],
+      "interpretes": [
+        "Choeur de Chambre de Namur",
+        "Christophe Rousset"
+      ],
       "label": "Harmonia Mundi",
       "date_critique": "2015-02-03",
       "critique_url": "https://www.crescendo-magazine.be/12246/",
@@ -23717,9 +24872,10 @@
       ],
       "interpretes": [
         "Christoph Eschenbach",
-        "Hans Werner Henze",
+        "Boston Symphony Orchestra",
+        "Seiji Ozawa",
         "London Symphony Orchestra",
-        "Seiji Ozawa"
+        "Hans Werner Henze"
       ],
       "label": "Pentatone",
       "date_critique": "2015-01-20",
@@ -23737,7 +24893,12 @@
       "id": "lart-dalisa-weilerstein",
       "titre": "L'art d'Alisa Weilerstein",
       "titre_critique": "L'art d'Alisa Weilerstein",
-      "compositeurs": [],
+      "compositeurs": [
+        "Zoltán Kodály",
+        "Osvaldo Golijov",
+        "Gaspar Cassadó",
+        "Bright Sheng"
+      ],
       "interpretes": [
         "Cassado",
         "Golijov",
@@ -23763,7 +24924,15 @@
         "Jules Massenet"
       ],
       "interpretes": [
-        "Kate Aldrich"
+        "R. Alagna",
+        "K. Aldrich",
+        "M. Barrard",
+        "N. Manfrino",
+        "M. Trempont",
+        "L. Pezzino",
+        "A. Gabba",
+        "Orchestre du Teatro Regio di Torino",
+        "Alain Guingal"
       ],
       "label": "Deutsche Grammophon",
       "date_critique": "2015-01-14",
@@ -23785,6 +24954,8 @@
         "la musique française »"
       ],
       "interpretes": [
+        "WDR Rundfunkchor Köln",
+        "Beethoven Orchester Bonn",
         "Stefan Blunier"
       ],
       "label": "MDG",
@@ -23828,7 +24999,8 @@
         "Franz Schubert"
       ],
       "interpretes": [
-        "Cassard"
+        "Philippe Cassard",
+        "Cédric Pescia"
       ],
       "label": "La Dolce Volta",
       "date_critique": "2014-12-29",
@@ -23850,8 +25022,8 @@
         "Ludwig van Beethoven"
       ],
       "interpretes": [
-        "Scharwenka.",
-        "Transcription"
+        "Evelinde Trenkner",
+        "Sontraud Speidel"
       ],
       "label": "MDG",
       "date_critique": "2014-12-29",
@@ -23896,7 +25068,15 @@
         "Camille Saint-Saëns"
       ],
       "interpretes": [
-        "Teitgen"
+        "Catherine Hunold",
+        "Julia Gertseva",
+        "Edgaras Montvidas",
+        "Jean Teitgen",
+        "Philippe Rouillon",
+        "Shawn Mathey",
+        "Choeurs lyriques",
+        "Orchestre Symphonique Saint-Etienne Loire",
+        "Laurent Campellone"
       ],
       "label": "Palazzetto Bru Zane",
       "date_critique": "2014-12-26",
@@ -23956,7 +25136,8 @@
         "Mieczysław Weinberg"
       ],
       "interpretes": [
-        "Weinberg"
+        "Richard Margison",
+        "Arc Ensemble de Toronto"
       ],
       "label": "RCA",
       "date_critique": "2014-12-19",
@@ -23978,10 +25159,13 @@
         "Joseph Haydn"
       ],
       "interpretes": [
+        "Symphonieorchester des Bayerischen Rundfunks",
         "Bernard Haitink",
         "Chor des Bayerischen Rundfunks",
-        "Joseph Haydn",
-        "Symphonieorchester des Bayerischen Rundfunks"
+        "Peter Dijkstra",
+        "Camilla Tilling",
+        "Mark Padmore",
+        "Hanno Müller-Brachmann"
       ],
       "label": null,
       "date_critique": "2014-12-19",
@@ -24003,10 +25187,12 @@
         "Joseph Haydn"
       ],
       "interpretes": [
-        "Collegium Vocale Gent",
-        "Joseph Haydn",
         "Orchestre des Champs-Elysées",
-        "Philippe Herreweghe"
+        "Philippe Herreweghe",
+        "Collegium Vocale Gent",
+        "Christina Landshamer",
+        "Maximilian Schmitt",
+        "Florian Boesch"
       ],
       "label": null,
       "date_critique": "2014-12-18",
@@ -24049,7 +25235,9 @@
       "compositeurs": [
         "Johann Sebastian Bach"
       ],
-      "interpretes": [],
+      "interpretes": [
+        "Igor Levit"
+      ],
       "label": "Sony Classical",
       "date_critique": "2014-11-30",
       "critique_url": "https://www.crescendo-magazine.be/igor-levit-un-talent-a-suivre/",
@@ -24070,7 +25258,10 @@
         "Christoph Willibald Gluck",
         "Joseph Haydn"
       ],
-      "interpretes": [],
+      "interpretes": [
+        "Il Giardino Armonico",
+        "Giovanni Antonini"
+      ],
       "label": "Alpha Classics",
       "date_critique": "2014-11-28",
       "critique_url": "https://www.crescendo-magazine.be/haydn-et-gluck-au-sommet/",
@@ -24090,7 +25281,11 @@
       "compositeurs": [
         "Antonio Caldara"
       ],
-      "interpretes": [],
+      "interpretes": [
+        "Robin Johannsen",
+        "Academia Montis Regalis",
+        "Alessandro De Marchi"
+      ],
       "label": "Harmonia Mundi",
       "date_critique": "2014-11-24",
       "critique_url": "https://www.crescendo-magazine.be/in-dolce-amore/",
@@ -24172,10 +25367,16 @@
       "id": "du-grand-andriessen",
       "titre": "Du grand Andriessen",
       "titre_critique": "Du grand Andriessen",
-      "compositeurs": [],
+      "compositeurs": [
+        "Louis Andriessen"
+      ],
       "interpretes": [
-        "De Leeuw",
-        "Opéra contemporain"
+        "Claron McFadden",
+        "Marcel Beekman",
+        "Dutch National Opera",
+        "Asko Ensemble",
+        "Schönberg Ensemble",
+        "Reinbert De Leeuw"
       ],
       "label": "Nonesuch",
       "date_critique": "2014-10-31",
@@ -24234,7 +25435,9 @@
       "compositeurs": [
         "Wolfgang Amadeus Mozart"
       ],
-      "interpretes": [],
+      "interpretes": [
+        "Quatuor Amadeus"
+      ],
       "label": "Audite",
       "date_critique": "2014-10-15",
       "critique_url": "https://www.crescendo-magazine.be/le-quatuor-amadeus-en-majeste/",
@@ -24278,8 +25481,19 @@
         "Gioseffo ZAMPONI"
       ],
       "interpretes": [
+        "Céline Scheen",
+        "Furio Zanasi",
+        "Sergio Oresti",
+        "Fernando Guimaraes",
+        "Zachary Wilder",
+        "Mariana Flores",
+        "Dominique Visse",
+        "Fabian Schofrin",
+        "Matteo Belloto",
+        "Ensemble Clematis",
+        "Cappella Mediterranea",
         "Choeur de Chambre de Namur",
-        "Clematis"
+        "Leonardo Garcia Alarcon"
       ],
       "label": "Ricercar",
       "date_critique": "2014-10-02",
@@ -24324,7 +25538,10 @@
         "Béla Bartók"
       ],
       "interpretes": [
-        "Fischer-Dieskau"
+        "Dietrich Fischer-Dieskau",
+        "Irmgard Seefried",
+        "Orchestre du Festival de Lucerne",
+        "Rafael Kubelik"
       ],
       "label": "Audite",
       "date_critique": "2014-10-01",
@@ -24376,7 +25593,8 @@
         "Robert Schumann"
       ],
       "interpretes": [
-        "Wolf"
+        "Anton Dermota",
+        "Hilde Dermota"
       ],
       "label": "Decca",
       "date_critique": "2014-09-26",
@@ -24398,7 +25616,7 @@
         "Maurice Ravel"
       ],
       "interpretes": [
-        "Musique française"
+        "Vincent Larderet"
       ],
       "label": "Ars Produktion",
       "date_critique": "2014-09-19",
@@ -24444,10 +25662,11 @@
       "titre_critique": "Double hommage à un des plus grands compositeurs de notre temps",
       "compositeurs": [],
       "interpretes": [
-        "Gergiev",
-        "Penderecki",
-        "SInfonia Varsovia",
-        "Urbanski"
+        "Charles Dutoit",
+        "Valery Gergiev",
+        "Krzysztof Urbanski",
+        "Anne-Sophie Mutter",
+        "Daniel Müller Schott"
       ],
       "label": "Accentus",
       "date_critique": "2014-09-05",
@@ -24487,8 +25706,12 @@
         "Nikolaï Rimski-Korsakov"
       ],
       "interpretes": [
-        "Nebolssine",
-        "Rimsky-Korsakov"
+        "I. Petrov",
+        "E. Smolenskaïa",
+        "V. Ivanovsky",
+        "G. Oleinichenko",
+        "E. Verbitskaïa",
+        "Vassili Nebolssine"
       ],
       "label": "Melodiya",
       "date_critique": "2014-08-05",
@@ -24509,7 +25732,10 @@
       "compositeurs": [
         "Ludwig van Beethoven"
       ],
-      "interpretes": [],
+      "interpretes": [
+        "Orchestre symphonique non précisé",
+        "Rudolf Barshai"
+      ],
       "label": "Melodiya",
       "date_critique": "2014-07-22",
       "critique_url": "https://www.crescendo-magazine.be/quand-beethoven-est-chez-lui-a-moscou/",
@@ -24530,7 +25756,8 @@
         "Pablo de SARASATE "
       ],
       "interpretes": [
-        "Julia Fischer"
+        "Julia Fischer",
+        "Milana Chernyavska"
       ],
       "label": "Decca",
       "date_critique": "2014-07-14",
@@ -24552,7 +25779,7 @@
         "Wolfgang Amadeus Mozart"
       ],
       "interpretes": [
-        "Piemontesi"
+        "Francesco Piemontesi"
       ],
       "label": "Naïve",
       "date_critique": "2014-07-12",
@@ -24592,8 +25819,13 @@
       "id": "rokoko-quel-disque",
       "titre": "ROKOKO - Quel disque !",
       "titre_critique": "ROKOKO - Quel disque !",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Johann Adolf Hasse"
+      ],
+      "interpretes": [
+        "Max Emanuel Cencic   Armonia Atenea",
+        "George Petrou"
+      ],
       "label": "Decca",
       "date_critique": "2014-07-01",
       "critique_url": "https://www.crescendo-magazine.be/rokoko-quel-disque/",
@@ -24636,7 +25868,6 @@
         "Johannes Brahms"
       ],
       "interpretes": [
-        "Johannes Brahms",
         "Leonidas Kavakos",
         "Yuja Wang"
       ],
@@ -24659,7 +25890,9 @@
       "compositeurs": [
         "Béla Bartók"
       ],
-      "interpretes": [],
+      "interpretes": [
+        "Alain Planes"
+      ],
       "label": "Harmonia Mundi",
       "date_critique": "2014-06-16",
       "critique_url": "https://www.crescendo-magazine.be/un-interprete-dans-la-lignee-de-la-grande-ecole-francaise-de-piano/",
@@ -24676,7 +25909,9 @@
       "id": "un-voyage-au-coeur-de-lunivers-complexe-de-mendelssohn",
       "titre": "Un voyage au coeur de l'univers complexe de Mendelssohn",
       "titre_critique": "Un voyage au coeur de l'univers complexe de Mendelssohn",
-      "compositeurs": [],
+      "compositeurs": [
+        "Felix Mendelssohn"
+      ],
       "interpretes": [],
       "label": "Audite",
       "date_critique": "2014-06-16",
@@ -24698,8 +25933,8 @@
         "Francis Poulenc"
       ],
       "interpretes": [
-        "Eugene Asti",
-        "Sophie Karthäuser"
+        "Sophie Karthaüser",
+        "Eugène Asti"
       ],
       "label": "Harmonia Mundi",
       "date_critique": "2014-06-12",
@@ -24721,9 +25956,9 @@
         "Sergueï Prokofiev"
       ],
       "interpretes": [
+        "Jean-Efflam Bavouzet",
         "BBC Philharmonic",
-        "Gianandrea Noseda",
-        "Jean-Efflam Bavouzet"
+        "Gianandrea Noseda"
       ],
       "label": "Chandos",
       "date_critique": "2014-05-30",
@@ -24763,7 +25998,9 @@
         "Franz Schubert"
       ],
       "interpretes": [
-        "Matthias Goerne"
+        "Matthias Goerne",
+        "Helmut Deutsch",
+        "Eric Schneider"
       ],
       "label": "Harmonia Mundi",
       "date_critique": "2014-05-28",
@@ -24786,7 +26023,9 @@
         "Ludwig van Beethoven",
         "Wolfgang Amadeus Mozart"
       ],
-      "interpretes": [],
+      "interpretes": [
+        "Menahem Pressler"
+      ],
       "label": "La Dolce Volta",
       "date_critique": "2014-05-06",
       "critique_url": "https://www.crescendo-magazine.be/menahem-pressler-un-cadeau-de-la-vie/",
@@ -24807,8 +26046,7 @@
         "Almains aund other short Aeirs"
       ],
       "interpretes": [
-        "François Joubert-Caillet",
-        "L'Acheron"
+        "François Joubert-Caillet"
       ],
       "label": "Ricercar",
       "date_critique": "2014-04-15",
@@ -24829,7 +26067,12 @@
       "compositeurs": [
         "Joseph Haydn"
       ],
-      "interpretes": [],
+      "interpretes": [
+        "Quatuor Modigliani (Philippe Bernhard",
+        "Loïc Rio",
+        "Laurent Marfaing",
+        "François Kieffer"
+      ],
       "label": "Audite",
       "date_critique": "2014-04-12",
       "critique_url": "https://www.crescendo-magazine.be/modigliani-colore-haydn/",
@@ -24851,7 +26094,15 @@
         "Wolfgang Amadeus Mozart"
       ],
       "interpretes": [
-        "Abbado"
+        "Rachel Harnisch",
+        "Roberta Invernizzi",
+        "Sara Mingardo",
+        "Javier Camarena",
+        "Paolo Fanale",
+        "Alex Esposito",
+        "Arnold Schönberg Choir",
+        "Erwin Ortner",
+        "Orchestra Mozart Claudio Abbado"
       ],
       "label": "Accentus",
       "date_critique": "2014-04-10",
@@ -24872,8 +26123,10 @@
       "compositeurs": [
         "Johann Sebastian Bach"
       ],
-      "interpretes": [],
-      "label": null,
+      "interpretes": [
+        "Tedi Papavrami"
+      ],
+      "label": "Zig-Zag Territoires",
       "date_critique": "2014-03-25",
       "critique_url": "https://www.crescendo-magazine.be/tedi-papavrami-apologie-de-la-solitude/",
       "millesime_annee": null,
@@ -24889,8 +26142,13 @@
       "id": "la-musique-de-chambre-de-mendelssohn-une-decouverte",
       "titre": "La musique de chambre de Mendelssohn, une découverte !",
       "titre_critique": "La musique de chambre de Mendelssohn, une découverte !",
-      "compositeurs": [],
-      "interpretes": [],
+      "compositeurs": [
+        "Felix Mendelssohn"
+      ],
+      "interpretes": [
+        "Gary Hoffman",
+        "David Selig"
+      ],
       "label": "La Dolce Volta",
       "date_critique": "2014-03-18",
       "critique_url": "https://www.crescendo-magazine.be/la-musique-de-chambre-de-mendelssohn-une-decouverte/",
