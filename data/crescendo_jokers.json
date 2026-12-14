@@ -1,9 +1,35 @@
 {
   "source": "Crescendo Magazine — Phono.Crescendo (https://phono.crescendo-magazine.be)",
   "license": "CC BY-NC-SA 4.0",
-  "generated": "2026-12-07T16:43:04.957Z",
-  "total": 1079,
+  "generated": "2026-12-14T22:02:07.291Z",
+  "total": 1080,
   "data": [
+    {
+      "id": "la-tragerie-de-lhistoire-avec-jan-bartos-et-jakub-hrusa",
+      "titre": "La tragérie de l'Histoire avec Jan Bartoš et Jakub Hrůša",
+      "titre_critique": "La tragérie de l'Histoire avec Jan Bartoš et Jakub Hrůša",
+      "compositeurs": [
+        "Viktor Ullmann",
+        "Igor Stravinsky",
+        "Sergueï Prokofiev"
+      ],
+      "interpretes": [
+        "Jan Bartoš",
+        "Bamberger Symphoniker",
+        "Jakub Hrůša"
+      ],
+      "label": "Supraphon",
+      "date_critique": "2026-12-11",
+      "critique_url": "https://www.crescendo-magazine.be/la-tragerie-de-lhistoire-avec-jan-bartos-et-jakub-hrusa/",
+      "millesime_annee": null,
+      "millesime_categorie": null,
+      "millesime_libelle": null,
+      "joker": true,
+      "note_son": 9,
+      "note_livret": 9,
+      "note_repertoire": null,
+      "note_interpretation": null
+    },
     {
       "id": "dialogues-avec-thomas-ades-a-manchester",
       "titre": "Dialogues avec Thomas Adès à Manchester",
@@ -6223,8 +6249,8 @@
     },
     {
       "id": "karajan-a-lucerne-la-construction-du-mythe",
-      "titre": "Karajan à Lucerne, la construction du mythe&nbsp;",
-      "titre_critique": "Karajan à Lucerne, la construction du mythe&nbsp;",
+      "titre": "Karajan à Lucerne, la construction du mythe",
+      "titre_critique": "Karajan à Lucerne, la construction du mythe",
       "compositeurs": [
         "Ludwig van Beethoven",
         "Wolfgang Amadeus Mozart",
@@ -6289,8 +6315,8 @@
     },
     {
       "id": "der-schatzgraber-de-franz-schreker-a-berlin-un-tresor-retrouve",
-      "titre": "Der Schatzgräber de Franz Schreker à Berlin&nbsp;: un trésor retrouvé",
-      "titre_critique": "Der Schatzgräber de Franz Schreker à Berlin&nbsp;: un trésor retrouvé",
+      "titre": "Der Schatzgräber de Franz Schreker à Berlin : un trésor retrouvé",
+      "titre_critique": "Der Schatzgräber de Franz Schreker à Berlin : un trésor retrouvé",
       "compositeurs": [
         "Franz Schreker"
       ],
@@ -6461,8 +6487,8 @@
     },
     {
       "id": "alfred-cortot-pour-leternite",
-      "titre": "Alfred Cortot, pour l’éternité&nbsp;",
-      "titre_critique": "Alfred Cortot, pour l’éternité&nbsp;",
+      "titre": "Alfred Cortot, pour l’éternité",
+      "titre_critique": "Alfred Cortot, pour l’éternité",
       "compositeurs": [],
       "interpretes": [
         "Alfred Cortot",
@@ -7673,8 +7699,8 @@
     },
     {
       "id": "les-multiples-splendeurs-de-franz-schreker",
-      "titre": "Les multiples  splendeurs de Franz Schreker",
-      "titre_critique": "Les multiples  splendeurs de Franz Schreker ",
+      "titre": "Les multiples splendeurs de Franz Schreker",
+      "titre_critique": "Les multiples splendeurs de Franz Schreker",
       "compositeurs": [
         "Franz Schreker"
       ],
@@ -7890,8 +7916,8 @@
     },
     {
       "id": "premiere-mondiale-au-disque-lanzelot-de-paul-dessau-un-opera-paroxystique",
-      "titre": "Première mondiale au disque :  Lanzelot de Paul Dessau, un opéra paroxystique",
-      "titre_critique": "Première mondiale au disque :  Lanzelot de Paul Dessau, un opéra paroxystique  ",
+      "titre": "Première mondiale au disque : Lanzelot de Paul Dessau, un opéra paroxystique",
+      "titre_critique": "Première mondiale au disque : Lanzelot de Paul Dessau, un opéra paroxystique",
       "compositeurs": [
         "Paul Dessau"
       ],
@@ -8264,8 +8290,8 @@
     },
     {
       "id": "un-recital-dairs-francais-de-rossini-et-donizetti-par-lisette-oropesa-un-regal",
-      "titre": "Un récital d’airs français de Rossini et Donizetti  par Lisette Oropesa : un régal !",
-      "titre_critique": "Un récital d’airs français de Rossini et Donizetti  par Lisette Oropesa : un régal !",
+      "titre": "Un récital d’airs français de Rossini et Donizetti par Lisette Oropesa : un régal !",
+      "titre_critique": "Un récital d’airs français de Rossini et Donizetti par Lisette Oropesa : un régal !",
       "compositeurs": [
         "Gioachino Rossini",
         "Gaetano Donizetti"
@@ -8290,8 +8316,8 @@
     },
     {
       "id": "la-psyche-de-matthew-locke-lopera-emblematique-de-la-restauration-anglaise",
-      "titre": "La Psyche de Matthew Locke,  l’opéra emblématique de la Restauration anglaise",
-      "titre_critique": "La Psyche de Matthew Locke,  l’opéra emblématique de la Restauration anglaise",
+      "titre": "La Psyche de Matthew Locke, l’opéra emblématique de la Restauration anglaise",
+      "titre_critique": "La Psyche de Matthew Locke, l’opéra emblématique de la Restauration anglaise",
       "compositeurs": [
         "Matthew Locke"
       ],
@@ -8547,8 +8573,8 @@
     },
     {
       "id": "hommage-a-paul-paray",
-      "titre": "Hommage à Paul Paray&nbsp;",
-      "titre_critique": "Hommage à Paul Paray&nbsp;",
+      "titre": "Hommage à Paul Paray",
+      "titre_critique": "Hommage à Paul Paray",
       "compositeurs": [],
       "interpretes": [],
       "label": "Eloquence",
@@ -8632,8 +8658,8 @@
     },
     {
       "id": "les-bijoux-perdus-de-jodie-devos-sont-des-perles-enfilees-avec-un-art-consomme",
-      "titre": "Les Bijoux perdus de Jodie Devos sont des perles  enfilées avec un art consommé",
-      "titre_critique": "Les Bijoux perdus de Jodie Devos sont des perles  enfilées avec un art consommé",
+      "titre": "Les Bijoux perdus de Jodie Devos sont des perles enfilées avec un art consommé",
+      "titre_critique": "Les Bijoux perdus de Jodie Devos sont des perles enfilées avec un art consommé",
       "compositeurs": [
         "Victor Massé",
         "Giacomo Meyerbeer",
@@ -8659,8 +8685,8 @@
     },
     {
       "id": "le-coq-dor-de-rimsky-korsakov-mis-en-scene-par-barrie-kosky-une-vision-cauchemardesque",
-      "titre": "Le Coq d’or de Rimsky-Korsakov mis en scène par Barrie Kosky :   une vision cauchemardesque",
-      "titre_critique": "Le Coq d’or de Rimsky-Korsakov mis en scène par Barrie Kosky :   une vision cauchemardesque",
+      "titre": "Le Coq d’or de Rimsky-Korsakov mis en scène par Barrie Kosky :  une vision cauchemardesque",
+      "titre_critique": "Le Coq d’or de Rimsky-Korsakov mis en scène par Barrie Kosky :  une vision cauchemardesque",
       "compositeurs": [
         "Nikolaï Rimski-Korsakov"
       ],
@@ -9458,8 +9484,8 @@
     },
     {
       "id": "passionnante-integrale-de-loeuvre-pour-piano-seul-et-des-transcriptions-de-stravinsky-par-alexey-zuev",
-      "titre": "Passionnante intégrale de l’œuvre pour piano seul   et des transcriptions de Stravinsky par Alexey Zuev",
-      "titre_critique": "Passionnante intégrale de l’œuvre pour piano seul   et des transcriptions de Stravinsky par Alexey Zuev",
+      "titre": "Passionnante intégrale de l’œuvre pour piano seul  et des transcriptions de Stravinsky par Alexey Zuev",
+      "titre_critique": "Passionnante intégrale de l’œuvre pour piano seul  et des transcriptions de Stravinsky par Alexey Zuev",
       "compositeurs": [
         "Igor Stravinski"
       ],
@@ -9502,8 +9528,8 @@
     },
     {
       "id": "philip-glass-revisite-lodger-de-david-bowie-et-brian-eno-dans-sa-symphonie-n-12",
-      "titre": "Philip Glass revisite « Lodger » de David Bowie et Brian Eno  dans sa Symphonie n° 12",
-      "titre_critique": "Philip Glass revisite « Lodger » de David Bowie et Brian Eno  dans sa Symphonie n° 12",
+      "titre": "Philip Glass revisite « Lodger » de David Bowie et Brian Eno dans sa Symphonie n° 12",
+      "titre_critique": "Philip Glass revisite « Lodger » de David Bowie et Brian Eno dans sa Symphonie n° 12",
       "compositeurs": [
         "Philip Glass"
       ],
@@ -10027,7 +10053,7 @@
     },
     {
       "id": "tanguy-de-williencourt-eblouissant-dans-franck",
-      "titre": "; Prélude, Choral et Fugue; Variations symphoniques",
+      "titre": "Tanguy de Williencourt éblouissant dans Franck",
       "titre_critique": "Tanguy de Williencourt éblouissant dans Franck",
       "compositeurs": [
         "César Franck"
@@ -10133,8 +10159,8 @@
     },
     {
       "id": "la-neuvieme-symphonie-de-krzysztof-meyer-entre-pessimisme-et-espoir-pour-lhumanite",
-      "titre": "La Neuvième symphonie de Krzysztof Meyer,   entre pessimisme et espoir pour l’humanité",
-      "titre_critique": "La Neuvième symphonie de Krzysztof Meyer,   entre pessimisme et espoir pour l’humanité",
+      "titre": "La Neuvième symphonie de Krzysztof Meyer,  entre pessimisme et espoir pour l’humanité",
+      "titre_critique": "La Neuvième symphonie de Krzysztof Meyer,  entre pessimisme et espoir pour l’humanité",
       "compositeurs": [
         "Krzysztof Meyer"
       ],
@@ -10579,8 +10605,8 @@
     },
     {
       "id": "concerts-grandioses-a-helsinki-les-symphonies-de-sibelius-par-paavo-berglund",
-      "titre": "Concerts grandioses à Helsinki :   les symphonies de Sibelius par Paavo Berglund",
-      "titre_critique": "Concerts grandioses à Helsinki :   les symphonies de Sibelius par Paavo Berglund",
+      "titre": "Concerts grandioses à Helsinki :  les symphonies de Sibelius par Paavo Berglund",
+      "titre_critique": "Concerts grandioses à Helsinki :  les symphonies de Sibelius par Paavo Berglund",
       "compositeurs": [
         "Jean Sibelius"
       ],
@@ -10842,8 +10868,8 @@
     },
     {
       "id": "peter-donohoe-entame-une-integrale-des-chansons-sans-paroles-de-mendelssohn",
-      "titre": "Peter Donohoe entame une intégrale   des Chansons sans paroles de Mendelssohn",
-      "titre_critique": "Peter Donohoe entame une intégrale   des Chansons sans paroles de Mendelssohn",
+      "titre": "Peter Donohoe entame une intégrale  des Chansons sans paroles de Mendelssohn",
+      "titre_critique": "Peter Donohoe entame une intégrale  des Chansons sans paroles de Mendelssohn",
       "compositeurs": [
         "Felix Mendelssohn"
       ],
@@ -11165,8 +11191,8 @@
     },
     {
       "id": "les-quatuors-de-beethoven-par-les-ebene-une-seconde-integrale-magnifique-cette-fois-en-video",
-      "titre": "Les quatuors de Beethoven par les Ébène :   une seconde intégrale magnifique, cette fois en vidéo",
-      "titre_critique": "Les quatuors de Beethoven par les Ébène :   une seconde intégrale magnifique, cette fois en vidéo",
+      "titre": "Les quatuors de Beethoven par les Ébène :  une seconde intégrale magnifique, cette fois en vidéo",
+      "titre_critique": "Les quatuors de Beethoven par les Ébène :  une seconde intégrale magnifique, cette fois en vidéo",
       "compositeurs": [
         "Ludwig van Beethoven"
       ],
@@ -11217,8 +11243,8 @@
     },
     {
       "id": "lart-de-la-fugue-de-bach-dans-une-version-surprenante-des-inattendus",
-      "titre": "L'Art de la Fugue de Bach dans une version surprenante des  inAttendus",
-      "titre_critique": "L'Art de la Fugue de Bach dans une version surprenante des  inAttendus",
+      "titre": "L'Art de la Fugue de Bach dans une version surprenante des inAttendus",
+      "titre_critique": "L'Art de la Fugue de Bach dans une version surprenante des inAttendus",
       "compositeurs": [
         "Johann Sebastian Bach"
       ],
@@ -11265,8 +11291,8 @@
     },
     {
       "id": "noel-celebre-des-aujourdhui-par-les-choeurs-denfants-et-de-jeunes-de-la-monnaie",
-      "titre": "Noël célébré dès aujourd’hui   par les Chœurs d’enfants et de jeunes de la Monnaie",
-      "titre_critique": "Noël célébré dès aujourd’hui   par les Chœurs d’enfants et de jeunes de la Monnaie",
+      "titre": "Noël célébré dès aujourd’hui  par les Chœurs d’enfants et de jeunes de la Monnaie",
+      "titre_critique": "Noël célébré dès aujourd’hui  par les Chœurs d’enfants et de jeunes de la Monnaie",
       "compositeurs": [],
       "interpretes": [],
       "label": "Cyprès",
@@ -11328,8 +11354,8 @@
     },
     {
       "id": "beethoven-celebre-par-martha-argerich-et-herbert-blomstedt-au-festival-de-lucerne-2020",
-      "titre": "Beethoven célébré par Martha Argerich et Herbert Blomstedt   au Festival de Lucerne 2020",
-      "titre_critique": "Beethoven célébré par Martha Argerich et Herbert Blomstedt   au Festival de Lucerne 2020",
+      "titre": "Beethoven célébré par Martha Argerich et Herbert Blomstedt  au Festival de Lucerne 2020",
+      "titre_critique": "Beethoven célébré par Martha Argerich et Herbert Blomstedt  au Festival de Lucerne 2020",
       "compositeurs": [
         "Ludwig van Beethoven"
       ],
@@ -11562,7 +11588,7 @@
     },
     {
       "id": "flutes-a-bec-en-duo-du-moyen-age-a-nos-jours-un-must",
-      "titre": "1987) : Cantigas I. Munich, Bayerische Staatsbibliothek, Mus. Ms. 260 (c1540) : Agnus Dei (Pierre de la Rue, Antoine Brumel, Matheus Gascogne, anonyme). Glen Shannon (",
+      "titre": "Flûtes à bec en duo, du Moyen-Âge à nos jours : un must",
       "titre_critique": "Flûtes à bec en duo, du Moyen-Âge à nos jours : un must",
       "compositeurs": [
         "Georg Philipp Telemann",
@@ -11675,7 +11701,7 @@
     },
     {
       "id": "premier-disque-de-joe-christophe-la-clarinette-sensible-et-intelligente-qui-na-pas-attendu-le-nombre-des-annees",
-      "titre": "1926) : Sonatina for clarinet and piano. Philippe Gaubert (1879-1961) : Fantaisie. Claude Debussy (1862-1918) : Petite Pièce ; Première Rhapsodie. Mark Simpson (",
+      "titre": "Premier disque de Joë Christophe : la clarinette sensible et intelligente qui n’a pas attendu le nombre des années",
       "titre_critique": "Premier disque de Joë Christophe : la clarinette sensible et intelligente qui n’a pas attendu le nombre des années",
       "compositeurs": [
         "Philippe Gaubert",
@@ -12266,8 +12292,8 @@
     },
     {
       "id": "apres-celles-de-beethoven-retour-des-sonates-de-schubert-sur-pianoforte-par-paul-badura-skoda",
-      "titre": "Après celles de Beethoven, retour des sonates de Schubert sur pianoforte  par Paul Badura-Skoda",
-      "titre_critique": "Après celles de Beethoven, retour des sonates de Schubert sur pianoforte  par Paul Badura-Skoda ",
+      "titre": "Après celles de Beethoven, retour des sonates de Schubert sur pianoforte par Paul Badura-Skoda",
+      "titre_critique": "Après celles de Beethoven, retour des sonates de Schubert sur pianoforte par Paul Badura-Skoda",
       "compositeurs": [
         "Franz Schubert"
       ],
@@ -12779,7 +12805,7 @@
     },
     {
       "id": "interpretation-ideale-des-motets-latins-de-bruckner-par-le-choeur-de-la-radio-lettonne",
-      "titre": "(WAB 21), Kronstorfer Messe (WAB 146), Tantum ergo (WAB 32; WAB 41; WAB 42",
+      "titre": "Interprétation idéale des Motets latins de Bruckner par le Choeur de la Radio lettonne",
       "titre_critique": "Interprétation idéale des Motets latins de Bruckner par le Choeur de la Radio lettonne",
       "compositeurs": [
         "Anton Bruckner"
@@ -12884,8 +12910,8 @@
     },
     {
       "id": "symphonies-n9-et-n10-de-chostakovitch-a-londres-un-grand-souffle-de-vrai",
-      "titre": "Symphonies n°9 et  n°10 de Chostakovitch, à Londres : un grand souffle de vrai",
-      "titre_critique": "Symphonies n°9 et  n°10 de Chostakovitch, à Londres : un grand souffle de vrai",
+      "titre": "Symphonies n°9 et n°10 de Chostakovitch, à Londres : un grand souffle de vrai",
+      "titre_critique": "Symphonies n°9 et n°10 de Chostakovitch, à Londres : un grand souffle de vrai",
       "compositeurs": [
         "Dmitri Chostakovitch"
       ],
@@ -13267,8 +13293,8 @@
     },
     {
       "id": "amici-e-rivali-lawrence-brownlee-et-michael-spyres-brillent-dans-rossini",
-      "titre": ", Elisabetta, regina d’Inghilterra, Otello",
-      "titre_critique": "Amici e rivali  : Lawrence Brownlee et Michael Spyres brillent dans Rossini",
+      "titre": "Amici e rivali : Lawrence Brownlee et Michael Spyres brillent dans Rossini",
+      "titre_critique": "Amici e rivali : Lawrence Brownlee et Michael Spyres brillent dans Rossini",
       "compositeurs": [
         "Gioachino Rossini"
       ],
@@ -13688,8 +13714,8 @@
     },
     {
       "id": "deux-passionnants-coffrets-pour-les-80-ans-dandre-de-groote",
-      "titre": "Deux passionnants coffrets  pour les 80 ans d’André De Groote",
-      "titre_critique": "Deux passionnants coffrets  pour les 80 ans d’André De Groote",
+      "titre": "Deux passionnants coffrets pour les 80 ans d’André De Groote",
+      "titre_critique": "Deux passionnants coffrets pour les 80 ans d’André De Groote",
       "compositeurs": [],
       "interpretes": [],
       "label": "Etcetera",
@@ -14399,8 +14425,8 @@
     },
     {
       "id": "les-chanteurs-du-bolchoi-pour-une-integrale-historique-des-operas-de-rimski-korsakov",
-      "titre": "Les chanteurs du Bolchoï pour une intégrale historique   des opéras de Rimski Korsakov",
-      "titre_critique": "Les chanteurs du Bolchoï pour une intégrale historique   des opéras de Rimski Korsakov ",
+      "titre": "Les chanteurs du Bolchoï pour une intégrale historique  des opéras de Rimski Korsakov",
+      "titre_critique": "Les chanteurs du Bolchoï pour une intégrale historique  des opéras de Rimski Korsakov",
       "compositeurs": [
         "Nikolaï Rimski-Korsakov"
       ],
@@ -14814,8 +14840,8 @@
     },
     {
       "id": "une-invitation-au-gaumont-palace-en-1939-avec-son-orgue-de-cinema-et-son-orchestre",
-      "titre": "Une invitation au Gaumont Palace en 1939,   avec son orgue de cinéma et son orchestre",
-      "titre_critique": "Une invitation au Gaumont Palace en 1939,   avec son orgue de cinéma et son orchestre",
+      "titre": "Une invitation au Gaumont Palace en 1939,  avec son orgue de cinéma et son orchestre",
+      "titre_critique": "Une invitation au Gaumont Palace en 1939,  avec son orgue de cinéma et son orchestre",
       "compositeurs": [
         "Oscar STRAUS",
         "Guy LAFARGE",
@@ -14947,8 +14973,8 @@
     },
     {
       "id": "bernard-foccroulle-et-le-purgatoire-de-dante-une-premiere-discographique-intensement-lyrique",
-      "titre": "Bernard Foccroulle et Le Purgatoire de Dante,   une première discographique intensément lyrique",
-      "titre_critique": "Bernard Foccroulle et Le Purgatoire de Dante,   une première discographique intensément lyrique",
+      "titre": "Bernard Foccroulle et Le Purgatoire de Dante,  une première discographique intensément lyrique",
+      "titre_critique": "Bernard Foccroulle et Le Purgatoire de Dante,  une première discographique intensément lyrique",
       "compositeurs": [],
       "interpretes": [
         "Alice Foccroulle"
@@ -14967,7 +14993,7 @@
     },
     {
       "id": "bells-la-touche-eclectique-danthony-romaniuk",
-      "titre": "1929), Ludwig van Beethoven (1770-1827), Federico Mompou (1893-1987), Wolfgang Amadeus Mozart (1756-1791), Chick Corea (",
+      "titre": "Bells - la touche éclectique d’Anthony Romaniuk",
       "titre_critique": "Bells - la touche éclectique d’Anthony Romaniuk",
       "compositeurs": [
         "Béla Bartók",
@@ -15268,8 +15294,8 @@
     },
     {
       "id": "preludes-et-fugues-de-chostakovitch-par-richter-gilels-nikolayeva-et-le-compositeur",
-      "titre": "Préludes et Fugues de Chostakovitch  par Richter, Gilels, Nikolayeva et le compositeur",
-      "titre_critique": "Préludes et Fugues de Chostakovitch  par Richter, Gilels, Nikolayeva et le compositeur",
+      "titre": "Préludes et Fugues de Chostakovitch par Richter, Gilels, Nikolayeva et le compositeur",
+      "titre_critique": "Préludes et Fugues de Chostakovitch par Richter, Gilels, Nikolayeva et le compositeur",
       "compositeurs": [
         "Dmitri Chostakovitch"
       ],
@@ -16108,8 +16134,8 @@
     },
     {
       "id": "a-la-decouverte-du-flageolet-francais-avec-hugo-reyne-et-la-simphonie-du-marais",
-      "titre": "A la découverte du flageolet français,  avec Hugo Reyne et La Simphonie du Marais",
-      "titre_critique": "A la découverte du flageolet français,  avec Hugo Reyne et La Simphonie du Marais",
+      "titre": "A la découverte du flageolet français, avec Hugo Reyne et La Simphonie du Marais",
+      "titre_critique": "A la découverte du flageolet français, avec Hugo Reyne et La Simphonie du Marais",
       "compositeurs": [
         "Greeting",
         "Banister",
@@ -16185,7 +16211,7 @@
     },
     {
       "id": "jorge-bolet-grand-parmi-les-grands",
-      "titre": ". Robert Schumann (1810-1856): Sonate pour piano N° 3, Op. 14 ; Schumann/Liszt (1811-1886): Frühlingsnacht ; Edvard Grieg (1843-1907): Ballade, Op. 24 ; César Franck (1822-1890): Prélude, Aria et Final ; Claude Debussy: Images, deuxième livre; Masques. Norman Dello Joio (1913-2008): Sonate pour piano N° 2 ; Leopold Godowsky (1870-1938): Métamorphoses symphoniques sur des thèmes de Johann Strauss, N° 2 « Die Fledermaus ». Jorge Bolet (piano),",
+      "titre": "Jorge Bolet, grand parmi les grands",
       "titre_critique": "Jorge Bolet, grand parmi les grands",
       "compositeurs": [
         "Frédéric Chopin",
@@ -16387,8 +16413,8 @@
     },
     {
       "id": "des-motets-napolitains-pour-un-superbe-premier-recital-de-la-contralto-anthea-pichanick",
-      "titre": "Des motets napolitains pour un superbe premier récital   de la contralto Anthea Pichanick",
-      "titre_critique": "Des motets napolitains pour un superbe premier récital   de la contralto Anthea Pichanick",
+      "titre": "Des motets napolitains pour un superbe premier récital  de la contralto Anthea Pichanick",
+      "titre_critique": "Des motets napolitains pour un superbe premier récital  de la contralto Anthea Pichanick",
       "compositeurs": [
         "Leonardo LEO",
         "Nicola Porpora",
@@ -16413,7 +16439,7 @@
     },
     {
       "id": "quatuor-arod-mathilde-est-revenue",
-      "titre": "; Alexander von Zemlinsky (1871-1942) : Quatuor à cordes N° 2, Op. 15. Quatuor Arod, Elsa Dreisig",
+      "titre": "Quatuor Arod: Mathilde est revenue",
       "titre_critique": "Quatuor Arod: Mathilde est revenue",
       "compositeurs": [
         "Anton Webern",
@@ -16663,8 +16689,8 @@
     },
     {
       "id": "paul-dombrecht-nous-rend-une-passion-selon-saint-luc-de-homilius-adaptee-par-cpe-bach",
-      "titre": "Paul Dombrecht nous rend une Passion selon Saint-Luc   de Homilius, adaptée par CPE Bach",
-      "titre_critique": "Paul Dombrecht nous rend une Passion selon Saint-Luc   de Homilius, adaptée par CPE Bach ",
+      "titre": "Paul Dombrecht nous rend une Passion selon Saint-Luc  de Homilius, adaptée par CPE Bach",
+      "titre_critique": "Paul Dombrecht nous rend une Passion selon Saint-Luc  de Homilius, adaptée par CPE Bach",
       "compositeurs": [
         "Carl Philipp Emanuel Bach"
       ],
@@ -16895,8 +16921,8 @@
     },
     {
       "id": "chen-reiss-rend-hommage-aux-femmes-grace-a-un-recital-dedie-a-beethoven",
-      "titre": "Chen Reiss rend hommage aux femmes   grâce à un récital dédié à Beethoven",
-      "titre_critique": "Chen Reiss rend hommage aux femmes   grâce à un récital dédié à Beethoven",
+      "titre": "Chen Reiss rend hommage aux femmes  grâce à un récital dédié à Beethoven",
+      "titre_critique": "Chen Reiss rend hommage aux femmes  grâce à un récital dédié à Beethoven",
       "compositeurs": [
         "Ludwig van Beethoven"
       ],
@@ -18861,7 +18887,7 @@
     },
     {
       "id": "bartok-et-enescu-dans-de-superbes-moments-de-jeunesse",
-      "titre": "; George Enescu (1881-1955) : Octuor pour cordes en do, op.7",
+      "titre": "Bartók et Enescu dans de superbes moments de jeunesse !",
       "titre_critique": "Bartók et Enescu dans de superbes moments de jeunesse !",
       "compositeurs": [
         "Béla Bartók",
@@ -22753,7 +22779,7 @@
     },
     {
       "id": "a-la-decouverte-de-benjamin-godard-avec-eliane-reyes",
-      "titre": "- Au matin op. 83",
+      "titre": "A la découverte de Benjamin Godard avec Eliane Reyes",
       "titre_critique": "A la découverte de Benjamin Godard avec Eliane Reyes",
       "compositeurs": [
         "Benjamin Godard"
@@ -23708,8 +23734,8 @@
     },
     {
       "id": "joyce-tony-pour-le-meilleur",
-      "titre": "Joyce &#038; Tony... pour le meilleur",
-      "titre_critique": "Joyce &#038; Tony... pour le meilleur",
+      "titre": "Joyce & Tony... pour le meilleur",
+      "titre_critique": "Joyce & Tony... pour le meilleur",
       "compositeurs": [],
       "interpretes": [
         "Joyce DiDonato",
@@ -24325,7 +24351,7 @@
     },
     {
       "id": "johanna-martzy-une-redecouverte-majeure",
-      "titre": "Johannes BRAHMS (1833-1897) \n\nSonate pour violon et piano n°1 en sol majeur, op. 78",
+      "titre": "Johanna Martzy, une redécouverte majeure",
       "titre_critique": "Johanna Martzy, une redécouverte majeure",
       "compositeurs": [
         "Antonín Dvořák",
@@ -24993,7 +25019,7 @@
     },
     {
       "id": "un-schubert-dechirant",
-      "titre": "- Allegro en la mineur D. 947 « Lebensstürme »",
+      "titre": "Un Schubert déchirant",
       "titre_critique": "Un Schubert déchirant",
       "compositeurs": [
         "Franz Schubert"
