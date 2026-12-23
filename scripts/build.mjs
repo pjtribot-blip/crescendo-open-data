@@ -1,12 +1,14 @@
 // Régénère les fichiers de data/ à partir des sources publiques :
 // - base ICMA (Supabase, clé publiable en lecture seule)
 // - export Phono.Crescendo des Millésimes et Jokers
+// - fiches de compositeurs de Pauline, en français et en anglais
 // Aucune dépendance : node scripts/build.mjs
 import { writeFile, mkdir, readFile } from 'node:fs/promises'
 
 const ICMA = 'https://iymjbxvtpdnclyijdzcx.supabase.co/rest/v1/'
 const KEY = 'sb_publishable_l4hD1LSdT6h9WVqETyO2dw_2m60io_G'
 const PHONO = 'https://phono.crescendo-magazine.be/api/export/distinctions'
+const PAULINE = 'https://pauline.crescendo-magazine.be/'
 const ICMA_CRITIQUES = 'https://raw.githubusercontent.com/pjtribot-blip/ref-crescendo/main/lib/icma-critiques.js'
 
 const csvCell = v => {
@@ -67,6 +69,28 @@ async function crescendo() {
   await save('crescendo_jokers', albums.filter(a => a.joker), cols, meta)
 }
 
+async function pauline() {
+  const lire = async f => {
+    const r = await fetch(PAULINE + f)
+    if (!r.ok) throw new Error(f + ' : ' + r.status)
+    return r.json()
+  }
+  let fr, en
+  try {
+    [fr, en] = await Promise.all([lire('compositeurs.json'), lire('en/composers.json')])
+    if (fr.compositeurs.length < 500 || fr.compositeurs.length !== en.composers.length) throw new Error('corpus incomplet')
+  } catch (e) { console.log('Pauline indisponible (' + e.message + ') : fichiers conservés'); return }
+  const cols = ['id', 'name', 'gender', 'born', 'died', 'dates', 'nationality', 'period', 'familiarity', 'accessibility', 'emerging', 'description', 'keyWorks', 'entryWork', 'wikidata', 'url']
+  const adresses = Object.fromEntries(en.composers.map(c => [c.id, c.url_fr]))
+  // `dates` est toujours rempli quand une année est connue ; il porte les réserves (v., apr. / c., after)
+  const lignes = (liste, url) => liste.map(c => Object.fromEntries(cols.map(k => [k,
+    k === 'dates' ? c.dates || (c.born ? `${c.born}–${c.died || ''}` : null) : k === 'url' ? url(c) : c[k] ?? null])))
+  const meta = m => ({ source: `Pauline — Crescendo Magazine (${m.source})`, version: m.version, license: 'CC BY-SA 4.0', generated: m.generated })
+  await save('pauline_compositeurs_fr', lignes(fr.compositeurs, c => adresses[c.id]), cols, meta(fr._meta))
+  await save('pauline_composers_en', lignes(en.composers, c => c.url), cols, meta(en._meta))
+}
+
 await mkdir('data', { recursive: true })
 await icma()
 await crescendo()
+await pauline()

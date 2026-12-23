@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Si vous utilisez ces données, merci de les citer ainsi. / If you use these data, please cite them as below."
 type: dataset
-title: "Crescendo Open Data: Crescendo Magazine distinctions (Millésimes, Jokers) and ICMA winners since 2011"
+title: "Crescendo Open Data: Crescendo Magazine distinctions (Millésimes, Jokers), ICMA winners since 2011 and Pauline composer profiles"
 authors:
   - name: "Crescendo Magazine"
   - family-names: Tribot
@@ -16,5 +16,7 @@ keywords:
   - record reviews
   - music awards
   - ICMA
+  - composers
+  - women composers
   - Crescendo Magazine
 doi: 10.5281/zenodo.24688693
